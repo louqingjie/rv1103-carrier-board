@@ -41,6 +41,7 @@
 | `Luckfox_Pico_Mini.step` | 官方 3D STEP 模型；A/B 机械通用 |
 | `Luckfox_Pico_Mini.dwg` | 官方 CAD DWG |
 | `Luckfox_Pico_Mini_Pinout.webp` | 官方引脚图（排针/PWM/SARADC/GPIO 复用） |
+| `核心板22pin_IO分配_标注.png` | 官方图裁切后加注的本载板逐脚分配图；配套 [核对表](../核心板22pin_IO分配核对.md) |
 | `Wiki_ADC.html` | 官方 ADC 使用说明（0–1.8V、IIO、pin19/20；本设计按 Q10 不用 ADC 做电池检测） |
 | `Wiki_PWM.html` | 官方 PWM 说明（默认 PWM10_1/PWM11_1 等） |
 | `Wiki_Pinout.html` | 官方外设/引脚入口页 |
