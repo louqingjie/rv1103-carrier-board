@@ -28,7 +28,7 @@
 - **本轮单板**；**PCB 与含核心板/连接器的整体包络都 ≤30×50mm**；无安装孔；用可定制 3D 打印件夹紧；**核心板必须在最上层，BOOT 键面朝上、上方无遮挡，不得夹在两块载板之间**（microSD 朝下载板，取放需开槽/让位验证）。
 - 排针/排母取最低高度；可评估“背面贴片排母 + 过孔”；不采用邮票孔直焊。
 - IMU 按北理工方案 **BMI088 + ADXL375**，共享 SPI0，Linux 直接读取，不加 MCU。
-- 纯硬件 6.4V 低压切断 + 2S 专用 IC 的 4 档 LED（HM1162，Key 常低持续显示）；**Pico ADC 不用于电池检测**；不装 NTC。
+- 纯硬件 6.4V 低压切断 + 2S 专用 IC 的 4 档 LED（HM1162，Key 常低持续显示）；**pin19 ADC 仅作电池电压遥测，不参与保护/4LED**；不装 NTC。
 - **第 5 节（待决/阻塞）已删除**；Q1–Q28 的甲方答复记录在需求单附录 D.1。
 
 ## 2. 目录与文件
@@ -42,7 +42,7 @@
 | `Luckfox_Pico_Mini.dwg` | 官方 CAD DWG |
 | `Luckfox_Pico_Mini_Pinout.webp` | 官方引脚图（排针/PWM/SARADC/GPIO 复用） |
 | `核心板22pin_IO分配_标注.png` | 官方图裁切后加注的本载板逐脚分配图；配套 [核对表](../核心板22pin_IO分配核对.md) |
-| `Wiki_ADC.html` | 官方 ADC 使用说明（0–1.8V、IIO、pin19/20；本设计按 Q10 不用 ADC 做电池检测） |
+| `Wiki_ADC.html` | 官方 ADC 使用说明（0–1.8V、IIO、pin19/20；pin19 仅作 BAT_SW 遥测、pin20 NC） |
 | `Wiki_PWM.html` | 官方 PWM 说明（默认 PWM10_1/PWM11_1 等） |
 | `Wiki_Pinout.html` | 官方外设/引脚入口页 |
 | `Wiki_Power_FAQ.html` | 官方供电 FAQ（VBUS/VSYS 电压范围/供电建议） |
@@ -60,7 +60,7 @@
 | `Rockchip_RV1103_User_Manual_GPIO.pdf` | RV1103 GPIO 用户手册 |
 | `Rockchip_Developer_Guide_Linux_PWM_CN.pdf` | Linux PWM 开发指南 |
 | `Rockchip_Developer_Guide_Linux_Pinctrl_CN.pdf` | Pinctrl/引脚复用指南 |
-| `Rockchip_Developer_Guide_Linux_SARADC_CN.pdf` | SARADC 开发指南（参考；本设计不用作电池检测） |
+| `Rockchip_Developer_Guide_Linux_SARADC_CN.pdf` | SARADC 开发指南（参考；pin19 仅作电池遥测） |
 | `Rockchip_Developer_Guide_USB_CN.pdf` | USB 开发指南（Type-C/枚举/烧录参考） |
 | `Rockchip_Developer_Guide_UART_CN.pdf`、`Rockchip_Developer_Guide_I2C_CN.pdf` | UART/I2C 开发指南（调试/备选接口参考） |
 | `Rockchip_Developer_Guide_Linux_Flash_Open_Source_Solution_CN.pdf` | 启动/烧录/Flash 方案 |
