@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <title>惯性传感器</title>
+<meta charset="utf-8" />
+<meta name="renderer" content="webkit|ie-comp|ie-stand" />
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" />
+<meta name="keywords" content="惯性传感器" />
+<meta name="description" content="水平方位角姿态角输出实时角速率输出前进轴体加速度3.3VDC供电TTL输出可选紧凑而轻巧设计寿命长，稳定性强" />
+<meta name="author" content="http://www.szmynet.com/" />
+<meta name="viewport" content="initial-scale=1.0,width=device-width,height=device-height,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no" />
+<meta http-equiv="Cache-Control" content="no-transform" />
+<meta http-equiv="Cache-Control" content="no-siteapp" />
+<link rel="Shortcut Icon" href="/static/upload/other/20211209/1639016120886383.ico">
+
+<link rel="stylesheet" type="text/css" href="/template/default/css/reset.css?v=20251125163446" />
+<link rel="stylesheet" type="text/css" href="/template/default/css/animate.css?v=20210806133310" />
+<link rel="stylesheet" type="text/css" href="/template/default/css/common.css?v=20220509173038" />
+<script src="/template/default/js/jquery.min.js?v=20211108145952"></script>
+<script src="/template/default/js/wow.js?v=20210805102927"></script>
+<script src="/template/default/js/common.js?v=20220509172422"></script>
+<script src="/template/default/js/lazysizes.min.js?v=20251125163104" async></script>
+
+<meta name="baidu-site-verification" content="codeva-wPfk9w5YoJ" />
+
+<!-- TikTok Pixel Code -->
+<script>
+    !function (w, d, t) {
+    w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var i="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=i,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=i+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};				  ttq.load('CEQF3NBC77UEIONIJ12G');		  ttq.page();		}(window, document, 'ttq');
+</script>
+<!-- TikTok Pixel Code -->
+
+
+    <link rel="stylesheet" type="text/css" href="/template/default/swiper/swiper.min.css?v=20210805102927">
+    <link rel="stylesheet" type="text/css" href="/template/default/css/pages.css?v=20251223134104" />
+</head>
+
+<body>
+    <!-- Header -->
+    <div class="Header-wrapper">
+        <div class="contain clearFix">
+            <a href="/" class="Header-logo"><img src="/static/upload/image/20220601/1654073973472146.png" alt="logo"></a>
+            <div class="Header-navclick clearFix"><span></span></div>
+            <div class="Header-lang">
+                <div class="Header-lang-mix">
+                    <a href="/en" class="Header-lang-menu active"><span>EN</span></a>
+                </div>
+            </div>
+            <div class="Header-search">
+                <div class="Header-search-click"></div>
+                <div class="Header-search-item">
+                    <div class="contain">
+                        <form action="/search" method="get">
+                            <button type="submit" id="searchSubmit"></button>
+                            <input type="text" name="keyword" id="searchText" placeholder="搜索..." autocomplete="off">
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="Header-navbar clearFix">
+                <ul class="navbarScroll">
+                    <!-- 选中 li 添加class="active" -->
+                    
+                    <li class="">
+                        <a href="/about" class="Header-menu">关于瑞芬</a>
+                        <i class="Header-arrow"></i>
+                        <div class="Header-drop">
+                            
+                            <a href="/about#introduction">瑞芬简介</a>
+                            
+                            <a href="/about#history">瑞芬历程</a>
+                            
+                            <a href="/about#honor">瑞芬资质</a>
+                            
+                            
+                        </div>
+                    </li>
+                    
+                    <li class="active">
+                        <a href="/list_94" class="Header-menu">产品中心</a>
+                        <i class="Header-arrow"></i>
+                        <div class="Header-drop">
+                            
+                            <a href="/list_94">动态倾角仪</a>
+                            
+                            <a href="/list_34">倾角传感器</a>
+                            
+                            <a href="/list_45">倾角开关</a>
+                            
+                            <a href="/list_23">电子罗盘</a>
+                            
+                            <a href="/list_41">电子水平仪</a>
+                            
+                            <a href="/list_48">振动传感器</a>
+                            
+                            <a href="/list_77">陀螺仪</a>
+                            
+                            <a href="/list_52">寻北仪</a>
+                            
+                            <a href="/list_79">AHRS</a>
+                            
+                            <a href="/list_40">IMU&amp;INS惯导</a>
+                            
+                            
+                        </div>
+                    </li>
+                    
+                    <li class="">
+                        <a href="/application" class="Header-menu">应用方案</a>
+                        <i class="Header-arrow"></i>
+                        <div class="Header-drop">
+                            
+                            <a href="/list_96">姿态控制</a>
+                            
+                            <a href="/list_20">能源电力</a>
+                            
+                            <a href="/list_21">物联网关</a>
+                            
+                            <a href="/list_28">工程机械</a>
+                            
+                            <a href="/list_80">测量测绘</a>
+                            
+                            <a href="/list_81">房屋建筑</a>
+                            
+                            <a href="/list_64">地质监测</a>
+                            
+                            <a href="/list_56">桥梁建筑</a>
+                            
+                            <a href="/list_85">医疗器械</a>
+                            
+                            <a href="/list_59">船舶航测</a>
+                            
+                            <a href="/list_83">光伏测控</a>
+                            
+                            <a href="/list_84">智能工业</a>
+                            
+                            
+                        </div>
+                    </li>
+                    
+                    <li class="">
+                        <a href="/list_17" class="Header-menu">技术服务</a>
+                        <i class="Header-arrow"></i>
+                        <div class="Header-drop">
+                            
+                            <a href="/list_17">产品视频</a>
+                            
+                            <a href="/After_sales_service">售后服务</a>
+                            
+                            
+                        </div>
+                    </li>
+                    
+                    <li class="">
+                        <a href="/company-news" class="Header-menu">行业资讯</a>
+                        <i class="Header-arrow"></i>
+                        <div class="Header-drop">
+                            
+                            <a href="/company-news">企业新闻</a>
+                            
+                            <a href="/industry-news">行业新闻</a>
+                            
+                            
+                        </div>
+                    </li>
+                    
+                    <li class="">
+                        <a href="/contact#contact" class="Header-menu">联系我们</a>
+                        <i class="Header-arrow"></i>
+                        <div class="Header-drop">
+                            
+                            <a href="/contact#contact">联系我们</a>
+                            
+                            <a href="/contact#message">在线留言</a>
+                            
+                            <a href="/contact#map">电子地图</a>
+                            
+                            
+                        </div>
+                    </li>
+                    
+                   
+                </ul>
+            </div>
+        </div>
+    </div>
+    <!-- Container -->
+    <div class="Container-wrapper">
+        <div class="link-nav" style="margin-top: 66px;">
+            <div class="contain">
+                <a href="/">首页</a><i></i>
+                
+                <a href="/list_40">IMU&amp;INS惯导</a><i></i>
+                <a href="/list_40">IMU&amp;INS惯导</a><i></i>
+                <a href="javascript:;" class="active">IMU406<br>航姿参考系统</a>
+            </div>
+        </div>
+        <div class="detailszs">
+            <div class="contain">
+                <div class="detailszs-picture">
+                    <div class="detailszs-banner">
+                        <div class="swiper-container">
+                            <div class="swiper-wrapper">
+
+                                
+
+                                
+                                <div class="swiper-slide">
+                                    <img src="/static/upload/image/20240428/1714273854719826.png" alt="">
+                                </div>
+                                
+                                <div class="swiper-slide">
+                                    <img src="/static/upload/image/20240428/1714273854137525.png" alt="">
+                                </div>
+                                
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detailszs-thumbs">
+                        <div class="swiper-container swiper-no-swiping">
+                            <div class="swiper-wrapper">
+                                
+                                
+                                <div class="swiper-slide thumbs">
+                                    <img src="/static/upload/image/20240428/1714273854719826.png" alt="">
+                                </div>
+                                
+                                <div class="swiper-slide thumbs">
+                                    <img src="/static/upload/image/20240428/1714273854137525.png" alt="">
+                                </div>
+                                
+
+                            </div>
+                        </div>
+                        <script>
+                            $('.detailszs-thumbs .swiper-slide').eq(0).addClass('active');
+                        </script>
+                        <a href="javascript:;" class="detailszs-btn prev"><img src="/template/default/images/pages/white_arrR.png" alt=""></a>
+                        <a href="javascript:;" class="detailszs-btn next"><img src="/template/default/images/pages/white_Arr.png" alt=""></a>
+                    </div>
+                </div>
+                <div class="detailszs-txt">
+                    <span>IMU406<br>航姿参考系统</span>
+                    <h2>惯性传感器</h2>
+                    <div class="txt">
+                        <p>
+	水平方位角姿态角输出
+</p>
+<p>
+	实时角速率输出
+</p>
+<p>
+	前进轴体加速度
+</p>
+<p>
+	3.3VDC供电
+</p>
+<p>
+	TTL输出可选
+</p>
+<p>
+	紧凑而轻巧设计
+</p>
+<p>
+	寿命长，稳定性强
+</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="detailsjh">
+            <div class="detailsjs-menu">
+                <div class="contain">
+                    <ul class="detailsjs-cat">
+                        <li class="active"><i><img src="/template/default/images/pages/detailsjs-cat1.png" alt=""><img
+                                    src="/template/default/images/pages/detailsjs-cat1H.png" alt=""></i>产品介绍</li>
+                        <li><i><img src="/template/default/images/pages/detailsjs-cat2.png" alt=""><img
+                                    src="/template/default/images/pages/detailsjs-cat2H.png" alt=""></i>应用范围</li>
+                        <li><i><img src="/template/default/images/pages/detailsjs-cat3.png" alt=""><img
+                                    src="/template/default/images/pages/detailsjs-cat3H.png" alt=""></i>性能参数</li>
+                        <li><i><img src="/template/default/images/pages/detailsjs-cat4.png" alt=""><img
+                                    src="/template/default/images/pages/detailsjs-cat4H.png" alt=""></i>尺寸图</li>
+                        <li><i><img src="/template/default/images/pages/detailsjs-cat5.png" alt=""><img
+                                    src="/template/default/images/pages/detailsjs-cat5H.png" alt=""></i>资料下载</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="detailsjs-cont com-point-item">
+                <div class="contain">
+                    <div class="detailsjs-txt">
+                        <div class="details-title">
+                            <h2>产品介绍</h2>
+                        </div>
+                        <div class="detailsjs-intro">
+                            <p>	<br /></p><p class="MsoNormal" style="text-indent:18.0000pt;">	<span style="text-indent:18pt;font-size:16px;"> </span> </p><p class="MsoNormal" style="text-indent:18.0000pt;">	IMU406是一款专业针对平台姿态精准测控<span>应用的陀螺仪</span><span>IMU</span>，<span>内置工业级三轴陀螺仪与三轴加速度计。该产品在平台有振动的情况下仍然能输出平滑的姿态数据。基于</span><span>MEMS惯性测量平台开发的，通过对陀螺仪的角速率进行动态姿态算法，实时输出物体的动态倾角，水平方位角度，三轴角速率，三轴加速度及前进轴向体加速度等</span>数据；亦可通过Z轴单轴积分输出，实时反馈计数输出；该款产品专门用于云台平台精准控制，精准作业，提供效率，是新一代自动化姿态精准控制的必备组件。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="detailsfw com-point-item">
+                <div class="details-title">
+                    <h2>应用范围</h2>
+                </div>
+                <div class="detailsfw-loop">
+                    <div class="swiper-container">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">	<div class="detailsfw-show">		<img src="/core/extend/kindeditor/attached/image/20240428/20240428101752_28021.png" alt="" /> 		<div class="detailsfw-intro">			<h2>				云台精准控制			</h2><i></i> 		</div>	</div></div><div class="swiper-slide">	<div class="detailsfw-show">		<img src="/core/extend/kindeditor/attached/image/20240428/20240428102137_54770.png" alt="" /> 		<div class="detailsfw-intro">			<h2>				云台测控			</h2><i></i> 		</div>	</div></div><div class="swiper-slide">	<div class="detailsfw-show">		<img src="/core/extend/kindeditor/attached/image/20240428/20240428102750_21208.png" alt="" /> 		<div class="detailsfw-intro">			<h2>				平台稳定监测			</h2><i></i> 		</div>	</div></div>
+                        </div>
+                    </div>
+                    <div class="detailsfw-prev"></div>
+                    <div class="detailsfw-next"></div>
+                </div>
+            </div>
+            <div class="detailscs com-point-item ">
+                <div class="contain">
+                    <div class="detailscs-table">	<div class="detailscs-scroll">		<div class="detailscs-intro">			<h2>				性能指标			</h2>		</div>		<table border="1">			<tbody>				<tr>					<td colspan="3">						<p>							IMU406						</p>					</td>					<td>						<p>							参数						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							三轴姿态						</p>					</td>					<td>						<p>							方位角±180°，横滚角±180°，俯仰角±90°						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							运算带宽						</p>					</td>					<td>						<p>							>100Hz						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							分辨率						</p>					</td>					<td>						<p>							0.01°						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							非线性						</p>					</td>					<td>						<p>							0.1% of FS						</p>					</td>				</tr>				<tr>					<td rowspan="5">						<p>							三轴陀螺仪						</p>					</td>					<td colspan="2">						<p>							三轴陀螺仪量程						</p>					</td>					<td>						<p>							250°/s						</p>					</td>				</tr>				<tr>					<td colspan="2">						<p>							零偏不稳定性(allan)						</p>					</td>					<td>						<p>							4.5°/h						</p>					</td>				</tr>				<tr>					<td colspan="2">						<p>							角度随机游走系数(allan)						</p>					</td>					<td>						<p>							0.25°/sqrt(h)						</p>					</td>				</tr>				<tr>					<td colspan="2">						<p>							零偏稳定性(10s均值)						</p>					</td>					<td>						<p>							8.5°/h						</p>					</td>				</tr>				<tr>					<td colspan="2">						<p>							陀螺零偏（@温度-10℃~+65℃）						</p>					</td>					<td>						<p>							±0.25°/s（RMS）						</p>					</td>				</tr>				<tr>					<td rowspan="6">						<p>							三轴加速度						</p>					</td>					<td colspan="2">						<p>							量程						</p>					</td>					<td>						<p>							±4g&nbsp;/±8g可选						</p>					</td>				</tr>				<tr>					<td>						<p>							分辩率						</p>					</td>					<td rowspan="5">						<p>							测试条件@4g量程						</p>					</td>					<td>						<p>							0.001g						</p>					</td>				</tr>				<tr>					<td>						<p>							精度						</p>					</td>					<td>						<p>							1mg						</p>					</td>				</tr>				<tr>					<td>						<p>							零偏不稳定性(allan)						</p>					</td>					<td>						<p>							0.05mg						</p>					</td>				</tr>				<tr>					<td>						<p>							速度随机游走系数(allan)						</p>					</td>					<td>						<p>							0.015m/s/sqrt(h)						</p>					</td>				</tr>				<tr>					<td>						<p>							零偏稳定性(10s均值)						</p>					</td>					<td>						<p>							0.15mg						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							启动时间						</p>					</td>					<td>						<p>							500ms						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							输入电压						</p>					</td>					<td>						<p>							DC3.3V(纹波＜50mVpp）						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							电流						</p>					</td>					<td>						<p>							60mA						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							工作温度						</p>					</td>					<td>						<p>							-40 ~ +80℃						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							储存温度						</p>					</td>					<td>						<p>							-40 ~ +85℃						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							振动						</p>					</td>					<td>						<p>							5g~10g						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							冲击						</p>					</td>					<td>						<p>							200g pk，2ms，½sine						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							工作寿命						</p>					</td>					<td>						<p>							10年						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							输出速率						</p>					</td>					<td>						<p>							5Hz、15Hz、25Hz、35Hz、50Hz、100Hz可设置						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							输出信号						</p>					</td>					<td>						<p>							3.3V-TTL						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							平均无故障工作时间						</p>					</td>					<td>						<p>							≥98000小时/次						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							抗冲击						</p>					</td>					<td>						<p>							100g@11ms、三轴向(半正弦波)						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							抗振动						</p>					</td>					<td>						<p>							10grms、10～1000Hz						</p>					</td>				</tr>				<tr>					<td colspan="3">						<p>							重量						</p>					</td>					<td>						<p>							≤15g（不含电缆线）						</p>					</td>				</tr>			</tbody>		</table>	</div></div>
+                </div>
+            </div>
+            <div class="detailstp com-point-item">
+                <div class="contain">
+                    <div class="details-title">
+                        <h2>尺寸图</h2>
+                    </div>
+                    <div class="detailstp-items">
+                        <p>	<img src="/core/extend/kindeditor/attached/image/20240428/20240428094108_90585.png" alt="" width="590" height="218" title="" align="" /> </p><p>	<br /></p><div class="detailstp-cont">	<h2>		尺寸说明	</h2>	<ul class="detailstp-list">		<li>			<h6>				尺寸			</h6>			<p>				L24.5×W19×H4mm			</p>		</li>	</ul></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="detailsxz com-point-item" style="background-image: url('/template/default/images/pages/detailsxz_Bj.jpg');">
+                <div class="contain">
+                    <div class="details-title white">
+                        <h2>规格书及软件下载</h2>
+                        <p>* 瑞芬产品规格书请联系在线销售工程师获取，或致电0755-29657137获取。</p>
+                    </div>
+                    
+                    <div class="detailsxz-loop">
+                        <div class="swiper-container">
+                            <div class="swiper-wrapper">
+                                
+                                <div class="swiper-slide">
+                                    <div class="detailsxz-show">
+                                        <h2>软件下载</h2>
+                                        <div class="detailsxz-item">
+                                            <div class="detailsxz-img"><img src="/template/default/images/pages/detailsxz_pdf.png" alt="">
+                                            </div>
+                                            <div class="detailsxz-cont">
+                                                <h6>瑞芬陀螺仪MODBUS协议上位机软件V2.1</h6>
+                                                <div class="detailsxz-intro">
+                                                    <p>文件位置 ：规格书下载/IMU&amp;INS惯导/IMU406<br>航姿参考系统</p>
+                                                    <p>更新时间 ：2022-10-10 09:52</p>
+                                                    <p>文件大小 ：3.6MB</p>
+                                                    <p>文件格式 ：</p>
+                                                </div>
+                                                <a href="/static/upload/other/20230605/1685926827127980.zip" download="瑞芬陀螺仪MODBUS协议上位机软件V2_1" class="detailsxz-btn">立即下载<i></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="swiper-slide">
+                                    <div class="detailsxz-show">
+                                        <h2>软件下载</h2>
+                                        <div class="detailsxz-item">
+                                            <div class="detailsxz-img"><img src="/template/default/images/pages/detailsxz_pdf.png" alt="">
+                                            </div>
+                                            <div class="detailsxz-cont">
+                                                <h6>惯导系统上位机V1.5</h6>
+                                                <div class="detailsxz-intro">
+                                                    <p>文件位置 ：规格书下载/IMU&amp;INS惯导/IMU406<br>航姿参考系统</p>
+                                                    <p>更新时间 ：2026-09-03 14:17</p>
+                                                    <p>文件大小 ：4.8MB</p>
+                                                    <p>文件格式 ：zip</p>
+                                                </div>
+                                                <a href="/static/upload/other/20260903/1788416257137013.zip" download="惯导系统上位机V1_5" class="detailsxz-btn">立即下载<i></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="swiper-slide">
+                                    <div class="detailsxz-show">
+                                        <h2>软件下载</h2>
+                                        <div class="detailsxz-item">
+                                            <div class="detailsxz-img"><img src="/template/default/images/pages/detailsxz_pdf.png" alt="">
+                                            </div>
+                                            <div class="detailsxz-cont">
+                                                <h6>瑞芬陀螺仪-68协议上位机软件 V2.3</h6>
+                                                <div class="detailsxz-intro">
+                                                    <p>文件位置 ：规格书下载/IMU&amp;INS惯导/IMU406<br>航姿参考系统</p>
+                                                    <p>更新时间 ：2024-04-28 11:15</p>
+                                                    <p>文件大小 ：3.4MB</p>
+                                                    <p>文件格式 ：</p>
+                                                </div>
+                                                <a href="/static/upload/other/20240428/1714274343694628.zip" download="瑞芬陀螺仪-68协议上位机软件 V2_3" class="detailsxz-btn">立即下载<i></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                    
+                </div>
+            </div>
+            
+        </div>
+         <div class="detailsrm">
+             <div class="contain">
+                <div class="hot-prod">
+                    <div class="hot-title">
+                        <h2>热门产品</h2>
+                    </div>
+                    <div class="hot-item clearFix">
+                        <ul>
+                            
+                            <li>
+                                <a href="/list_40/401.html" class="hot-link">
+                                    <div class="hot-cont">
+                                        <h2>IMU761Y<br>惯性测量传感器模块</h2>
+                                        <p>四足机器人平衡测控产核心配件</p>
+                                        <span class="hot-btn">了解详情<i></i></span>
+                                    </div>
+                                    <div class="hot-img">
+                                        <img src="/static/upload/image/20261119/1795079485196634.png" alt="">
+                                    </div>
+                                </a>
+                            </li>
+                            
+                            <li>
+                                <a href="/list_40/400.html" class="hot-link">
+                                    <div class="hot-cont">
+                                        <h2>IMU761<br>惯性测量传感器模块</h2>
+                                        <p>四足机器人平衡测控产核心配件</p>
+                                        <span class="hot-btn">了解详情<i></i></span>
+                                    </div>
+                                    <div class="hot-img">
+                                        <img src="/static/upload/image/20251223/1766456643814959.png" alt="">
+                                    </div>
+                                </a>
+                            </li>
+                            
+                            <li>
+                                <a href="/list_40/397.html" class="hot-link">
+                                    <div class="hot-cont">
+                                        <h2>IMU760<br>惯性测量模组</h2>
+                                        <p>人形机器人平衡核心产品</p>
+                                        <span class="hot-btn">了解详情<i></i></span>
+                                    </div>
+                                    <div class="hot-img">
+                                        <img src="/static/upload/image/20251223/1766455658321280.png" alt="">
+                                    </div>
+                                </a>
+                            </li>
+                            
+                            
+                        </ul>
+                    </div>
+                </div>
+             </div>
+         </div>
+    </div>
+    <script>
+        var num=$('.hot-item li').length;
+       
+        if(num==0){
+            $('.detailsrm').hide();
+        }
+    </script>
+    <!-- 视频弹窗 -->
+    <div class="popVideo">
+        <div class="popVideo-items"><i class="popVideo-close"></i>
+            <div class="popVideo-video"></div>
+        </div>
+    </div>
+    <!-- Footer -->
+    <!-- 置顶 -->
+<!--<div class="backTop"></div>-->
+
+<!-- sideBar -->
+<div class="sideBar-wrapper">
+    <ul>
+        <li class="backTop"><a href="javascript:void(0);"><img src="/template/default/images/common/side-1.png" alt=""></a></li>
+        <li class="relQq"><a href="tencent://message/?uin=2851133086&amp;Menu=yes"><img src="/template/default/images/common/side-2.png" alt="">点击咨询</a></li>
+        <li class="relDh"><a href="tel:0755-29657137"><img src="/template/default/images/common/side-3.png" alt="">0755-29657137</a></li>
+        <li class="relEwm">
+            <a href="javascript:void(0);"><img src="/template/default/images/common/side-4.png" alt=""></a>
+            <div class="sideBar-wrapper-ewm"><img src="/static/upload/image/20211215/1639555453269554.png" alt=""></div>
+        </li>
+    </ul>
+</div>
+
+<div class="Footer-wrapper">
+        <div class="Footer-items">
+            <div class="contain">
+                <div class="Footer-navbar">
+                    <ul>
+                        
+                        <li>
+                            <div class="Footer-menu">关于瑞芬</div>
+                            <div class="Footer-drop">
+                                
+                                <a href="/about#introduction">瑞芬简介</a>
+                                
+                                <a href="/about#history">瑞芬历程</a>
+                                
+                                <a href="/about#honor">瑞芬资质</a>
+                                
+                                
+                            </div>
+                            <div class="Footer-drop-long"></div>
+                        </li>
+                        
+                        <li>
+                            <div class="Footer-menu">产品中心</div>
+                            <div class="Footer-drop">
+                                
+                                <a href="/list_94">动态倾角仪</a>
+                                
+                                <a href="/list_34">倾角传感器</a>
+                                
+                                <a href="/list_45">倾角开关</a>
+                                
+                                <a href="/list_23">电子罗盘</a>
+                                
+                                <a href="/list_41">电子水平仪</a>
+                                
+                                <a href="/list_48">振动传感器</a>
+                                
+                                <a href="/list_77">陀螺仪</a>
+                                
+                                <a href="/list_52">寻北仪</a>
+                                
+                                <a href="/list_79">AHRS</a>
+                                
+                                <a href="/list_40">IMU&amp;INS惯导</a>
+                                
+                                
+                            </div>
+                            <div class="Footer-drop-long"></div>
+                        </li>
+                        
+                        <li>
+                            <div class="Footer-menu">应用方案</div>
+                            <div class="Footer-drop">
+                                
+                                <a href="/list_96">姿态控制</a>
+                                
+                                <a href="/list_20">能源电力</a>
+                                
+                                <a href="/list_21">物联网关</a>
+                                
+                                <a href="/list_28">工程机械</a>
+                                
+                                <a href="/list_80">测量测绘</a>
+                                
+                                <a href="/list_81">房屋建筑</a>
+                                
+                                <a href="/list_64">地质监测</a>
+                                
+                                <a href="/list_56">桥梁建筑</a>
+                                
+                                <a href="/list_85">医疗器械</a>
+                                
+                                <a href="/list_59">船舶航测</a>
+                                
+                                <a href="/list_83">光伏测控</a>
+                                
+                                <a href="/list_84">智能工业</a>
+                                
+                                
+                            </div>
+                            <div class="Footer-drop-long"></div>
+                        </li>
+                        
+                        <li>
+                            <div class="Footer-menu">技术服务</div>
+                            <div class="Footer-drop">
+                                
+                                <a href="/list_17">产品视频</a>
+                                
+                                <a href="/After_sales_service">售后服务</a>
+                                
+                                
+                            </div>
+                            <div class="Footer-drop-long"></div>
+                        </li>
+                        
+                        <li>
+                            <div class="Footer-menu">行业资讯</div>
+                            <div class="Footer-drop">
+                                
+                                <a href="/company-news">企业新闻</a>
+                                
+                                <a href="/industry-news">行业新闻</a>
+                                
+                                
+                            </div>
+                            <div class="Footer-drop-long"></div>
+                        </li>
+                        
+                        <li>
+                            <div class="Footer-menu">联系我们</div>
+                            <div class="Footer-drop">
+                                
+                                <a href="/contact#contact">联系我们</a>
+                                
+                                <a href="/contact#message">在线留言</a>
+                                
+                                <a href="/contact#map">电子地图</a>
+                                
+                                
+                            </div>
+                            <div class="Footer-drop-long"></div>
+                        </li>
+                        
+                        
+                    </ul>
+                    <div class="Footer-phone">联系我们：0755-29657137</div>
+                </div>
+                <div class="Footer-code">
+                    <div class="Footer-code-logo">
+                        <img src="/static/upload/image/20220114/1642147115536034.png" alt="flogo">
+                    </div>
+                    <div class="Footer-code-mix">
+                        <div class="Footer-code-whact">
+                            <p>SINCE2008 · 姿态测量方案提供商</p>
+                        </div>
+                        <a href="javascript:void(0);" class="Footer-code-icon">
+                            <img src="/template/default/images/common/Ficon5W.svg" alt="">
+                            <div class="FooterCode-img"><img src="/static/upload/image/20211215/1639555453269554.png" alt=""></div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="Footer-copyright">
+            <div class="contain clearFix">
+                <div class="Footer-copyright-link">
+                    <p>Copyright © 瑞芬科技 版权所有 <a href="https://beian.miit.gov.cn/" target="_blank" >粤ICP备14030141号</a></p>
+                    <a href="javascript:void(0);">
+                        <img src="/template/default/images/common/Ficon5W.svg" alt="">
+                        <div class="FooterCode-img"><img src="/static/upload/image/20211215/1639555453269554.png" alt="二维码"></div>
+                    </a>
+                    <a href="https://weibo.com/RionTechnology/" target="_blank">
+                        <img src="/template/default/images/common/Ficon11W.svg" alt="微博">
+                    </a>
+                </div>
+                <!--<div class="Footer-copyright-info">-->
+                <!--    <a href="">ENGLISH（英文版）</a>-->
+                <!--    <a href="http://www.szmynet.com/" target="_blank">网站建设：卓越迈创</a>-->
+                <!--</div>-->
+            </div>
+        </div>
+    </div>
+
+<!--爱番番-->
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?c86705d3c5c08bff41fbdc2e4f13b6b1";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+    <script src="/template/default/swiper/swiper.min.js?v=20210805102927"></script>
+    <script type="text/javascript">
+        $(function () {
+            var banner = new Swiper('.detailszs-banner .swiper-container', {
+                // autoplay:4000,
+                navigation: {nextEl:'.detailszs-btn.next',prevEl:'.detailszs-btn.prev'},
+                on: {slideChangeTransitionStart: function(swiper){comTeamMove2(this.activeIndex,banner,thumbs);}},
+            });
+            var thumbs = new Swiper('.detailszs-thumbs .swiper-container', {
+                slidesPerView:4,
+                // autoplay:4000,
+                breakpoints:{1000:{spaceBetween:10,},640:{ slidesPerView:4,}}
+            });
+            $(".thumbs").bind("click",function(){
+                if($(this).hasClass("active")) return false;
+                $(".thumbs").removeClass("active");
+                $(this).addClass("active");
+                banner.slideTo($(".thumbs").index($(this)))
+            });
+            function comTeamMove(way,galleryTop,galleryThumbs){
+                var nIndex = $(".thumbs").index($(".thumbs.active"))
+                console.log(nIndex);
+                if(way == "prev"){var wIndex = nIndex - 1 < 0 ? nIndex = $(".thumbs").length - 1 : nIndex - 1;}
+                if(way == "next"){var wIndex = nIndex + 1 > $(".thumbs").length - 1 ? nIndex = 0 : nIndex + 1;}
+                comTeamMove2(wIndex,galleryTop,galleryThumbs);
+            }
+
+            function comTeamMove2(index,galleryTop,galleryThumbs){
+                $(".thumbs").removeClass("active");
+                $(".thumbs").eq(index).addClass("active");
+                galleryTop.slideTo(index);
+                galleryThumbs.slideTo(index);
+            }
+
+                //video
+            $('.detailszs-player').click(function (){
+                $('.detailszs-tv').fadeIn(280).trigger('play');
+                $(this).fadeOut(280);
+                $('.detailszs-close').fadeIn();
+            });
+              $(".detailszs-close").click(function(){
+                $('.detailszs-tv').trigger('pause');
+                $('.detailszs-tv,.detailszs-close').fadeOut(280);
+                $('.detailszs-player').fadeIn();
+              });
+
+            function subNav(){
+                  var topArr = [];
+                  var navHeight = $(".Header-wrapper").height();
+                  $(".com-point-item").each(function () {
+                      var top = $(this).offset().top;
+                      topArr.push(top);
+                  });
+                  //导航点击
+                  var itemPadding = 60;
+                  $(".detailsjs-cat li").click(function () {
+                      var index = $(this).index();
+                      $(this).removeClass('active');
+                      $(this).addClass('active').siblings().removeClass('active');
+                      asideNavTb();
+                      $("html,body").stop().animate({
+                          "scrollTop": topArr[index] - navHeight - itemPadding
+                      }, 500);
+                  });
+                  //样式同步
+                  function asideNavTb() {
+                      for (var i = 0; i < topArr.length; i++) {
+                          if ($(window).scrollTop() > topArr[i] - $(window).height() / 3) {
+                              $('.detailsjs-cat li').eq(i).addClass('active').siblings().removeClass('active');
+                          } else {
+                              return;
+                          }
+                      }
+                  }
+              
+                  // 滚动事件监听
+                  $(window).scroll(function () {
+                        asideNavTb();
+                  });
+              }
+              subNav();
+
+            var detailsfw = new Swiper('.detailsfw-loop .swiper-container',{
+                loop:true,
+                slidesPerView:3,
+                centeredSlides : true,
+                spaceBetween : 28,
+                navigation: {nextEl:'.detailsfw-next',prevEl:'.detailsfw-prev'},
+                breakpoints:{1000:{spaceBetween:20,},640:{ slidesPerView:1,}}
+            })
+
+            var detailsxz = new Swiper('.detailsxz-loop .swiper-container',{
+                // loop:true,
+                slidesPerView:2,
+                spaceBetween : 28,
+                pagination: {el: '.detailsxz-loop .swiper-pagination',clickable :true},
+                breakpoints:{1000:{spaceBetween:20,},640:{ slidesPerView:1,}}
+            })
+
+        });
+        wow = new WOW({boxClass: 'wow',animateClass: 'animated',offset: 0,mobile: false,live: true});
+        wow.init();
+    </script>
+<script src='/?p=/Do/visits/id/366' async='async'></script>
+</body>
+
+</html>

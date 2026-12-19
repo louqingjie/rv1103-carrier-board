@@ -1,0 +1,141 @@
+# 飞镖视觉载板开工资料包
+
+- 项目：RoboMaster 制导飞镖视觉模块载板
+- 唯一需求文件：[飞镖视觉载板_需求单.md](../飞镖视觉载板_需求单.md)
+- 资料整理日期：2026-12-19
+- 适用阶段：原理图设计（含电源/热估算、3D 可行性、IMU 接口/安装、单板/堆叠与电池形态评估）
+- 说明：本目录是开工参考资料；**要求以需求单为准**。资料如与需求单冲突，先按需求单执行，并在冻结前书面提出差异。
+
+## 1. 先读什么
+
+1. 需求单第 0 节（一页结论）和第 2 节（规范性需求）。
+2. `评审_需求单可行性.md`：子代理识别的 4 项需求冲突；开工前先看。
+3. `01_Luckfox_Pico_Mini/Luckfox-Pico-Mini_Schematic.pdf`、`Luckfox_Pico_Mini_Pinout.webp`、`Luckfox_Pico_Mini.step`。
+4. `02_RV1103/Rockchip_RV1103_Datasheet_V1.5-20251212.pdf`、GPIO/PWM/Pinctrl 手册。
+5. `03_电源与电池/MP2672_Datasheet.pdf`（2S 升压充电/均衡参考）。
+6. `04_IMU/` 两颗 IMU 数据手册。
+7. 其余按需查阅；参考设计在 `05_参考设计/`。
+
+**已确认的关键约束（不要自行放宽）：**
+
+- Mini A/B **两种都兼容**；A 无 SPI NAND、需 SD 启动，B 有 128MB NAND。
+- 2S；正常截止 6.4–6.6V，绝对最低 6.0V，存储参考 7.6V；**不需要 3S**。
+- 电池按 550mAh 2S 软包计算，具体型号/参数不作硬性规定；电池**只有保护板、无均衡**，**载板负责 2S 均衡**；必须能接 BM/平衡线。
+- 成品 2S 包和两个 1S 保护包串联+中点都兼容；1S 板必须书面确认可串联。
+- 舵机 4.0–6.0V 可调；**4V/5V 必须 2A 满载，6V 仅轻载**；不要 3.7V；四路合计峰值 2A。
+- 充电经核心板 USB-C，**5V/3A**；BAT/USB/OFF 三模式；充电时舵机轨关闭，不实现边充边驱动。
+- **PCB 与含核心板/连接器的整体包络都 ≤30×50mm**；无安装孔；用可定制 3D 打印件夹紧。
+- 排针/排母取最低高度；可评估“背面贴片排母 + 过孔”；不采用邮票孔直焊。
+- IMU 按北理工方案 **BMI088 + ADXL375**，共享 SPI0，Linux 直接读取，不加 MCU。
+- 纯硬件 6.4–6.6V 低压切断 + 2S 专用 IC 的 4 档 LED；**Pico ADC 不用于电池检测**。
+- **第 5 节（待决/阻塞）已删除**；Q1–Q28 的甲方答复记录在需求单附录 D.1。
+
+## 2. 目录与文件
+
+### 01_Luckfox_Pico_Mini/
+
+| 文件 | 内容/用途 |
+|---|---|
+| `Luckfox-Pico-Mini_Schematic.pdf` | 官方 Pico Mini 原理图 PDF（Altium 输出，2023-11-20） |
+| `Luckfox_Pico_Mini.step` | 官方 3D STEP 模型；A/B 机械通用 |
+| `Luckfox_Pico_Mini.dwg` | 官方 CAD DWG |
+| `Luckfox_Pico_Mini_Pinout.webp` | 官方引脚图（排针/PWM/SARADC/GPIO 复用） |
+| `Wiki_ADC.html` | 官方 ADC 使用说明（0–1.8V、IIO、pin19/20；本设计按 Q10 不用 ADC 做电池检测） |
+| `Wiki_PWM.html` | 官方 PWM 说明（默认 PWM10_1/PWM11_1 等） |
+| `Wiki_Pinout.html` | 官方外设/引脚入口页 |
+| `Wiki_Power_FAQ.html` | 官方供电 FAQ（VBUS/VSYS 电压范围/供电建议） |
+| `Wiki_GPIO.html`、`Wiki_UART.html` | 官方 GPIO/UART 使用说明 |
+| `Wiki_SD.html` | 官方 microSD 使用说明 |
+| `Wiki_CSI_Camera.html` | 官方 CSI 相机文档入口 |
+| `Wiki_Downloads.html` | 官方资料下载入口 |
+| `Luckfox_Product_Page.html` | 官方 Mini A 产品页快照（A/B 差异以规格书/Q1 为准） |
+
+### 02_RV1103/
+
+| 文件 | 内容/用途 |
+|---|---|
+| `Rockchip_RV1103_Datasheet_V1.5-20251212.pdf` | RV1103 数据手册（封装、引脚、电气、接口能力） |
+| `Rockchip_RV1103_User_Manual_GPIO.pdf` | RV1103 GPIO 用户手册 |
+| `Rockchip_Developer_Guide_Linux_PWM_CN.pdf` | Linux PWM 开发指南 |
+| `Rockchip_Developer_Guide_Linux_Pinctrl_CN.pdf` | Pinctrl/引脚复用指南 |
+| `Rockchip_Developer_Guide_Linux_SARADC_CN.pdf` | SARADC 开发指南（参考；本设计不用作电池检测） |
+| `Rockchip_Developer_Guide_USB_CN.pdf` | USB 开发指南（Type-C/枚举/烧录参考） |
+| `Rockchip_Developer_Guide_UART_CN.pdf`、`Rockchip_Developer_Guide_I2C_CN.pdf` | UART/I2C 开发指南（调试/备选接口参考） |
+| `Rockchip_Developer_Guide_Linux_Flash_Open_Source_Solution_CN.pdf` | 启动/烧录/Flash 方案 |
+| `Rockchip_Developer_Guide_SDMMC_SDIO_eMMC_CN.pdf` | SD/eMMC 接口指南 |
+| `Rockchip_Quick_Start_Linux_IPC_SDK_CN.pdf` | Linux IPC SDK 快速开始 |
+| `Rockchip_RV1106_RV1103_Developer_Guide_Linux_IPC_Sample_CN.pdf` | RV1106/RV1103 IPC 示例 |
+| `Rockchip_RV1106_RV1103_Developer_Guide_Linux_System_Optimization_CN.pdf` | RV1106/RV1103 系统优化 |
+| `RV1103_Product_Page.html` | 瑞芯微 RV1103 产品页快照 |
+
+> **未包含 TRM：** 官方资料仓库没有 RV1103 完整 Technical Reference Manual；公开资料以数据手册 + Linux BSP/GPIO/PWM/Pinctrl 指南为主。若设计确需寄存器级 TRM，请向 Luckfox/Rockchip 渠道申请。不要把 RV1106 或 RV1103B 的文档直接当作 RV1103。
+
+### 03_电源与电池/
+
+| 文件 | 内容/用途 |
+|---|---|
+| `MP2672_Datasheet.pdf` | MPS MP2672：2 节串联升压充电、NVDC、电量平衡、NTC、I2C/独立模式 |
+| `MP2672_Product_Page.html` | MP2672 产品页快照 |
+| `HM1162_2S_4LED_Indicator.pdf` | 2S 4LED 电量指示 IC 候选（华之美，VDD 5V、Key/chg_en；需核对自动显示时间/按键逻辑） |
+
+> MP2672 是参考方案，不是唯一指定器件；但**载板必须负责 2S 均衡**，且必须能接 BM/平衡线。MP2672/MP2672A 的输入限流、NTC、I2C/独立模式在选型时核对。
+
+### 04_IMU/
+
+| 文件 | 内容/用途 |
+|---|---|
+| `BMI088_Datasheet.pdf` | Bosch BMI088 数据手册（±24g、±2000°/s、SPI mode0/3、10MHz） |
+| `ADXL375_Datasheet.pdf` | ADI ADXL375 数据手册（±200g、3/4 线 SPI + I2C、5MHz、mode3） |
+
+### 05_参考设计/
+
+| 文件 | 内容/用途 |
+|---|---|
+| `DreamChaser.html` | 北理工 RM2026 制导镖公开文章：550mAh 2S、MP2672、BMI088+ADXL375 |
+| `HERO.html` | 哈工大（威海）HERO 制导镖公开文章：IMU406、视觉+MCU 架构 |
+| `1S_protection_series.html` | 单节保护板串联风险参考 |
+| `RION_IMU406.html` | RION IMU406 产品页（备选/对照，不是默认方案） |
+
+### 06_SDK与工具/
+
+| 文件 | 内容/用途 |
+|---|---|
+| `Luckfox_Pico_SDK_README.md` | Luckfox Pico SDK README（Buildroot/Ubuntu 环境、编译说明） |
+| `SDK_HEAD.txt` | 抓取时的 SDK 仓库 HEAD commit |
+| `SDK_链接.md` | SDK/Gitee/镜像与相关文档链接 |
+
+## 3. 来源与版本
+
+- Luckfox 文档/硬件仓库：[LuckfoxTECH/Luckfox-Pico-docs](https://github.com/LuckfoxTECH/Luckfox-Pico-docs)，抓取时 HEAD：`83bb69a1cc08c8c5f66a67be17a5f1f3ac5bf98e`。
+- 该仓库 `Hardware/`：Pico Mini 原理图、DWG、STEP；`Docs/`：RV1103 数据手册、Linux BSP 指南。
+- Luckfox Pico SDK：[LuckfoxTECH/luckfox-pico](https://github.com/LuckfoxTECH/luckfox-pico)，抓取时 HEAD：`824b817f889c2cbff1d48fcdb18ab494a68f69d1`；本包只放 README 和链接，不克隆完整 SDK（体积大）。
+- MP2672 数据手册/产品页：MPS 官方页面（数据手册文档 ID 6229）。
+- BMI088：Bosch Sensortec 官方数据手册。
+- ADXL375：Analog Devices 官方数据手册。
+- 参考文章：RoboMaster 论坛、EEPW、RION 官方页面；保存为 HTML 快照，后续若页面更新以在线原文为准。
+
+## 4. 缺口与注意事项
+
+1. **Pico Mini 原理图源文件不公开**：官方仅提供 PDF；本包已放官方 PDF。论坛回复明确说明原理图源文件不作为公开内容。
+2. **没有单独的 Pico Mini “assembly drawing/DXF”**：本包提供官方 DWG、STEP、原理图 PDF 和官方引脚图；如甲方要求装配图/DXF，需另向 Luckfox 索取或由设计方用官方 STEP 生成。
+3. **完整 SDK 未打包**：需要固件/设备树/内核的开发人员从 `06_SDK与工具/SDK_链接.md` 拉取；本阶段原理图设计主要用硬件 PDF、STEP 和 BSP 指南。
+4. **具体 4LED IC、低压切断比较器/负载开关、充电器、DC-DC、保护器件尚未选定**：本包给出的是架构和候选参考（含 HM1162 数据手册）；设计方需在原理图冻结前给出器件型号、阈值、静态电流、热/压降计算。HM1162 是 5V 供电、上电自检约 1s、Key 电平显示，和需求单“上电自动 3–5s + 按键”存在行为差异，需加单稳/锁存或调整需求单。
+5. **电池只有保护板、无均衡**：设计方必须把 2S 均衡放在载板（充电器集成或外置），并验证与 1S 保护板/成品 2S 保护板兼容；不能假设包内自带均衡。
+6. **没有 Pico Mini 官方功耗表**：核心板/相机/舵机实际电流需样机实测；5V/3A 输入预算按需求单计算，不能把 MP2672 的 2A 充电能力当作默认值。
+7. **3D 打印夹紧件、实际电池、舵机型号/线序、固件由甲方/整机侧提供/确认**；本包不含这些实物/模型。MP2672 评估板资料因目标站点拒绝下载未包含；以 MP2672 数据手册/官方页面为准。
+8. **HTML 快照**是网页保存件，样式/动态内容可能离线不完整；关键 PDF 已本地化，网页链接见上。
+
+## 5. 可行性评审
+
+子代理对需求单的独立评审报告见 [`评审_需求单可行性.md`](评审_需求单可行性.md)；其中列出 4 项需要甲方拍板的需求冲突（VBUS 隔离/机械互锁、1S 保护板串联与 2S 充电/均衡、6.4–6.6V 截止与 550mAh 参数、最小高度排母与 microSD 空间）。**开工前先读这份报告**；在甲方确认前，不要把其中的待定解释当作最终设计输入。
+
+## 6. 校验与使用
+
+- `SHA256SUMS.txt` 是本目录内文件的校验和；开工前可运行 `sha256sum -c SHA256SUMS.txt` 核对。
+- 读取顺序：需求单 → 01 核心板/3D → 02 RV1103 → 03 电池/充电 → 04 IMU → 05 参考设计。
+- 若发现资料与需求单冲突，或想到任何替代方案，按需求单的冻结前书面变更流程处理，不得自行修改需求。
+- 资料版权归各原厂/作者所有，仅供本项目设计参考；对外转发前请确认授权。
+
+---
+
+> 需求单中的 Q1–Q28 已全部答复，原第 5 节已删除。若后续需要新增资料或发现缺件，直接在本目录补充并在提交说明中记录来源/日期。

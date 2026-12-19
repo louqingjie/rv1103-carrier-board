@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<!--[if IE 8 ]><html dir="ltr" lang="en" class="ie8"><![endif]-->
+<!--[if IE 9 ]><html dir="ltr" lang="en" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<html dir="ltr" lang="en">
+<!--<![endif]-->
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory</title>
+<base href="https://www.luckfox.com/" />
+<meta name="description" content="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+<meta name="keywords" content="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+
+<link rel="stylesheet" href="catalog/view/theme/luckfox/stylesheet/style.min.css">
+<link rel="stylesheet" href="catalog/view/theme/luckfox/stylesheet/icon.min.css">
+
+<script src="catalog/view/javascript/jquery/jquery-2.1.1.min.js" type="text/javascript" defer></script>
+<script src="catalog/view/theme/luckfox/js/ls.bgset.min.js" type="text/javascript" defer></script>
+<script src="catalog/view/theme/luckfox/js/lazysizes.min.js" type="text/javascript" defer></script>
+<script src="catalog/view/theme/luckfox/bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="catalog/view/theme/luckfox/js/toast.js" type="text/javascript" defer></script>
+<script src="catalog/view/theme/luckfox/js/common.js" type="text/javascript" defer></script>
+<script src="catalog/view/theme/luckfox/js/luckfox.js" type="text/javascript" defer></script>
+
+
+<link href="catalog/view/theme/luckfox/stylesheet/devkit.min.css" type="text/css" rel="stylesheet" media="screen" />
+<link href="https://www.luckfox.com/Luckfox-Pico-Mini-A" rel="canonical" />
+<link href="https://www.luckfox.com/image/catalog/luckfox-ico.png" rel="icon" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XMVYSM172R"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XMVYSM172R');
+</script>
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/66f608f3e5982d6c7bb53c42/1i8oh5ubq';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+</head>
+<body>
+<div id="toast-container" class="toast-container position-fixed top-0 end-0 p-5" style="margin-top: 5rem;">
+
+</div>
+<div id="toastTemplate" class="toast" role="alert" aria-live="assertive" aria-atomic="true" style="display: none;">
+    <div class="toast-header border-bottom">
+      <i class="icon me-1"></i>
+      <strong class="toast-title me-auto d-flex align-items-center"></strong>
+      <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close Toast"></button>
+    </div>
+    <div class="toast-body">
+    </div>
+</div>
+<div id="text-loadding" class="d-none">Loading...</div>
+<div id="toastTemplateSimple" class="toast align-items-center border-0" role="alert" aria-live="assertive" aria-atomic="true" style="display: none;">
+  <div class="d-flex">
+    <div class="toast-body">
+    </div>
+    <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close Toast"></button>
+  </div>
+</div>
+<header class="lf-header position-sticky top-0 start-0 w-100 border-bottom z-3 bg-white" role="banner">
+  <div class="p-0 ">
+    <div class="bg-dark">
+      <div class="container-lg">
+        <div class="row">
+          <div class="col gx-0 gx-lg-4">
+            <div class="d-flex justify-content-between text-white">
+                <div class="d-flex align-items-center gap-3">
+                  <a target="_blank" class="link-light link-opacity-75-hover ps-2 ps-lg-0" href="https://forums.luckfox.com/">Forums</a>
+                  <a target="_blank" class="link-light link-opacity-75-hover" href="https://wiki.luckfox.com/">Wiki</a>
+                                  </div>
+                <div class="d-flex align-items-center">
+                                    <span class="d-none d-lg-block">
+                    <span><a href="https://www.luckfox.com/index.php?route=product/compare" class="btn bg-dark px-2 link-light link-opacity-75-hover" id="compare-total" title="Comparison">Comparison</a></span>
+                    <span><a href="https://www.luckfox.com/index.php?route=account/wishlist" class="btn bg-dark px-2 link-light link-opacity-75-hover" id="wishlist-total" title="Wish List (0)">Wish List (0)</a></span>
+                    <span><a href="https://www.luckfox.com/index.php?route=account/order" class="btn bg-dark px-2 link-light link-opacity-75-hover">Order History</a></span>
+                    <span><a href="https://www.luckfox.com/index.php?route=account/account" class="btn bg-dark px-2 link-light link-opacity-75-hover">My Account</a></span>
+                  </span>
+                  <span><a href="https://www.luckfox.com/index.php?route=account/login" class="btn bg-dark px-2 link-light link-opacity-75-hover">Login/Register</a></span>
+                                    <div class="">
+  <form action="https://www.luckfox.com/index.php?route=common/currency/currency" method="post" enctype="multipart/form-data" id="form-currency">
+    <div class="dropdown">
+      <button class="btn bg-white dropdown-toggle rounded-0 border-0 text-white" style="--bs-bg-opacity: .2;" data-toggle="dropdown" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                     $ <span class="d-none d-lg-inline-block">US Dollar</span>
+                  </button>
+      <ul class="dropdown-menu dropdown-menu-end">
+                        <li>
+          <button class="currency-select dropdown-item py-3" type="button" name="EUR">€ Euro</button>
+        </li>
+                                <li>
+          <button class="currency-select dropdown-item py-3" type="button" name="GBP">£ Pound Sterling</button>
+        </li>
+                                <li>
+          <button class="currency-select dropdown-item py-3" type="button" name="USD">$ US Dollar</button>
+        </li>
+                      </ul>
+    </div>
+    <input type="hidden" name="code" value="" />
+    <input type="hidden" name="redirect" value="https://www.luckfox.com/Luckfox-Pico-Mini-A" />
+  </form>
+</div>
+ 
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container-lg">
+      <div class="row">
+        <div class="col gx-0 gx-lg-4">
+            <div class="d-flex justify-content-center justify-content-between py-2 py-lg-4">
+              <div class="order-1 d-flex p-0 d-lg-none button-search">
+                <button class="btn d-flex align-items-center justify-content-center" type="button"><i class="icon icon-search"></i></button>
+              </div>
+              <div id="logo" class="order-2 order-lg-1 d-flex align-items-center logo" href="#"><a class="navbar-brand" href="/"><img src="https://www.luckfox.com/image/catalog/luckfox-100px.png" title="LUCKFOX" alt="LUCKFOX" class="" /></a>              </div>
+              <div class="order-lg-2 topsearch d-none d-lg-flex">
+                <div class="input-group p-3 p-lg-0" id="search" role="search">
+                  <select id="search_cat" name="search_cat" class="form-select d-none d-lg-block" aria-label="Default select example">
+  <option value="0" selected="selected">All</option>
+    <option value="205" >Development Board</option>
+    <option value="228" >Displays</option>
+    <option value="239" >Misc Modules</option>
+  </select>
+<input class="form-control py-3 py-lg-0" type="text" name="search" value="" placeholder="Search" aria-label="Search" />
+<button class="btn btn-dark border border-start-0 d-flex align-items-center justify-content-center px-3 px-lg-5" type="button"  aria-label="Search"><i class="icon icon-search"></i></button>
+                </div>
+              </div>
+              <div class="order-3 order-lg-4 d-lg-none">
+                <button id="mobile-menu-button" class="btn" type="button">
+                  <i class="icon icon-menu"></i>
+                </button>
+              </div>
+              <div class="d-none order-lg-3 d-lg-flex justify-content-between car-box">
+                <div id="cart" class="dropdown top-cart d-flex align-items-center position-relative">
+  <button id="minicart-btn" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" class="btn border-0 dropdown-toggle position-relative d-flex align-items-center px-3">
+    <div class="px-1">
+      <span class="d-block fs-7" style="text-align:right">Totals</span>
+      <span id="cart-total-price" class="fw-bold position-relative" style="top:-4px;left:-2px">$0.00</span>
+    </div>
+    <span><i class="icon icon-shopping-cart text-dark"></i><span id="cart-total" class="d-block rounded-pill position-absolute bg-lf-primary text-white end-0 top-0 fw-bold">0</span></span>
+  </button>
+  <ul id="cart-dropdown-menu" class="cart-dropdown-menu dropdown-menu dropdown-menu-end shadow-lg p-0">
+        <li>
+      <p class="text-center my-5">Your shopping cart is empty!</p>
+    </li>
+      </ul>
+</div>
+
+              </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lf-navbar-bg bg-black bg-opacity-75 w-100 h-100 position-fixed top-0 d-lg-none close-mible-menu" style="display:none"></div>
+  <nav class="lf-navbar bg-white d-none d-lg-block" role="navigation">
+    <div class="mobile-logo bg-dark px-3 d-flex align-items-center justify-content-between d-lg-none">
+      <a class="logo" href="/"><img src="https://www.luckfox.com/image/catalog/luckfox-100px.png" title="LUCKFOX" alt="LUCKFOX" class="" /></a>          <div data-bs-theme="dark">
+            <button type="button" class="btn-close close-mible-menu"></button>
+          </div>
+    </div>
+    <div class="container mobile-menu-content overflow-auto">
+      <div class="row">
+        <div class="col">
+          <div class="overflow-hidden">
+            <div class="position-relative" id="lf-mobile-menu-content">
+              <div class="d-lg-none all-category d-lg-inline-block bg-light p-3 my-3 rounded-2">
+                <div class="d-flex justify-content-between">
+                  <div><span class="d-flex align-items-center"><i class="icon icon-menu me-3"></i>All Products</span></div>
+                  <div id="mobile-allbutton" class="flex-fill d-flex justify-content-end"><i class="icon icon-arrow-down"></i></div>
+                </div>
+              </div>
+              <ul class="lf-dropdown-menu lf-menu-mobile d-lg-none list-style-none px-3 mb-0 border-bottom" style="display:none">
+                              <li class="lf-nav-item has-dropdown">
+      <div class="d-flex px-lg-3"><a class="lf-nav-link link-dark px-0 py-3 py-lg-2 d-inline-block lf-dropdown-toggle flex-lg-fill" href="https://www.luckfox.com/Mini-PC">Development Board</a><span class="has-child d-flex align-items-center justify-content-end"><i class="icon-menu-arrow-right"></i></span></div>
+      <div class="lf-dropdown-menu rounded-2 bg-white second-dropdown">
+        <ul class="mt-0 list-style-none px-3 px-lg-0">
+                                  <li class="lf-menu-back d-lg-none"><a class="lf-dropdown-item lf-dropdown-toggle py-4 py-lg-2 d-inline-flex align-items-center flex-lg-fill"><i class="icon-menu-arrow-left"></i><span class="ms-3">Development Board</span></a><div class="border-top"></div></li>
+            <li class="lf-nav-item has-dropdown">
+              <div class="d-flex px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item lf-dropdown-toggle py-3 py-lg-2 d-inline-block flex-lg-fill" href="https://www.luckfox.com/index.php?route=product/category&amp;path=205_210">Linux Boards / Modules</a><span class="has-child d-flex align-items-center justify-content-end"><i class="icon-menu-arrow-right"></i></span></div>
+                            <div class="lf-dropdown-menu rounded-2 bg-white third-dropdown top-0">
+                <ul class="list-style-none px-3 px-lg-0">
+                  <li class="lf-menu-back d-lg-none"><a class="lf-dropdown-item lf-dropdown-toggle py-4 d-inline-flex align-items-center"><i class="icon-menu-arrow-left"></i><span class="ms-3">Linux Boards / Modules</span></a><div class="border-top"></div></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=205_210_247">Luckfox Aura (RV1126B)</a></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=205_210_232">Luckfox Pico (RV1106/RV1103)</a></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=205_210_242">Luckfox Lyra</a></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=205_210_234">Core3576</a></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=205_210_244">Compute Module 5</a></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=205_210_223">Core3566</a></li>
+                                  </ul>
+              </div>
+                          </li>
+                                        </ul>
+      </div>
+    </li>
+                <li class="lf-nav-item has-dropdown">
+      <div class="d-flex px-lg-3"><a class="lf-nav-link link-dark px-0 py-3 py-lg-2 d-inline-block lf-dropdown-toggle flex-lg-fill" href="https://www.luckfox.com/Displays">Displays</a><span class="has-child d-flex align-items-center justify-content-end"><i class="icon-menu-arrow-right"></i></span></div>
+      <div class="lf-dropdown-menu rounded-2 bg-white second-dropdown">
+        <ul class="mt-0 list-style-none px-3 px-lg-0">
+                                  <li class="lf-menu-back d-lg-none"><a class="lf-dropdown-item lf-dropdown-toggle py-4 py-lg-2 d-inline-flex align-items-center flex-lg-fill"><i class="icon-menu-arrow-left"></i><span class="ms-3">Displays</span></a><div class="border-top"></div></li>
+            <li class="lf-nav-item has-dropdown">
+              <div class="d-flex px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item lf-dropdown-toggle py-3 py-lg-2 d-inline-block flex-lg-fill" href="https://www.luckfox.com/Displays/LCD-Panel">LCD Panel</a><span class="has-child d-flex align-items-center justify-content-end"><i class="icon-menu-arrow-right"></i></span></div>
+                            <div class="lf-dropdown-menu rounded-2 bg-white third-dropdown top-0">
+                <ul class="list-style-none px-3 px-lg-0">
+                  <li class="lf-menu-back d-lg-none"><a class="lf-dropdown-item lf-dropdown-toggle py-4 d-inline-flex align-items-center"><i class="icon-menu-arrow-left"></i><span class="ms-3">LCD Panel</span></a><div class="border-top"></div></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=228_229_236">11.6&quot; - 21.5&quot;</a></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=228_229_245">22&quot; - 31.5&quot;</a></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=228_229_237">4&quot; - 10.1&quot;</a></li>
+                                  </ul>
+              </div>
+                          </li>
+                                        </ul>
+      </div>
+    </li>
+                <li class="lf-nav-item has-dropdown">
+      <div class="d-flex px-lg-3"><a class="lf-nav-link link-dark px-0 py-3 py-lg-2 d-inline-block lf-dropdown-toggle flex-lg-fill" href="https://www.luckfox.com/index.php?route=product/category&amp;path=239">Misc Modules</a><span class="has-child d-flex align-items-center justify-content-end"><i class="icon-menu-arrow-right"></i></span></div>
+      <div class="lf-dropdown-menu rounded-2 bg-white second-dropdown">
+        <ul class="mt-0 list-style-none px-3 px-lg-0">
+                                  <li class="lf-menu-back d-lg-none"><a class="lf-dropdown-item lf-dropdown-toggle py-4 py-lg-2 d-inline-flex align-items-center flex-lg-fill"><i class="icon-menu-arrow-left"></i><span class="ms-3">Misc Modules</span></a><div class="border-top"></div></li>
+            <li class="lf-nav-item has-dropdown">
+              <div class="d-flex px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item lf-dropdown-toggle py-3 py-lg-2 d-inline-block flex-lg-fill" href="https://www.luckfox.com/index.php?route=product/category&amp;path=239_240">Cameras</a><span class="has-child d-flex align-items-center justify-content-end"><i class="icon-menu-arrow-right"></i></span></div>
+                            <div class="lf-dropdown-menu rounded-2 bg-white third-dropdown top-0">
+                <ul class="list-style-none px-3 px-lg-0">
+                  <li class="lf-menu-back d-lg-none"><a class="lf-dropdown-item lf-dropdown-toggle py-4 d-inline-flex align-items-center"><i class="icon-menu-arrow-left"></i><span class="ms-3">Cameras</span></a><div class="border-top"></div></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=239_240_241">Cameras</a></li>
+                                  </ul>
+              </div>
+                          </li>
+                                        </ul>
+      </div>
+    </li>
+        
+              </ul>
+              <ul class="d-flex flex-column flex-lg-row px-0 list-style-none mb-0">
+                <li class="all-category all-category-desk d-none d-lg-flex align-items-center bg-light px-3 py-2"><div class="d-flex justify-content-between w-100"><span class="d-flex align-items-center"><i class="icon icon-menu me-3"></i>All Products</span><span><i class="icon icon-arrow-down"></i></span></div></li>
+                <li class="d-none d-lg-inline-flex align-items-center"><a href="/" class="d-block py-2 px-3 lf-nav-link link-dark">Home</a></li>
+                <li class="d-inline-flex align-items-center"><a href="https://www.luckfox.com/index.php?route=extension/module/luckfox_latest" class="d-block py-3 px-3 lf-nav-link link-dark">New Arrivals</a></li>
+                <li class="d-inline-flex align-items-center"><a href="https://www.luckfox.com/index.php?route=information/contact" class="d-block py-3 px-3 lf-nav-link link-dark">Contact Us</a></li>
+                                                    <li class="d-inline-flex align-items-center"><a href="https://www.luckfox.com/Shipping" class="d-block py-3 px-3 lf-nav-link link-dark">Shipping</a></li>
+                                    <li class="d-inline-flex align-items-center"><a href="https://www.luckfox.com/returns-policy" class="d-block py-3 px-3 lf-nav-link link-dark">Returns &amp; Refunds</a></li>
+                                                                </ul>
+              <div class="d-lg-none">
+                <div class="border-top my-3"></div>
+                <p class="px-3 text-secondary fs-7" id='powerd-head'>
+                                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container position-relative d-none d-lg-block">
+    <ul class="lf-dropdown-menu lf-menu-desk list-style-none p-0 position-absolute rounded-2 bg-white shadow py-lg-2">
+                  <li class="lf-nav-item has-dropdown">
+      <div class="d-flex px-lg-3"><a class="lf-nav-link link-dark px-0 py-3 py-lg-2 d-inline-block lf-dropdown-toggle flex-lg-fill" href="https://www.luckfox.com/Mini-PC">Development Board</a><span class="has-child d-flex align-items-center justify-content-end"><i class="icon-menu-arrow-right"></i></span></div>
+      <div class="lf-dropdown-menu rounded-2 bg-white second-dropdown">
+        <ul class="mt-0 list-style-none px-3 px-lg-0">
+                                  <li class="lf-menu-back d-lg-none"><a class="lf-dropdown-item lf-dropdown-toggle py-4 py-lg-2 d-inline-flex align-items-center flex-lg-fill"><i class="icon-menu-arrow-left"></i><span class="ms-3">Development Board</span></a><div class="border-top"></div></li>
+            <li class="lf-nav-item has-dropdown">
+              <div class="d-flex px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item lf-dropdown-toggle py-3 py-lg-2 d-inline-block flex-lg-fill" href="https://www.luckfox.com/index.php?route=product/category&amp;path=205_210">Linux Boards / Modules</a><span class="has-child d-flex align-items-center justify-content-end"><i class="icon-menu-arrow-right"></i></span></div>
+                            <div class="lf-dropdown-menu rounded-2 bg-white third-dropdown top-0">
+                <ul class="list-style-none px-3 px-lg-0">
+                  <li class="lf-menu-back d-lg-none"><a class="lf-dropdown-item lf-dropdown-toggle py-4 d-inline-flex align-items-center"><i class="icon-menu-arrow-left"></i><span class="ms-3">Linux Boards / Modules</span></a><div class="border-top"></div></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=205_210_247">Luckfox Aura (RV1126B)</a></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=205_210_232">Luckfox Pico (RV1106/RV1103)</a></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=205_210_242">Luckfox Lyra</a></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=205_210_234">Core3576</a></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=205_210_244">Compute Module 5</a></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=205_210_223">Core3566</a></li>
+                                  </ul>
+              </div>
+                          </li>
+                                        </ul>
+      </div>
+    </li>
+                <li class="lf-nav-item has-dropdown">
+      <div class="d-flex px-lg-3"><a class="lf-nav-link link-dark px-0 py-3 py-lg-2 d-inline-block lf-dropdown-toggle flex-lg-fill" href="https://www.luckfox.com/Displays">Displays</a><span class="has-child d-flex align-items-center justify-content-end"><i class="icon-menu-arrow-right"></i></span></div>
+      <div class="lf-dropdown-menu rounded-2 bg-white second-dropdown">
+        <ul class="mt-0 list-style-none px-3 px-lg-0">
+                                  <li class="lf-menu-back d-lg-none"><a class="lf-dropdown-item lf-dropdown-toggle py-4 py-lg-2 d-inline-flex align-items-center flex-lg-fill"><i class="icon-menu-arrow-left"></i><span class="ms-3">Displays</span></a><div class="border-top"></div></li>
+            <li class="lf-nav-item has-dropdown">
+              <div class="d-flex px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item lf-dropdown-toggle py-3 py-lg-2 d-inline-block flex-lg-fill" href="https://www.luckfox.com/Displays/LCD-Panel">LCD Panel</a><span class="has-child d-flex align-items-center justify-content-end"><i class="icon-menu-arrow-right"></i></span></div>
+                            <div class="lf-dropdown-menu rounded-2 bg-white third-dropdown top-0">
+                <ul class="list-style-none px-3 px-lg-0">
+                  <li class="lf-menu-back d-lg-none"><a class="lf-dropdown-item lf-dropdown-toggle py-4 d-inline-flex align-items-center"><i class="icon-menu-arrow-left"></i><span class="ms-3">LCD Panel</span></a><div class="border-top"></div></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=228_229_236">11.6&quot; - 21.5&quot;</a></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=228_229_245">22&quot; - 31.5&quot;</a></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=228_229_237">4&quot; - 10.1&quot;</a></li>
+                                  </ul>
+              </div>
+                          </li>
+                                        </ul>
+      </div>
+    </li>
+                <li class="lf-nav-item has-dropdown">
+      <div class="d-flex px-lg-3"><a class="lf-nav-link link-dark px-0 py-3 py-lg-2 d-inline-block lf-dropdown-toggle flex-lg-fill" href="https://www.luckfox.com/index.php?route=product/category&amp;path=239">Misc Modules</a><span class="has-child d-flex align-items-center justify-content-end"><i class="icon-menu-arrow-right"></i></span></div>
+      <div class="lf-dropdown-menu rounded-2 bg-white second-dropdown">
+        <ul class="mt-0 list-style-none px-3 px-lg-0">
+                                  <li class="lf-menu-back d-lg-none"><a class="lf-dropdown-item lf-dropdown-toggle py-4 py-lg-2 d-inline-flex align-items-center flex-lg-fill"><i class="icon-menu-arrow-left"></i><span class="ms-3">Misc Modules</span></a><div class="border-top"></div></li>
+            <li class="lf-nav-item has-dropdown">
+              <div class="d-flex px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item lf-dropdown-toggle py-3 py-lg-2 d-inline-block flex-lg-fill" href="https://www.luckfox.com/index.php?route=product/category&amp;path=239_240">Cameras</a><span class="has-child d-flex align-items-center justify-content-end"><i class="icon-menu-arrow-right"></i></span></div>
+                            <div class="lf-dropdown-menu rounded-2 bg-white third-dropdown top-0">
+                <ul class="list-style-none px-3 px-lg-0">
+                  <li class="lf-menu-back d-lg-none"><a class="lf-dropdown-item lf-dropdown-toggle py-4 d-inline-flex align-items-center"><i class="icon-menu-arrow-left"></i><span class="ms-3">Cameras</span></a><div class="border-top"></div></li>
+                                        <li class="lf-nav-item overflow-hidden px-lg-3"><a class="lf-nav-link link-dark lf-dropdown-item py-3 py-lg-2 d-block" href="https://www.luckfox.com/index.php?route=product/category&amp;path=239_240_241">Cameras</a></li>
+                                  </ul>
+              </div>
+                          </li>
+                                        </ul>
+      </div>
+    </li>
+        
+    </ul>
+  </div>
+  <div class="mobile-topsearch d-lg-none bg-white fixed-top hide">
+    <div class="p-3"><button type="button" class="btn-close button-search" aria-label="Close"></button></div>
+    <div class="input-group p-3 p-lg-0" id="mobile-search" role="search">
+      <input class="form-control py-3 py-lg-0" type="text" name="search" placeholder="Search" aria-label="Search" />
+      <button class="btn btn-dark border border-start-0 d-flex align-items-center justify-content-center px-3 px-lg-5" type="button"><i class="icon icon-search"></i></button>
+    </div>
+    <div class="h-100 button-search"></div>
+  </div>
+</header>
+<script type="application/ld+json">{"@context":"http:\/\/schema.org","@type":"WebSite","url":"https:\/\/www.luckfox.com\/","name":"LUCKFOX","description":"LUCKFOX Technology products cover multiple fields such as microcontrollers, development boards, displays, sensors, wireless communication, and more. These products include Pico, Core3566, Core3576 core boards, LCD screens, touch screens, OLED displays, cameras, and other products of various sizes. Relevant software and documentation are provided for the products to help customers quickly start their development projects and turn their ideas into reality.","potentialAction":{"@type":"SearchAction","target":"https:\/\/www.luckfox.com\/index.php?route=product\/search&amp;search={search}","query-input":"required name=search"}}</script><script type="application/ld+json">{"@context":"http:\/\/schema.org","@type":"Organization","url":"https:\/\/www.luckfox.com\/","logo":"https:\/\/www.luckfox.com\/image\/catalog\/luckfox-100px.png"}</script><script type="application/ld+json">{"@context":"http:\/\/schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/www.luckfox.com\/index.php?route=common\/home"},{"@type":"ListItem","position":2,"name":"Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7\/RISC-V MCU\/NPU\/ISP Processors, onboard 64MB memory","item":"https:\/\/www.luckfox.com\/Luckfox-Pico-Mini-A"}]}</script><script type="application/ld+json">[{"@context":"https:\/\/schema.org\/","@type":"ProductGroup","name":"Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7\/RISC-V MCU\/NPU\/ISP Processors, onboard 64MB memory","description":"Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7\/RISC-V MCU\/NPU\/ISP Processors, onboard 64MB memory","url":"https:\/\/www.luckfox.com\/Luckfox-Pico-Mini-A","productGroupID":"Group-450","brand":{"@type":"Brand","name":"LUCKFOX"},"variesBy":["https:\/\/schema.org\/Flash","https:\/\/schema.org\/Header"],"hasVariant":[{"@type":"Product","sku":"25868","id":"25868","mpn":"Luckfox Pico Mini B M","image":"https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-1-1600x1200.jpg","additional_image_link":["https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-M-5-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-2-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-5-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-M-1-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-M-2-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-3-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-4-1600x1200.jpg"],"name":"Luckfox Pico Mini B M Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7\/RISC-V MCU\/NPU\/ISP Processors, onboard 64MB m","description":"Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7\/RISC-V MCU\/NPU\/ISP Processors, onboard 64MB memory - Luckfox Pico Mini B M LUCKFOX","offers":{"@type":"Offer","url":"https:\/\/www.luckfox.com\/Luckfox-Pico-Mini-A?ci=533","priceCurrency":"USD","price":15.99,"availability":"https:\/\/schema.org\/InStock"},"weight":{"@type":"QuantitativeValue","value":0.012,"unitCode":"kg"},"Flash":"128MB","Header":"with pre-soldered header"},{"@type":"Product","sku":"25722","id":"25722","mpn":"Luckfox Pico Mini B","image":"https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-1-1600x1200.jpg","additional_image_link":["https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-M-5-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-2-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-5-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-M-1-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-M-2-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-3-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-4-1600x1200.jpg"],"name":"Luckfox Pico Mini B Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7\/RISC-V MCU\/NPU\/ISP Processors, onboard 64MB mem","description":"Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7\/RISC-V MCU\/NPU\/ISP Processors, onboard 64MB memory - Luckfox Pico Mini B LUCKFOX","offers":{"@type":"Offer","url":"https:\/\/www.luckfox.com\/Luckfox-Pico-Mini-A?ci=534","priceCurrency":"USD","price":14.99,"availability":"https:\/\/schema.org\/InStock"},"weight":{"@type":"QuantitativeValue","value":0.01,"unitCode":"kg"},"Flash":"128MB","Header":"without header"},{"@type":"Product","sku":"25869","id":"25869","mpn":"Luckfox Pico Mini A M","image":"https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-1-1600x1200.jpg","additional_image_link":["https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-M-5-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-2-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-5-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-M-1-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-M-2-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-3-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-4-1600x1200.jpg"],"name":"Luckfox Pico Mini A M Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7\/RISC-V MCU\/NPU\/ISP Processors, onboard 64MB m","description":"Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7\/RISC-V MCU\/NPU\/ISP Processors, onboard 64MB memory - Luckfox Pico Mini A M LUCKFOX","offers":{"@type":"Offer","url":"https:\/\/www.luckfox.com\/Luckfox-Pico-Mini-A?ci=535","priceCurrency":"USD","price":10.99,"availability":"https:\/\/schema.org\/InStock"},"weight":{"@type":"QuantitativeValue","value":0.012,"unitCode":"kg"},"Flash":"without flash","Header":"with pre-soldered header"},{"@type":"Product","sku":"25721","id":"25721","mpn":"Luckfox Pico Mini A","image":"https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-1-1600x1200.jpg","additional_image_link":["https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-M-5-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-2-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-5-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-M-1-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-M-2-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-3-1600x1200.jpg","https:\/\/www.luckfox.com\/image\/cache\/catalog\/Luckfox-Pico-Mini\/Luckfox-Pico-Mini-A-4-1600x1200.jpg"],"name":"Luckfox Pico Mini A Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7\/RISC-V MCU\/NPU\/ISP Processors, onboard 64MB mem","description":"Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7\/RISC-V MCU\/NPU\/ISP Processors, onboard 64MB memory - Luckfox Pico Mini A LUCKFOX","offers":{"@type":"Offer","url":"https:\/\/www.luckfox.com\/Luckfox-Pico-Mini-A?ci=536","priceCurrency":"USD","price":9.99,"availability":"https:\/\/schema.org\/InStock"},"weight":{"@type":"QuantitativeValue","value":0.013,"unitCode":"kg"},"Flash":"without flash","Header":"without header"}]}]</script>
+<div class="position-fixed top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center z-3 loader visually-hidden"><div class="bg-black bg-opacity-75 p-5 rounded-2"><div class="spinner-border text-white" role="status"><span class="visually-hidden">加载中……</span></div></div></div>
+<div class="luckfox-breadcrumb">
+  <div class="container">
+    <ul class="breadcrumb py-3 mb-0">
+            <li class="breadcrumb-item"><a class="text-reset" href="https://www.luckfox.com/index.php?route=common/home">Home</a></li>
+            <li class="breadcrumb-item"><a class="text-reset" href="https://www.luckfox.com/Luckfox-Pico-Mini-A">Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory</a></li>
+          </ul>
+  </div>
+</div>
+<div id="product-product" class="container-lg my-lg-5">
+  <div class="row">
+    <div id="content" class="col">
+      <div class="row"> 
+        <div class="col-lg-6" id="product-gallery">
+                <div class="d-flex flex-column flex-column-reverse flex-lg-row gap-4 gap-lg-2 mb-4 mb-lg-0">
+
+          <div id="luckfox_thumbnails" class="">
+            <div class="d-grid gap-2"><button onclick="scrollUp();" type="button" class="btn btn-light border btn-sm d-none" style="z-index:1"><i class="fa fa-angle-up"></i></button></div>
+            <ul class="list-unstyled row row-cols-5 row-cols-lg-1 g-2 g-lg-0 lf-thumbnails align-content-start overflow-hidden my-0" style="scroll-behavior: smooth;">
+                            <li class="col mb-lg-2"><img class="lf-thumbnail w-100 border lazyload rounded-2 lf-square" data-lf-thumb="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-1-544x544.jpg" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-1-1600x1200.jpg" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-1-82x82.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" /></li>
+                                            
+                                        <li class="col mb-lg-2 ">
+                    <div class="position-relative">
+                                            <img class="lf-thumbnail w-100 border lazyload rounded-2 lf-square" data-lf-thumb="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-5-544x544.jpg" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-5-1600x1200.jpg" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-5-82x82.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                    </div>
+                    </li>
+
+                
+                                        <li class="col mb-lg-2 ">
+                    <div class="position-relative">
+                                            <img class="lf-thumbnail w-100 border lazyload rounded-2 lf-square" data-lf-thumb="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-2-544x544.jpg" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-2-1600x1200.jpg" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-2-82x82.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                    </div>
+                    </li>
+
+                
+                                        <li class="col mb-lg-2 ">
+                    <div class="position-relative">
+                                            <img class="lf-thumbnail w-100 border lazyload rounded-2 lf-square" data-lf-thumb="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-5-544x544.jpg" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-5-1600x1200.jpg" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-5-82x82.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                    </div>
+                    </li>
+
+                
+                                        <li class="col mb-lg-2 ">
+                    <div class="position-relative">
+                                            <img class="lf-thumbnail w-100 border lazyload rounded-2 lf-square" data-lf-thumb="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-1-544x544.jpg" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-1-1600x1200.jpg" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-1-82x82.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                    </div>
+                    </li>
+
+                
+                                                                                  <li class="col mb-lg-2 ">
+                    <div class="position-relative">
+                                              <div data-bs-toggle="modal" data-bs-target="#luckfox_product_modal" class="more-images-count w-100 h-100 bg-black bg-opacity-75 text-white position-absolute rounded-2 d-none d-lg-flex align-items-center justify-content-center">3 +</div>
+                                            <img class="lf-thumbnail w-100 border lazyload rounded-2 lf-square" data-lf-thumb="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-2-544x544.jpg" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-2-1600x1200.jpg" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-2-82x82.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                    </div>
+                    </li>
+
+                
+                                        <li class="col mb-lg-2 d-lg-none">
+                    <div class="position-relative">
+                                              <div data-bs-toggle="modal" data-bs-target="#luckfox_product_modal" class="more-images-count w-100 h-100 bg-black bg-opacity-75 text-white position-absolute rounded-2 d-none d-lg-flex align-items-center justify-content-center">3 +</div>
+                                            <img class="lf-thumbnail w-100 border lazyload rounded-2 lf-square" data-lf-thumb="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-3-544x544.jpg" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-3-1600x1200.jpg" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-3-82x82.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                    </div>
+                    </li>
+
+                
+                                        <li class="col mb-lg-2 d-lg-none">
+                    <div class="position-relative">
+                                              <div data-bs-toggle="modal" data-bs-target="#luckfox_product_modal" class="more-images-count w-100 h-100 bg-black bg-opacity-75 text-white position-absolute rounded-2 d-none d-lg-flex align-items-center justify-content-center">3 +</div>
+                                            <img class="lf-thumbnail w-100 border lazyload rounded-2 lf-square" data-lf-thumb="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-4-544x544.jpg" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-4-1600x1200.jpg" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-4-82x82.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                    </div>
+                    </li>
+
+                                          </ul>
+            <div class="d-grid gap-2"><button onclick="scrollDown();" type="button" class="btn btn-light border btn-sm d-none"><i class="fa fa-angle-down"></i></button></div>
+          </div>
+          <div id="luckfox_popup_windows" class="popup-windows position-relative">
+                                    <img data-lf-currentimg="0" class="w-100 border lazyload rounded-2" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-1-1600x1200.jpg" data-bs-toggle="modal" data-bs-target="#luckfox_product_modal" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-1-544x544.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" style="cursor:pointer" />
+                                                <img data-lf-currentimg="" class="img-fluid border d-none lazyload rounded-2" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-5-1600x1200.jpg" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-5-544x544.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                        <img data-lf-currentimg="" class="img-fluid border d-none lazyload rounded-2" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-2-1600x1200.jpg" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-2-544x544.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                        <img data-lf-currentimg="" class="img-fluid border d-none lazyload rounded-2" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-5-1600x1200.jpg" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-5-544x544.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                        <img data-lf-currentimg="" class="img-fluid border d-none lazyload rounded-2" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-1-1600x1200.jpg" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-1-544x544.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                        <img data-lf-currentimg="" class="img-fluid border d-none lazyload rounded-2" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-2-1600x1200.jpg" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-2-544x544.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                        <img data-lf-currentimg="" class="img-fluid border d-none lazyload rounded-2" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-3-1600x1200.jpg" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-3-544x544.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                        <img data-lf-currentimg="" class="img-fluid border d-none lazyload rounded-2" data-lf-orgimage="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-4-1600x1200.jpg" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-4-544x544.jpg" src="/catalog/view/theme/luckfox/image/no_image_square.svg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                                  </div>
+        </div>  
+          <div class="modal fade" tabindex="-1"  id="luckfox_product_modal">
+            <div class="modal-dialog modal-fullscreen">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title">Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body d-lg-flex">
+                  <div class="d-none d-lg-flex flex-column gap-2">
+                                          <img data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="0" class="active thumb img-fluid lazyload border" aria-current="true" aria-label="Slide 1" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-1-82x82.jpg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                                                                                  <img data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="1" aria-label="Slide 2" class="thumb img-fluid lazyload border" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-5-82x82.jpg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                                          <img data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="2" aria-label="Slide 3" class="thumb img-fluid lazyload border" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-2-82x82.jpg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                                          <img data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="3" aria-label="Slide 4" class="thumb img-fluid lazyload border" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-5-82x82.jpg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                                          <img data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="4" aria-label="Slide 5" class="thumb img-fluid lazyload border" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-1-82x82.jpg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                                          <img data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="5" aria-label="Slide 6" class="thumb img-fluid lazyload border" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-2-82x82.jpg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                                          <img data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="6" aria-label="Slide 7" class="thumb img-fluid lazyload border" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-3-82x82.jpg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                                          <img data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="7" aria-label="Slide 8" class="thumb img-fluid lazyload border" data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-4-82x82.jpg" title="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory" />
+                                                          </div>
+                  <div id="luckfox_carousel_pd" class="carousel carousel-dark luckfox_carousel_pd flex-fill w-100">
+                    <div class="carousel-indicators mb-0 flex-wrap gap-1" style="bottom:-20px">
+                                          <button type="button" data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                                                                                  <button type="button" data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                          <button type="button" data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                          <button type="button" data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                                          <button type="button" data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                                          <button type="button" data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="5" aria-label="Slide 6"></button>
+                                          <button type="button" data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="6" aria-label="Slide 7"></button>
+                                          <button type="button" data-bs-target="#luckfox_carousel_pd" data-bs-slide-to="7" aria-label="Slide 8"></button>
+                                                            </div>
+                    <div class="carousel-inner">
+                                            <div class="carousel-item active">
+                        <img data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-1-1600x1200.jpg" src="/catalog/view/theme/luckfox/image/no_image.svg" class="d-block img-fluid m-auto lazyload" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory">
+                      </div>
+                                                                                        <div class="carousel-item">
+                        <img data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-5-1600x1200.jpg" src="/catalog/view/theme/luckfox/image/no_image.svg" class="d-block img-fluid m-auto lazyload" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory">
+                      </div>
+                                            <div class="carousel-item">
+                        <img data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-2-1600x1200.jpg" src="/catalog/view/theme/luckfox/image/no_image.svg" class="d-block img-fluid m-auto lazyload" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory">
+                      </div>
+                                            <div class="carousel-item">
+                        <img data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-5-1600x1200.jpg" src="/catalog/view/theme/luckfox/image/no_image.svg" class="d-block img-fluid m-auto lazyload" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory">
+                      </div>
+                                            <div class="carousel-item">
+                        <img data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-1-1600x1200.jpg" src="/catalog/view/theme/luckfox/image/no_image.svg" class="d-block img-fluid m-auto lazyload" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory">
+                      </div>
+                                            <div class="carousel-item">
+                        <img data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-2-1600x1200.jpg" src="/catalog/view/theme/luckfox/image/no_image.svg" class="d-block img-fluid m-auto lazyload" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory">
+                      </div>
+                                            <div class="carousel-item">
+                        <img data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-3-1600x1200.jpg" src="/catalog/view/theme/luckfox/image/no_image.svg" class="d-block img-fluid m-auto lazyload" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory">
+                      </div>
+                                            <div class="carousel-item">
+                        <img data-src="https://www.luckfox.com/image/cache/catalog/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-4-1600x1200.jpg" src="/catalog/view/theme/luckfox/image/no_image.svg" class="d-block img-fluid m-auto lazyload" alt="Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory">
+                      </div>
+                                                                </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#luckfox_carousel_pd" data-bs-slide="prev">
+                      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#luckfox_carousel_pd" data-bs-slide="next">
+                      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+                  </div>
+
+        <div class="col-lg-6">
+          <h1 class="fs-3">Luckfox Pico Mini A RV1103 Linux Micro Development Board, Integrates ARM Cortex-A7/RISC-V MCU/NPU/ISP Processors, onboard 64MB memory</h1>
+          <h3 class="fs-6"></h3>
+          <div class="d-flex justify-content-between my-4">
+            <ul id="lf-pd-info" class="list-unstyled mb-0 flex-fill">
+                                        <li><span class="lf-pdlist-title my-1 d-inline-block">Brand:</span><a href="https://www.luckfox.com/luckfox">LUCKFOX</a></li>
+                            <li><span class="lf-pdlist-title my-1 d-inline-block">Battery:</span>Not included</li>
+                        </ul>
+                        <div>
+              <a class="text-center icon-link flex-column link-dark" href="https://wiki.luckfox.com/Luckfox-Pico-Plus-Mini" target="_blank">
+                <img src="catalog/view/theme/luckfox/image/wiki-ico.svg" />
+                <span>Wiki Page</span>
+              </a>
+            </div>
+                      </div>
+                    <div class="border-top"></div>
+                    <ul class="list-unstyled my-4">
+            <li>
+              <div class="d-flex align-items-end">
+              <h3 class="fs-1 mb-0"><strong id="comb-price" class="text-lf-primary">$9.99</strong></h3>
+                            <div id="product-stock">
+                            </div>
+            </li>
+            <li class="my-2">
+                                    </li>
+                                        <li><span class="text-secondary">Price Range $9.99 - $16.99</span></li>
+                      </ul>
+                    <div id="product">                                                             <div class="form-group required  my-4">
+              <label class="control-label">Flash</label>
+              <div class="d-flex gap-2 flex-wrap" id="input-option17124">                 <div class="radio">
+                  <input class="btn-check" type="radio" name="option[17124]" value="20724" id="20724" />
+                  <label class="btn btn-outline-dark border lf-pdlist-title" for="20724">
+                                      
+                    without flash
+                     </label>
+                </div>
+                                <div class="radio">
+                  <input class="btn-check" type="radio" name="option[17124]" value="20723" id="20723" />
+                  <label class="btn btn-outline-dark border lf-pdlist-title" for="20723">
+                                      
+                    128MB
+                     </label>
+                </div>
+                 </div>
+            </div>
+                                                                                                                                                <div class="form-group required  my-4">
+              <label class="control-label">Header</label>
+              <div class="d-flex gap-2 flex-wrap" id="input-option17123">                 <div class="radio">
+                  <input class="btn-check" type="radio" name="option[17123]" value="20722" id="20722" />
+                  <label class="btn btn-outline-dark border lf-pdlist-title" for="20722">
+                                      
+                    without header
+                     </label>
+                </div>
+                                <div class="radio">
+                  <input class="btn-check" type="radio" name="option[17123]" value="20721" id="20721" />
+                  <label class="btn btn-outline-dark border lf-pdlist-title" for="20721">
+                                      
+                    with pre-soldered header
+                     </label>
+                </div>
+                 </div>
+            </div>
+                                                                                                                                                <div class="border-top"></div>
+            <div class="form-group my-4 border p-3 d-flex flex-column gap-4 rounded-2">
+              <div class="d-flex gap-2 justify-content-between">
+                <div class="luckfox-product-number d-flex" id="input-quantity" style="width: 150px;">
+                  <label style="display:none" class="control-label">Qty</label>
+                  <button data-cart-update-input="-" class="btn btn-light border border-end-0 d-inline-block lf-square rounded-0 rounded-start-2" type="button">-</button>
+                  <input type="text" name="quantity" value="1" size="2" class="form-control border p-0 d-inline-block text-center z-1 rounded-0" />
+                  <button data-cart-update-input="+" class="btn btn-light border border-start-0 d-inline-block lf-square rounded-0 rounded-end-2" type="button">+</button>
+                </div>
+                <input type="hidden" name="product_id" value="450" />
+                <div class="btn-group gap-2 flex-fill">
+                  <button type="button" id="button-cart" data-loading-text="Loading..." class="btn btn-success btn-lg rounded-2 btn-block text-white"><i class="fa fa-shopping-cart "></i> Add to Cart</button>
+                </div>
+              </div>
+              <div>
+                <div style="cursor:pointer" data-toggle="tooltip" aria-label="Add to Wish List" data-bs-original-title="Add to Wish List" class="d-inline-flex align-items-center opacity-75 me-3" onclick="wishlist.add('450');"><i class="icon icon-like"></i><span>Add to Wish List</span></div>
+                <div style="cursor:pointer" data-toggle="tooltip" aria-label="Compare this Product" data-bs-original-title="Add to Wish List"class="d-inline-flex align-items-center opacity-75" onclick="compare.add('450');"><i class="icon icon-compare"></i><span>Compare this Product</span></div>
+              </div>
+            </div>
+                                  </div>
+                </div>
+    </div>
+
+      </div>
+    </div>
+  </div>
+
+
+
+
+    
+
+
+
+        
+
+      <div class="container-lg my-4">
+      <div class="row">
+        <div class="col gx-0 gx-lg-4">
+          <ul class="nav nav-underline border rounded-2 rounded-bottom-0">
+            <li class="nav-item fs-6 ms-3"><a class="nav-link py-3 active" href="#tab-description" data-bs-toggle="tab">Description</a></li>
+                        <li class="nav-item fs-6"><a class="nav-link py-3" href="#tab-specification" data-bs-toggle="tab">Specification</a></li>
+                                    <li class="nav-item fs-6"><a class="nav-link py-3" href="#tab-pack-description" data-bs-toggle="tab">Package Content</a></li>
+                                  </ul>
+          <div class="tab-content p-md-4 border border-top-0 rounded-2 rounded-top-0">
+            <div class="tab-pane active" id="tab-description"><div class="alert alert-danger" role="alert">Prohibited by the manufacturer Rockchip, we're not allowed to ship this product, or to provide any tech support, to the following countries/regions: Russia, Belarus, Cuba, Iran, North Korea, Syria, Crimea, Donetsk and Luhansk regions of Ukraine. (Countries or regions are subject to change based on updates or revisions to export control regulations)</div>
+<div class="itemDesc">
+	
+  <div class="richWrap">
+		
+  	<div>
+      <img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-details-1.jpg" class="lazyload">
+	  <img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-details-3.jpg" class="lazyload">
+    </div>
+    
+  	<div class="pdT" style="background: #000000; color: #fff;">
+    	<div class="richTitle">Specifications</div>
+    	<table class="tabSty-2 mgnTB alignc" style="color: #fff;">
+    	  <tbody>
+    	    <tr>
+    	      <td><strong>Processor</strong></td>
+    	      <td>Cortex <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="76374136475844313e0c">[email&#160;protected]</a> + RISC-V</td>
+  	      </tr>
+    	    <tr>
+    	      <td><strong>NPU</strong></td>
+    	      <td>0.5TOPS, supports int4, int8 and int16</td>
+  	      </tr>
+    	    <tr>
+    	      <td><strong>ISP</strong></td>
+    	      <td>Input 4M @30fps (Max)</td>
+  	      </tr>
+    	    <tr>
+    	      <td><strong>Memory</strong></td>
+    	      <td>64MB DDR2</td>
+  	      </tr>
+    	    <tr>
+    	      <td><strong>USB</strong></td>
+    	      <td>USB 2.0 Host/Device</td>
+  	      </tr>
+    	    <tr>
+    	      <td><strong>Camera</strong></td>
+    	      <td>MIPI CSI 2-lane</td>
+  	      </tr>
+    	    <tr>
+    	      <td><strong>GPIO</strong></td>
+    	      <td>17 × GPIO pins</td>
+  	      </tr>
+    	    <tr>
+    	      <td><strong>Default Storage</strong></td>
+    	      <td>Mini A: TF card (Not included)<br>
+				  Mini B: SPI NAND FLASH (128MB)</td>
+		  </tr>
+  	    </tbody>
+  	  </table>
+		  <br>
+    </div>
+    
+  	<div class="pdT" style="background: #000000; color:#ffffff;">
+    	<div class="richTitle">Version and Pinheader options</div>
+      <img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-details-5.jpg" class="lazyload">
+    </div>
+    
+  	<div class="pdT" style="background: #000000; color:#ffffff;">
+    	<div class="richTitle">Exquisite appearance, compact size</div>
+      <p class="richDesc">
+				Castellated Holes With Immersion Gold Design, Highly Integrated Packaging, Easy To Embed Into Various Product Applications
+			</p>
+      <img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-details-7.jpg" class="lazyload">
+    </div>
+		    
+  	<div class="pdT" style="background: #000000; color:#ffffff;">
+    	<div class="richTitle">Highly integrated and powerful performance</div>
+      <p class="richDesc">
+				Integrates CPU, NPU, ISP and other processors
+			</p>
+    	<img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-details-9.jpg" class="lazyload">
+		<div class="alignl pdTRBL">
+		<ul>
+		<li>Single-core ARM Cortex-A7 32-bit core with integrated NEON and FPU</li>
+		<li>Built-in Rockchip self-developed 4th generation NPU, features high computing precision and supports int4, int8, and int16 hybrid quantization. The computing power of int8 is 0.5 TOPS, and up to 1.0 TOPS with int4</li>
+		<li>Built-in self-developed third-generation ISP3.2, supports 4-Megapixel, with multiple image enhancement and correction algorithms such as HDR, WDR, multi-level noise reduction, etc.</li>
+		<li>Features powerful encoding performance, supports intelligent encoding mode and adaptive stream saving according to the scene, saves more than 50% bit rate of the conventional CBR mode so that the images from camera are high-definition with smaller size, double the storage space</li>
+		<li>Built-in RISC-V MCU supports low power consumption and fast start-up, supports 250ms fast picture capture and loading AI model library at the same time to realize face recognition "in one second"</li>
+		<li>Built-in 16-bit DRAM DDR2, which is capable of sustaining demanding memory bandwidths</li>
+		<li>Integrated with built-in POR, audio codec and MAC PHY</li>
+	  </ul>
+			</div>
+		</div>
+	  
+	  <div class="pdT" style="background: #000000; color:#ffffff;">
+    	<div class="richTitle">Easier to develop</div>
+      <p class="richDesc">
+				Integrates TF card slot and camera interface
+			</p>
+    	<img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-details-11.jpg" class="lazyload">
+		</div>
+	  
+	  <div class="pdT" style="background: #000000; color:#ffffff;">
+    	<div class="richTitle">SLC NAND FLASH</div>
+      <p class="richDesc">
+				For a better user experience
+			</p>
+    	<img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-details-13.jpg" class="lazyload">
+		</div>
+		
+		<div class="pdT" style="background: #000000; color:#ffffff;">
+    	<div class="richTitle">Application Example</div>
+    	<img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-details-15.jpg" class="lazyload">
+		</div>
+	  
+	  <div class="pdT" style="background: #000000; color:#ffffff;">
+    	<div class="richTitle">Suitable for more application scenarios</div>
+    	<img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-details-17.jpg" class="lazyload">
+		</div>
+	  
+	  <div class="pdT" style="background: #000000;">
+    	<div class="richTitle" style="color:#ffffff;">Pin definition</div>
+    	<img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-details-inter.jpg" class="lazyload">
+		</div>
+	  
+  	<div class="pdT" style="background: #000000;">
+    	<div class="richTitle" style="color:#ffffff;">What's On Board</div>
+    	<img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-details-intro.jpg" class="lazyload">
+      <div class="richGridWrap richGridWrap-valignTop richGridWrap-2c alignl subBlock bgGrey">
+        <div>
+          <ol>
+            <li><strong>USB Type-C connector</strong><br>
+			  			for power supply and program burning</li>
+            <li><strong>ACT-LED</strong><br>
+			  			system operation status indicator (in the default system)</li>
+            <li><strong>USER-LED</strong></li>
+            <li><strong>BOOT button</strong><br>
+            Press it when powering on to enter download mode</li>
+          </ol>
+        </div>
+        <div>
+          <ol start="5">
+            <li><strong>SLC NAND FLASH</strong><br>
+			  			Only available on the B version, and reserved pads for A version</li>
+            <li><strong>CSI camera interface</strong><br>
+            MIPI CSI 2-lane</li>
+            <li><strong>TF card slot</strong></li>
+            <li><strong>RV1106</strong><br>
+            Vision processor SoC with built-in ARM Cortex-A7 core</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+    
+  	<div class="pdT" style="background: #000000;">
+    	<div class="richTitle" style="color:#ffffff;">Product Show</div>
+      <img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-details-19.jpg" class="lazyload">
+    </div>
+	  
+	<div class="pdT" style="background: #000000; color:#ffffff;">
+    	<div class="richTitle">outline dimensions</div>
+      <img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-details-size.jpg" class="lazyload">
+		
+    </div>
+	  <br>
+	  
+	  <div>
+      <div class="richTitle">Luckfox Pico Product Selection</div>
+		<table class="tabSty-2 subBlock alignl mgnTB">
+		  <tbody>
+			<tr>
+			  <th>PRODUCT</th>
+			  <th>Main chip</th>
+			  <th>Memory</th>
+			  <th>NPU</th>
+			  <th>ISP</th>
+			  <th>Default Storage</th>
+			  <th>FEATURES</th>
+			</tr>
+			<tr>
+			  <th><a target="_blank" href="/Luckfox-Pico-Mini-A"><img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-10.png" class="lazyload"><br>
+				Luckfox Pico Mini A</a></th>
+			  <td rowspan="4">RV1103G1</td>
+			  <td rowspan="4">64MB</td>
+			  <td rowspan="6">0.5TOPS, supports int4, int8 and int16</td>
+			  <td rowspan="4">Input 4M @30fps (Max)</td>
+			  <td>TF card (Not included)</td>
+			  <td rowspan="2">Onboard Type-C port, MIPI CSI Interface, GPIO, etc.</td>
+			</tr>
+			<tr>
+			  <th><a target="_blank" href="/Luckfox-Pico-Mini-B"><img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-B-10.png" class="lazyload"><br>
+				Luckfox Pico Mini B</a></th>
+			  <td>SPI NAND FLASH (128MB)</td>
+			</tr> 
+			<tr>
+			  <th><a target="_blank" href="/EN-Luckfox-Pico"><img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico/Luckfox-Pico-10.png" class="lazyload"><br>
+				Luckfox Pico</a></th>
+			  <td>TF card (Not included)</td>
+			  <td>Onboard Type-C port, MIPI CSI Interface, GPIO, etc.</td>
+			</tr>
+			<tr>
+			  <th><a target="_blank" href="/EN-Luckfox-Pico-Plus.htm"><img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Plus/Luckfox-Pico-Plus-10.png" class="lazyload"><br>
+				Luckfox Pico Plus</a></th>
+			  <td>SPI NAND FLASH (128MB)</td>
+			  <td>Onboard Type-C port, MIPI CSI Interface, GPIO, Ethernet port, etc.</td>
+			</tr> 
+			<tr>
+			  <th><a target="_blank" href="/EN-Luckfox-Pico-Pro"><img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Pro/Luckfox-Pico-Pro-10.png" class="lazyload"><br>
+				Luckfox Pico Pro</a></th>
+			  <td>RV1106G2</td>
+			  <td>128MB</td>
+			  <td rowspan="2">Input 5M @30fps (Max)</td>
+			  <td rowspan="2">SPI NAND FLASH (256MB)</td>
+			  <td rowspan="2">Onboard Type-C port, MIPI CSI Interface, GPIO, Ethernet port, RTC battery header, etc.</td>
+			</tr>
+			<tr>
+			  <th><a target="_blank" href="/Luckfox-Pico-Max"><img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Pro/Luckfox-Pico-Pro-10.png" class="lazyload"><br>
+				Luckfox Pico Max</a></th>
+			  <td>RV1106G3</td>
+			  <td>256MB</td>
+			</tr>
+		  </tbody>
+		</table>
+    </div>
+
+	
+	</div>
+	
+</div></div>
+                        <div class="tab-pane" id="tab-specification">
+              <table class="table table-bordered my-2">
+                                <thead>
+                  <tr>
+                    <td colspan="2"><strong>Memory and Storage</strong></td>
+                  </tr>
+                </thead>
+                <tbody>
+                                <tr>
+                  <td>Memory</td>
+                  <td>64MB DDR2</td>
+                </tr>
+                                  </tbody>
+                                <thead>
+                  <tr>
+                    <td colspan="2"><strong>SOC Features</strong></td>
+                  </tr>
+                </thead>
+                <tbody>
+                                <tr>
+                  <td>ISP</td>
+                  <td>4MP@30fps</td>
+                </tr>
+                                <tr>
+                  <td>NPU</td>
+                  <td>0.5TOPS</td>
+                </tr>
+                                <tr>
+                  <td>Processor</td>
+                  <td><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="ffac969198939ad29c908d9abfced1cdb8b785">[email&#160;protected]</a></td>
+                </tr>
+                                  </tbody>
+                                <thead>
+                  <tr>
+                    <td colspan="2"><strong>Interfaces &amp; Peripherals</strong></td>
+                  </tr>
+                </thead>
+                <tbody>
+                                <tr>
+                  <td>Camera Interface</td>
+                  <td>MIPI CSI 2-lane</td>
+                </tr>
+                                <tr>
+                  <td>GPIO</td>
+                  <td>17-PIN</td>
+                </tr>
+                                <tr>
+                  <td>Micro SD</td>
+                  <td>Slot</td>
+                </tr>
+                                <tr>
+                  <td>USB</td>
+                  <td>USB 2.0 Host/Device, USB Type-C</td>
+                </tr>
+                                  </tbody>
+                              </table>
+            </div>
+                                    <div class="tab-pane px-3" id="tab-pack-description">  <h2>Luckfox Pico Mini A</h2>
+    <p>Luckfox Pico Mini A x1</p>
+	<img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-details-pack_220.jpg" class="lazyload">
+<div class="sep0px"></div>
+	
+  <h2>Luckfox Pico Mini A M</h2>
+
+    <p>Luckfox Pico Mini A with pre-soldered headerx1</p>
+	<img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-A-M-details-pack_220.jpg" class="lazyload">
+<div class="sep0px"></div>
+	
+  <h2>Luckfox Pico Mini B</h2>
+    <p>Luckfox Pico Mini B x1</p>
+	<img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-B-details-pack_220.jpg" class="lazyload">
+<div class="sep0px"></div>
+	
+  <h2>Luckfox Pico Mini B M</h2>
+    <p>Luckfox Pico Mini B with pre-soldered header x1</p>
+	<img data-src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Pico-Mini/Luckfox-Pico-Mini-B-M-details-pack_220.jpg" class="lazyload"><div style="clear:both"></div></div>
+                        </div>
+        </div>
+        <div class="container-md">
+          <div class="row">
+            <div class="col">
+                        <p>Tags:
+                         <a href="https://www.luckfox.com/index.php?route=product/search&amp;tag=LuckFox Pico">LuckFox Pico</a>,
+                                     <a href="https://www.luckfox.com/index.php?route=product/search&amp;tag=RV1103">RV1103</a>,
+                                     <a href="https://www.luckfox.com/index.php?route=product/search&amp;tag=RISC-V">RISC-V</a>,
+                                     <a href="https://www.luckfox.com/index.php?route=product/search&amp;tag=Linux">Linux</a>              </p>
+                          
+            </div>
+          </div>
+        </div>
+ </div>
+</div>
+
+        
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="catalog/view/theme/luckfox/js/product.js" type="text/javascript" defer></script>
+<script type="text/javascript"><!--
+
+//--></script> 
+<div class="bg-dark py-5" style="background-image: url('/catalog/view/theme/luckfox/image/newsletters_bg.svg');">
+  <div class="container">
+    <div class="row">
+      <div class="col-12 col-lg-6">
+        <div>
+          <h3 class="text-white fw-bold">Sign Up For Newsletters</h3>
+          <p class="text-white">Get E-mail updates about our latest shop and <span class="text-lf-secondary">special offers</span>.</p>
+        </div>
+      </div>
+      <div class="col-12 col-lg-6">
+        <div class="input-group"> 
+          <input id="lf-email" type="email" class="form-control py-3" placeholder="Your E-mail Address">
+          <button id="lf-email-btn" class="btn btn-lf-secondary px-5" type="button">
+            <span class="spinner-border spinner-border-sm visually-hidden" aria-hidden="true"></span>
+            Submit
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<footer class="py-1" style="background-color: #EFF6FF;">
+  <div class="container my-3 my-lg-5">
+    <div class="d-flex flex-column flex-xl-row justify-content-between gap-4">
+            <div class="text-lg-start">
+        <h5 class="mb-3">Information</h5>
+        <ul class="list-unstyled d-flex gap-3 flex-wrap">
+                   <li><a class="link-dark" href="https://www.luckfox.com/about_us">About Us</a></li>
+                    <li><a class="link-dark" href="https://www.luckfox.com/privacy">Privacy Policy</a></li>
+                    <li><a class="link-dark" href="https://www.luckfox.com/Shipping">Shipping</a></li>
+                    <li><a class="link-dark" href="https://www.luckfox.com/returns-policy">Returns &amp; Refunds</a></li>
+                  </ul>
+      </div>
+            <div class="text-lg-start">
+        <h5 class="mb-3">Customer Service</h5>
+        <ul class="list-unstyled d-flex gap-3 flex-wrap ">
+          <li><a class="link-dark" href="https://www.luckfox.com/index.php?route=information/contact">Contact Us</a></li>
+                    <li><a class="link-dark" href="https://www.luckfox.com/index.php?route=information/sitemap">Site Map</a></li>
+                  </ul>
+      </div>
+            <div class="text-lg-start">
+        <h5 class="mb-3">My Account</h5>
+        <ul class="list-unstyled d-flex gap-3 flex-wrap ">
+          <li><a class="link-dark" href="https://www.luckfox.com/index.php?route=account/account">My Account</a></li>
+          <li><a class="link-dark" href="https://www.luckfox.com/index.php?route=account/order">Order History</a></li>
+          <li><a class="link-dark" href="https://www.luckfox.com/index.php?route=account/wishlist">Wish List</a></li>
+          <li><a class="link-dark" href="https://www.luckfox.com/index.php?route=account/newsletter">Newsletter</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="container my-5">
+  <div class="row">
+    <div class="col">
+      <div class="d-flex flex-column flex-lg-row justify-content-between align-items-center">
+        <div id='powerd-foot' class="text-secondary d-flex align-items-center gap-3 pb-4 pb-lg-0">Copyright &copy <a href="https://www.luckfox.com">LUCKFOX</a> 2026</div>
+        <div class="mb-4 mb-md-0"><img class="lazyload" src="/catalog/view/theme/luckfox/image/payments.svg" alt="Payment Methods" /></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="mt-5 d-lg-none">&nbsp;</div>
+<div class="bottom-bar position-fixed bottom-0 start-0 bg-white w-100 border-top d-lg-none z-5 shadow-lg">
+    <div class="d-flex justify-content-between align-items-center p-2">
+      <div class="w-25"><a class="d-flex flex-column align-items-center fs-7 text-reset" href="/"><i class="icon icon-home"></i><span>Home</span></a></div>
+      <div class="w-25"><a class="d-flex flex-column align-items-center fs-7 text-reset" href="https://www.luckfox.com/index.php?route=checkout/cart"><i class="icon icon-shopping-cart"></i><span>Cart</span></a></div>
+      <div class="w-25"><a id="category-button" class="d-flex flex-column align-items-center fs-7 text-reset" href=""><i class="icon icon-category"></i><span>Categories</span></a></div>
+      <div class="w-25"><a class="d-flex flex-column align-items-center fs-7 text-reset" href="https://www.luckfox.com/index.php?route=account/account"><i class="icon icon-account"></i><span>Account</span></a></div>
+    </div>
+</div>
+<div class="position-fixed bottom-0 end-0 z-5 mb-5">
+<div id="lf-totop" class="btn btn-lg btn-primary m-2 mb-5 m-lg-5 rounded-0 d-none scoll-btn d-flex align-items-center justify-content-center p-2"><i class="icon icon-angle-up"></i></div>
+</div>
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6c6322ff984eff8',t:'MTc5NzY4MTA5Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6c6322ff984eff8',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html> 
