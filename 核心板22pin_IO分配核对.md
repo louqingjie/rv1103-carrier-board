@@ -34,17 +34,17 @@
 | 16 | PWM10_M1 / UART4_RTS_M1 / GPIO1_C6 | **PWM S2** | 输出 | 默认 PWM；不使用 UART4 |
 | 17 | PWM11_IR_M1 / UART4_CTS_M1 / GPIO1_C7 | **PWM S3** | 输出 | 默认 PWM；不使用 UART4 |
 | 18 | PWM1_M0 / GPIO0_A4 | **PWM S4** | 输出 | 需设备树启用 |
-| 19 | SARADC_IN0 / GPIO4_C0 | **NC** | — | 不用 Pico ADC 测电池；不得接 3.3V/5V |
-| 20 | SARADC_IN1 / GPIO4_C1 | **NC** | — | 同上 |
+| 19 | SARADC_IN0 / GPIO4_C0 | **BAT_SW 遥测** | 输入 | 6:1（100k/20k）+1k/100nF；高边开关后；仅 BAT 档；不参与保护 |
+| 20 | SARADC_IN1 / GPIO4_C1 | **NC** | — | 不用；不得接 3.3V/5V |
 | 21 | GND | GND | — | 电源地 |
 | 22 | 1V8(OUT) | **NC** | — | 1.8V 输出；本载板不用，不作 3.3V 供电 |
 
 ## 4. 核对结论
 
-- **4–18 共 15 个 3.3V GPIO 全部用满**：2 路调试 UART、6 路 SPI/CS、3 路中断、4 路 PWM。没有 I2C、CAN 或备用 UART。
+- **4–18 共 15 个 3.3V GPIO 全部用满**：2 路调试 UART、6 路 SPI/CS、3 路中断、4 路 PWM。没有 I2C、CAN 或备用 UART；pin19 只占 ADC，不占 GPIO。
 - **SPI 只有 pin6 是硬件 CS0**；BMI088 CS2（pin10）和 ADXL375 CS（pin11）是 **GPIO 软件 CS**，Linux 侧需用 `cs-gpios`/GPIO 控制；pin15 的 `SPI0_CS1_M0` 没有使用。
 - pin10/11 原为 UART4_RX/TX，pin12/13 原为 UART3_TX/RX，pin15 原为 I2C3_SCL；这些复用均须禁用，避免驱动/调试占用。
 - pin14（S1）和 pin18（S4）不是默认 PWM，需设备树/pinctrl；pin16/17（S2/S3）为默认 PWM。对应控制器：S1=PWM0_M1、S2=PWM10_M1、S3=PWM11_IR_M1、S4=PWM1_M0。
-- pin19/20 ADC、pin22 1V8 均 **NC**；pin4/5 调试串口只作测试点，不接其他外设。
+- pin19 仅作 **BAT_SW 电池电压遥测**（高边开关后 6:1 分压）；pin20 ADC、pin22 1V8 均 **NC**；pin4/5 调试串口只作测试点，不接其他外设。
 - pin1 VBUS 与 USB-C VBUS 同网、无隔离：BAT 档由载板 5V_CORE 供电，USB 档由 USB 供电；两路不得同时供电（结构互锁）。
 - 3D/装配约束不变：核心板最上层、BOOT 面朝上、上方无遮挡；microSD 位于朝下载板一面，取放需载板开槽/让位/预装卡验证。
