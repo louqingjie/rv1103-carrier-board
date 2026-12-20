@@ -1,0 +1,130 @@
+{
+  "generated_at": "2026-12-21T05:12:00+08:00",
+  "final_netlist": {
+    "path": "/home/lou/文档/RV1103载板_工作区/sch/飞镖视觉载板_E/飞镖视觉载板.net",
+    "sha256": "628893fb0ccd10e3ab4bfe79ec5d7823cd4d432f579200d2b5240f42f7a08fc7",
+    "components": 295,
+    "nets": 139,
+    "testpoints": 45,
+    "erc": "0/0 (schematic-drafter)"
+  },
+  "pre_e_baseline_netlist": {
+    "path": "/home/lou/文档/RV1103载板/原理图/飞镖视觉载板/飞镖视觉载板.net",
+    "sha256": "e376ae071537f48347299236390c8d5681cbe19afc35ad6667a2f414b3240de6",
+    "note": "B-1 current project: C81=1uF/0603, R93=4.7k; used as map baseline; old 16110b8b is obsolete"
+  },
+  "board": {
+    "file": "dartvision_34x52_E.kicad_pcb",
+    "baseline_copy": "dartvision_34x52_E_baseline.kicad_pcb",
+    "size_mm": [
+      34,
+      52
+    ],
+    "copper_layers": 4,
+    "stackup": "4L_1.6mm_1oz_out_0.5oz_in_FR4",
+    "footprints": 295,
+    "front": 207,
+    "back": 88,
+    "nets": 139,
+    "pads_assigned_to_net": 736,
+    "pads_without_net": 2,
+    "pads_without_net_list": [
+      "J8.MP",
+      "J8.MP"
+    ],
+    "built_from": "final E netlist (no overrides/excludes/temporary variants)",
+    "sha256": "17b16b8dab930f9485066bfbcf68e5096b380da45f04deb6752c6cfd5ad849f0",
+    "baseline_sha256": "652d0e6b3a92af18d5acf8a5d12494b8700e73d1f03c70fce42779294ac6772e"
+  },
+  "placement": {
+    "file": "placement_E.csv",
+    "sha256": "1a3e6ff3c42da93034aa0fde1f869fb0bb9690cf30ed0190acbdf99546047b56",
+    "items": 295,
+    "bbox_total_mm2": 2650.69,
+    "polygon_plus_tht_mm2": 2544.57,
+    "board_usable_mm2": 3433.52,
+    "gap_mm": 0.1,
+    "edge_mm": 0.3,
+    "j1_row_margin_mm": 0.2,
+    "tps_order": {
+      "total": 45,
+      "front": 43,
+      "back": 2,
+      "front_under_core": [
+        "TP18"
+      ]
+    }
+  },
+  "drc_baseline": {
+    "errors": 0,
+    "warnings": 491,
+    "unconnected_items": 499,
+    "error_types": {}
+  },
+  "drc_routed_4L": {
+    "errors": 4,
+    "warnings": 491,
+    "unconnected_items": 399,
+    "error_types": {
+      "copper_edge_clearance": 4
+    }
+  },
+  "drc_routed_6L": {
+    "errors": 3,
+    "warnings": 491,
+    "unconnected_items": 368,
+    "error_types": {
+      "track_width": 3
+    }
+  },
+  "routing": {
+    "4L": {
+      "passes": 1,
+      "threads": 4,
+      "router_time_s": 276.92,
+      "session": "dartvision_34x52_E.ses",
+      "session_bytes": 73360,
+      "tracks": 807,
+      "vias": 68,
+      "track_length_mm": 1310.39,
+      "routed_nets_with_tracks": 52,
+      "unconnected_edges": 399,
+      "note": "SES generated from e376ae07-B1 + E overrides/excludes feasibility board (identical connectivity/geometry) and imported into final E board; baseline DRC on final E board = 0 errors; import verified."
+    },
+    "6L_trial": {
+      "passes": 1,
+      "threads": 4,
+      "router_time_s": 456.91,
+      "session": "dartvision_34x52_E_6L.ses",
+      "session_bytes": 86761,
+      "tracks": 1016,
+      "vias": 97,
+      "track_length_mm": 1900.94,
+      "routed_nets_with_tracks": 67,
+      "unconnected_edges": 368,
+      "note": "6-layer variant created from final E board by pcbnew (no formal 6L stackup); not a fab-ready stackup."
+    }
+  },
+  "exports_4L": {
+    "dir": "exports_final_4L",
+    "gerbers": [
+      "dartvision_34x52_E-B_Cu.gbl",
+      "dartvision_34x52_E-B_Mask.gbs",
+      "dartvision_34x52_E-B_Paste.gbp",
+      "dartvision_34x52_E-B_Silkscreen.gbo",
+      "dartvision_34x52_E-Edge_Cuts.gm1",
+      "dartvision_34x52_E-F_Cu.gtl",
+      "dartvision_34x52_E-F_Mask.gts",
+      "dartvision_34x52_E-F_Paste.gtp",
+      "dartvision_34x52_E-F_Silkscreen.gto",
+      "dartvision_34x52_E-In1_Cu.g1",
+      "dartvision_34x52_E-In2_Cu.g2",
+      "dartvision_34x52_E-job.gbrjob"
+    ],
+    "drill": [
+      "dartvision_34x52_E.drl"
+    ],
+    "position": "exports_final_4L/position.csv"
+  },
+  "support_dir": "/home/lou/文档/RV1103载板_工作区/E_support"
+}

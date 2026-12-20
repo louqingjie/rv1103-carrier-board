@@ -14,7 +14,7 @@
 
 - 34×52 保留 295 件/45TP/7 个 1µF 时无法留出 gap≥0.15mm 走线通道；34×54 可放全但 4 层自动布线 1 pass 仍 491–496 未连接（仅 11–12 网）。
 - 6 层、In1 完整 GND、34×54 v1 1 pass：**495 未连接（仅 12/139 网）**，回导 DRC **179 error**；GND/信号/电源均大量未完成。
-- 真正 floorplan 试验（34×54、6 层、fanout 环）：25 个固定锚点 + fanout 环放不下；折中后基线 DRC 仍冲突（U8/PAD2、U7/RV1、J4–J7 排母在 34mm 宽方向互相重叠等）。证据见 `E_pcb/experiments/34x54_6L_floorplan_notes.md` 与 `E_pcb/LAYOUT_HANDOFF.md`（待 pcb-tooling 归档）。
+- 真正 floorplan 试验（34×54、6 层、fanout 环）：25 个固定锚点 + fanout 环放不下；折中后基线 DRC 仍冲突（U8/PAD2、U7/RV1、J4–J7 排母在 34mm 宽方向互相重叠等）。证据见 `E_pcb/experiments/34x54_6L_floorplan_notes.md` 与 `E_pcb/LAYOUT_HANDOFF.md`（已归档到 `PCB布局交接/`）。
 - 结论：当前自动工具/约束下无法达到 0 unconnected/0 DRC error；需要人工版图工程师，或经用户明确授权后放宽面积/采用 HDI/更高层数。**当前没有可投板板**。
 
 ## 文件
@@ -31,7 +31,8 @@
 | `E_方案决策.md` | 30×50→34×52→34×54、6 层 fallback 的 Lead 书面偏差记录 |
 | `review2_interface.md` / `review2_global.md` / `review2_power_safety.md` / `review2_power_safety_addendum.md` | 327 电气版三路独立复审 + B-1 定向复核 |
 | `review_E.md` | E 改图独立复核（295/139/45TP、0402、C81/R93、紧凑封装；E 网表可冻结） |
-| `E_pcb/LAYOUT_HANDOFF.md` 等 | 布局交接包（待 pcb-tooling 归档；含 34×54/6L 最佳板、约束、实验与失败证据） |
+| `06_34x54_6L_floorplan_status.md` | 34×54/6L 最终 floorplan/自动布线现状（495 未连接/179 DRC error；转人工版图） |
+| `PCB布局交接/` | 人工版图交接包（38MB；含 6L 最佳基线/DSN/SES/DRC/placement、E 网表/BOM/support、实验与失败证据、MANIFEST、FINAL_STATUS） |
 
 ## 未关闭（摘）
 
