@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "/home/lou/文档/RV1103载板/原理图/飞镖视觉载板/飞镖视觉载板.kicad_sch")
-		(date "2026-12-21T04:43:04")
+		(source "/home/lou/文档/RV1103载板_工作区/sch/飞镖视觉载板_E/飞镖视觉载板.kicad_sch")
+		(date "2026-12-21T05:21:16")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(sheet
 			(number "1")
@@ -57,15 +57,15 @@
 		(comp
 			(ref "C1")
 			(value "1nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "1nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B102KB8NNNC")
+					(name "MPN") "CL05B102KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -79,7 +79,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B102KB8NNNC")
+				(value "CL05B102KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -123,15 +123,15 @@
 		(comp
 			(ref "C2")
 			(value "1nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "1nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B102KB8NNNC")
+					(name "MPN") "CL05B102KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -145,7 +145,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B102KB8NNNC")
+				(value "CL05B102KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -189,15 +189,15 @@
 		(comp
 			(ref "C3")
 			(value "10nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "10nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B103KB8NNNC")
+					(name "MPN") "CL05B103KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -211,7 +211,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B103KB8NNNC")
+				(value "CL05B103KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -387,15 +387,15 @@
 		(comp
 			(ref "C7")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -409,7 +409,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -453,15 +453,15 @@
 		(comp
 			(ref "C8")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -475,7 +475,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -651,15 +651,15 @@
 		(comp
 			(ref "C11")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -673,7 +673,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -849,15 +849,15 @@
 		(comp
 			(ref "C14")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -871,7 +871,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -915,15 +915,15 @@
 		(comp
 			(ref "C15")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -937,7 +937,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -1113,15 +1113,15 @@
 		(comp
 			(ref "C18")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1135,7 +1135,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -1245,15 +1245,15 @@
 		(comp
 			(ref "C20")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1267,7 +1267,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -1443,15 +1443,15 @@
 		(comp
 			(ref "C23")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1465,7 +1465,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -1575,15 +1575,15 @@
 		(comp
 			(ref "C25")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1597,7 +1597,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -1773,15 +1773,15 @@
 		(comp
 			(ref "C28")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1795,7 +1795,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -1971,15 +1971,15 @@
 		(comp
 			(ref "C31")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -1993,7 +1993,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -2037,15 +2037,15 @@
 		(comp
 			(ref "C32")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2059,7 +2059,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -2169,15 +2169,15 @@
 		(comp
 			(ref "C34")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2191,7 +2191,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -2235,15 +2235,15 @@
 		(comp
 			(ref "C35")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2257,7 +2257,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -2367,15 +2367,15 @@
 		(comp
 			(ref "C37")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2389,7 +2389,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -2631,15 +2631,15 @@
 		(comp
 			(ref "C41")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2653,7 +2653,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -2697,15 +2697,15 @@
 		(comp
 			(ref "C42")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2719,7 +2719,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -2763,15 +2763,15 @@
 		(comp
 			(ref "C43")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2785,7 +2785,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -2895,15 +2895,15 @@
 		(comp
 			(ref "C45")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2917,7 +2917,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -2961,15 +2961,15 @@
 		(comp
 			(ref "C46")
 			(value "1nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "1nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B102KB8NNNC")
+					(name "MPN") "CL05B102KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -2983,7 +2983,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B102KB8NNNC")
+				(value "CL05B102KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -3027,15 +3027,15 @@
 		(comp
 			(ref "C47")
 			(value "1nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "1nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B102KB8NNNC")
+					(name "MPN") "CL05B102KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -3049,7 +3049,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B102KB8NNNC")
+				(value "CL05B102KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -3159,15 +3159,15 @@
 		(comp
 			(ref "C51")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -3181,7 +3181,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -3291,15 +3291,15 @@
 		(comp
 			(ref "C53")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -3313,7 +3313,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -3423,15 +3423,15 @@
 		(comp
 			(ref "C55")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -3445,7 +3445,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -3555,15 +3555,15 @@
 		(comp
 			(ref "C57")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -3577,7 +3577,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -3621,15 +3621,15 @@
 		(comp
 			(ref "C58")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF U6 VCC decoupling (5V_CORE)")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -3643,7 +3643,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -3819,20 +3819,20 @@
 		(comp
 			(ref "C61")
 			(value "220pF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "220pF 50V C0G 0603 OVP_5V REF filter; tau=0.118us with R80||R81=535ohm")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "220pF 50V C0G 0402 OVP_5V REF filter; tau=0.118us with R80||R81=535ohm")
 			(fields
 				(field
-					(name "MPN") "CL10C221JB8NNNC")
+					(name "MPN") "CL05C221JB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "220pF 50V C0G 0603 OVP_5V REF filter; tau=0.118us with R80||R81=535ohm")
+					(name "Description") "220pF 50V C0G 0402 OVP_5V REF filter; tau=0.118us with R80||R81=535ohm")
 			)
 			(libsource
 				(lib "Device")
@@ -3841,7 +3841,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10C221JB8NNNC")
+				(value "CL05C221JB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -3885,20 +3885,20 @@
 		(comp
 			(ref "C62")
 			(value "10nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "10nF 50V X7R 0603 OVP_SERVO REF filter; tau~6.2us with R85||R86=616ohm")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "10nF 50V X7R 0402 OVP_SERVO REF filter; tau~6.2us with R85||R86=616ohm")
 			(fields
 				(field
-					(name "MPN") "CL10B103KB8NNNC")
+					(name "MPN") "CL05B103KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "10nF 50V X7R 0603 OVP_SERVO REF filter; tau~6.2us with R85||R86=616ohm")
+					(name "Description") "10nF 50V X7R 0402 OVP_SERVO REF filter; tau~6.2us with R85||R86=616ohm")
 			)
 			(libsource
 				(lib "Device")
@@ -3907,7 +3907,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B103KB8NNNC")
+				(value "CL05B103KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -4017,15 +4017,15 @@
 		(comp
 			(ref "C64")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
 			(description "100nF capacitor")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -4039,7 +4039,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -4149,20 +4149,20 @@
 		(comp
 			(ref "C66")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "100nF 50V X7R 0603 high-frequency decoupling at J9 trigger connector")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "100nF 50V X7R 0402 high-frequency decoupling at J9 trigger connector")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "100nF 50V X7R 0603 high-frequency decoupling at J9 trigger connector")
+					(name "Description") "100nF 50V X7R 0402 high-frequency decoupling at J9 trigger connector")
 			)
 			(libsource
 				(lib "Device")
@@ -4171,7 +4171,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -4215,20 +4215,20 @@
 		(comp
 			(ref "C67")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "100nF 50V X7R 0603 U12 SN74LVC1G32 VCC decoupling")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "100nF 50V X7R 0402 U12 SN74LVC1G32 VCC decoupling")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "100nF 50V X7R 0603 U12 SN74LVC1G32 VCC decoupling")
+					(name "Description") "100nF 50V X7R 0402 U12 SN74LVC1G32 VCC decoupling")
 			)
 			(libsource
 				(lib "Device")
@@ -4237,7 +4237,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -4281,20 +4281,20 @@
 		(comp
 			(ref "C68")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "100nF 50V X7R 0603 BMI088 VDDIO decoupling")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "100nF 50V X7R 0402 BMI088 VDDIO decoupling")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "100nF 50V X7R 0603 BMI088 VDDIO decoupling")
+					(name "Description") "100nF 50V X7R 0402 BMI088 VDDIO decoupling")
 			)
 			(libsource
 				(lib "Device")
@@ -4303,7 +4303,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -4347,20 +4347,20 @@
 		(comp
 			(ref "C69")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "100nF 50V X7R 0603 UART_5V_IN bypass")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "100nF 50V X7R 0402 UART_5V_IN bypass")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "100nF 50V X7R 0603 UART_5V_IN bypass")
+					(name "Description") "100nF 50V X7R 0402 UART_5V_IN bypass")
 			)
 			(libsource
 				(lib "Device")
@@ -4369,7 +4369,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -4479,20 +4479,20 @@
 		(comp
 			(ref "C71")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "100nF 50V X7R 0603 UART_5V output high-frequency bypass")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "100nF 50V X7R 0402 UART_5V output high-frequency bypass")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "100nF 50V X7R 0603 UART_5V output high-frequency bypass")
+					(name "Description") "100nF 50V X7R 0402 UART_5V output high-frequency bypass")
 			)
 			(libsource
 				(lib "Device")
@@ -4501,7 +4501,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -4545,20 +4545,20 @@
 		(comp
 			(ref "C72")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "100nF 50V X7R 0603 local V_SERVO decoupling at J4")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "100nF 50V X7R 0402 local V_SERVO decoupling at J4")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "100nF 50V X7R 0603 local V_SERVO decoupling at J4")
+					(name "Description") "100nF 50V X7R 0402 local V_SERVO decoupling at J4")
 			)
 			(libsource
 				(lib "Device")
@@ -4567,7 +4567,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -4611,20 +4611,20 @@
 		(comp
 			(ref "C73")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "100nF 50V X7R 0603 local V_SERVO decoupling at J5")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "100nF 50V X7R 0402 local V_SERVO decoupling at J5")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "100nF 50V X7R 0603 local V_SERVO decoupling at J5")
+					(name "Description") "100nF 50V X7R 0402 local V_SERVO decoupling at J5")
 			)
 			(libsource
 				(lib "Device")
@@ -4633,7 +4633,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -4677,20 +4677,20 @@
 		(comp
 			(ref "C74")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "100nF 50V X7R 0603 local V_SERVO decoupling at J6")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "100nF 50V X7R 0402 local V_SERVO decoupling at J6")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "100nF 50V X7R 0603 local V_SERVO decoupling at J6")
+					(name "Description") "100nF 50V X7R 0402 local V_SERVO decoupling at J6")
 			)
 			(libsource
 				(lib "Device")
@@ -4699,7 +4699,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -4743,20 +4743,20 @@
 		(comp
 			(ref "C75")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "100nF 50V X7R 0603 local V_SERVO decoupling at J7")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "100nF 50V X7R 0402 local V_SERVO decoupling at J7")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "100nF 50V X7R 0603 local V_SERVO decoupling at J7")
+					(name "Description") "100nF 50V X7R 0402 local V_SERVO decoupling at J7")
 			)
 			(libsource
 				(lib "Device")
@@ -4765,7 +4765,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -4875,20 +4875,20 @@
 		(comp
 			(ref "C77")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "100nF 50V X7R 0603 U11 TLV3201 VCC decoupling")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "100nF 50V X7R 0402 U11 TLV3201 VCC decoupling")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "100nF 50V X7R 0603 U11 TLV3201 VCC decoupling")
+					(name "Description") "100nF 50V X7R 0402 U11 TLV3201 VCC decoupling")
 			)
 			(libsource
 				(lib "Device")
@@ -4897,7 +4897,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -4941,20 +4941,20 @@
 		(comp
 			(ref "C78")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "100nF 50V X7R 0603 U18 REF3025 VIN decoupling")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "100nF 50V X7R 0402 U18 REF3025 VIN decoupling")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "100nF 50V X7R 0603 U18 REF3025 VIN decoupling")
+					(name "Description") "100nF 50V X7R 0402 U18 REF3025 VIN decoupling")
 			)
 			(libsource
 				(lib "Device")
@@ -4963,7 +4963,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -5007,20 +5007,20 @@
 		(comp
 			(ref "C79")
 			(value "47pF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "47pF C0G 0603 DNP feed-forward across R12 (5V_CORE -> VFB)")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "47pF C0G 0402 DNP feed-forward across R12 (5V_CORE -> VFB)")
 			(fields
 				(field
-					(name "MPN") "CL10C470JB8NNNC")
+					(name "MPN") "CL05C470JB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "47pF C0G 0603 DNP feed-forward across R12 (5V_CORE -> VFB)")
+					(name "Description") "47pF C0G 0402 DNP feed-forward across R12 (5V_CORE -> VFB)")
 			)
 			(libsource
 				(lib "Device")
@@ -5029,7 +5029,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10C470JB8NNNC")
+				(value "CL05C470JB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -5076,20 +5076,20 @@
 		(comp
 			(ref "C80")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "100nF 50V X7R 0603 U5 CD4093B local V_CUT decoupling")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(description "100nF 50V X7R 0402 U5 CD4093B local V_CUT decoupling")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL05B104KB5NNNC")
 				(field
 					(name "Manufacturer") "Samsung Electro-Mechanics")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "100nF 50V X7R 0603 U5 CD4093B local V_CUT decoupling")
+					(name "Description") "100nF 50V X7R 0402 U5 CD4093B local V_CUT decoupling")
 			)
 			(libsource
 				(lib "Device")
@@ -5098,7 +5098,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL05B104KB5NNNC")
 			)
 			(property
 				(name "Manufacturer")
@@ -5410,138 +5410,6 @@
 			)
 		)
 		(comp
-			(ref "D5")
-			(value "ESD 5V")
-			(footprint "Diode_SMD:D_SOD-882")
-			(description "UART2 TX ESD, bidirectional 5V, 0.4pF, SOD-882; connector side")
-			(fields
-				(field
-					(name "MPN") "PESD5V0F1BL,315")
-				(field
-					(name "Manufacturer") "Nexperia")
-				(field
-					(name "Footprint") "Diode_SMD:D_SOD-882")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "UART2 TX ESD, bidirectional 5V, 0.4pF, SOD-882; connector side")
-			)
-			(libsource
-				(lib "Device")
-				(part "D_TVS")
-				(description "Bidirectional transient-voltage-suppression diode")
-			)
-			(property
-				(name "MPN")
-				(value "PESD5V0F1BL,315")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Nexperia")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "diode TVS thyrector")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "47696009-5781-4000-8bee-21f100cdc32d")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "D6")
-			(value "ESD 5V")
-			(footprint "Diode_SMD:D_SOD-882")
-			(description "UART2 RX ESD, bidirectional 5V, 0.4pF, SOD-882; connector side")
-			(fields
-				(field
-					(name "MPN") "PESD5V0F1BL,315")
-				(field
-					(name "Manufacturer") "Nexperia")
-				(field
-					(name "Footprint") "Diode_SMD:D_SOD-882")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "UART2 RX ESD, bidirectional 5V, 0.4pF, SOD-882; connector side")
-			)
-			(libsource
-				(lib "Device")
-				(part "D_TVS")
-				(description "Bidirectional transient-voltage-suppression diode")
-			)
-			(property
-				(name "MPN")
-				(value "PESD5V0F1BL,315")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Nexperia")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "diode TVS thyrector")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "227f1e43-ecd6-4448-b584-01f77ecb725c")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "D8")
 			(value "ESD 5V")
 			(footprint "Diode_SMD:D_SOD-882")
@@ -5742,7 +5610,7 @@
 		(comp
 			(ref "J1")
 			(value "Pico Mini 22P")
-			(footprint "DartVision:PicoMini_2x11_P2.54_Row17.78mm")
+			(footprint "DartVision:PicoMini_2x11_P2.54_Row17.78mm_trim")
 			(description "2x 1x11 2.54mm female sockets (two rows, 17.78mm row spacing) for Luckfox Pico Mini A/B 22-pin; PPTC111LFBN-RC, 3A, 8.51mm height")
 			(fields
 				(field
@@ -5750,7 +5618,7 @@
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "Footprint") "DartVision:PicoMini_2x11_P2.54_Row17.78mm")
+					(name "Footprint") "DartVision:PicoMini_2x11_P2.54_Row17.78mm_trim")
 				(field
 					(name "Datasheet")
 				)
@@ -6739,7 +6607,7 @@
 		(comp
 			(ref "PAD1")
 			(value "B+")
-			(footprint "DartVision:BATT_PAD_MAIN_2xPTH")
+			(footprint "DartVision:BATT_PAD_MAIN_2xPTH_compact")
 			(description "Direct-solder battery main pads: PAD1 B+, PAD2 B- (GND); 2x PTH 2.2mm drill/4.5mm pad, 7.62mm pitch; >=5A")
 			(fields
 				(field
@@ -6747,7 +6615,7 @@
 				(field
 					(name "Manufacturer") "-")
 				(field
-					(name "Footprint") "DartVision:BATT_PAD_MAIN_2xPTH")
+					(name "Footprint") "DartVision:BATT_PAD_MAIN_2xPTH_compact")
 				(field
 					(name "Datasheet")
 				)
@@ -6801,7 +6669,7 @@
 		(comp
 			(ref "PAD2")
 			(value "B-")
-			(footprint "DartVision:BATT_PAD_MAIN_2xPTH")
+			(footprint "DartVision:BATT_PAD_MAIN_2xPTH_compact")
 			(description "Direct-solder battery main pads: PAD1 B+, PAD2 B- (GND); 2x PTH 2.2mm drill/4.5mm pad, 7.62mm pitch; >=5A")
 			(fields
 				(field
@@ -6809,7 +6677,7 @@
 				(field
 					(name "Manufacturer") "-")
 				(field
-					(name "Footprint") "DartVision:BATT_PAD_MAIN_2xPTH")
+					(name "Footprint") "DartVision:BATT_PAD_MAIN_2xPTH_compact")
 				(field
 					(name "Datasheet")
 				)
@@ -6863,7 +6731,7 @@
 		(comp
 			(ref "PAD3")
 			(value "BM")
-			(footprint "DartVision:BATT_PAD_BM_1xPTH")
+			(footprint "DartVision:BATT_PAD_BM_1xPTH_compact")
 			(description "2S midpoint/balance direct-solder pad; 1.5mm drill/3.0mm pad; <=50mA; do not carry main current")
 			(fields
 				(field
@@ -6871,7 +6739,7 @@
 				(field
 					(name "Manufacturer") "-")
 				(field
-					(name "Footprint") "DartVision:BATT_PAD_BM_1xPTH")
+					(name "Footprint") "DartVision:BATT_PAD_BM_1xPTH_compact")
 				(field
 					(name "Datasheet")
 				)
@@ -8764,15 +8632,15 @@
 		(comp
 			(ref "R1")
 			(value "2.2M")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "2.2M 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-072M2L")
+					(name "MPN") "RC0402FR-072M2L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8786,7 +8654,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-072M2L")
+				(value "RC0402FR-072M2L")
 			)
 			(property
 				(name "Manufacturer")
@@ -8830,15 +8698,15 @@
 		(comp
 			(ref "R2")
 			(value "2.2M")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "2.2M 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-072M2L")
+					(name "MPN") "RC0402FR-072M2L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8852,7 +8720,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-072M2L")
+				(value "RC0402FR-072M2L")
 			)
 			(property
 				(name "Manufacturer")
@@ -8896,15 +8764,15 @@
 		(comp
 			(ref "R3")
 			(value "2.2M")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "2.2M 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-072M2L")
+					(name "MPN") "RC0402FR-072M2L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8918,7 +8786,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-072M2L")
+				(value "RC0402FR-072M2L")
 			)
 			(property
 				(name "Manufacturer")
@@ -8962,15 +8830,15 @@
 		(comp
 			(ref "R4")
 			(value "470k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "470k 1% pull-up 5V_CORE -> USB_EN (S4; USB_EN=0.91*5V_CORE)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07470KL")
+					(name "MPN") "RC0402FR-07470KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -8984,7 +8852,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07470KL")
+				(value "RC0402FR-07470KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -9028,15 +8896,15 @@
 		(comp
 			(ref "R5")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9050,7 +8918,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -9094,15 +8962,15 @@
 		(comp
 			(ref "R6")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9116,7 +8984,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -9160,15 +9028,15 @@
 		(comp
 			(ref "R7")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9182,7 +9050,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -9226,15 +9094,15 @@
 		(comp
 			(ref "R8")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9248,7 +9116,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -9292,15 +9160,15 @@
 		(comp
 			(ref "R9")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9314,7 +9182,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -9358,15 +9226,15 @@
 		(comp
 			(ref "R10")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9380,7 +9248,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -9424,15 +9292,15 @@
 		(comp
 			(ref "R11")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9446,7 +9314,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -9490,15 +9358,15 @@
 		(comp
 			(ref "R12")
 			(value "56.2k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "56.2k 0.1% 5V_CORE feedback upper (sampled after Q3); nominal 5.00V with R13=10.2k")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD0756K2L")
+					(name "MPN") "RT0402BRD0756K2L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9512,7 +9380,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD0756K2L")
+				(value "RT0402BRD0756K2L")
 			)
 			(property
 				(name "Manufacturer")
@@ -9556,15 +9424,15 @@
 		(comp
 			(ref "R13")
 			(value "10.2k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "10.2k 0.1% 5V_CORE feedback lower")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD0710K2L")
+					(name "MPN") "RT0402BRD0710K2L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9578,7 +9446,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD0710K2L")
+				(value "RT0402BRD0710K2L")
 			)
 			(property
 				(name "Manufacturer")
@@ -9622,15 +9490,15 @@
 		(comp
 			(ref "R15")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9644,7 +9512,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -9688,15 +9556,15 @@
 		(comp
 			(ref "R16")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9710,7 +9578,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -9754,15 +9622,15 @@
 		(comp
 			(ref "R17")
 			(value "110k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "110k 0.1% fixed upper servo feedback SV_BUCK->FB_SV")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD07110KL")
+					(name "MPN") "RT0402BRD07110KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9776,7 +9644,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD07110KL")
+				(value "RT0402BRD07110KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -9820,15 +9688,15 @@
 		(comp
 			(ref "R18")
 			(value "16.0k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "16.0k 0.1% fixed lower servo feedback part 1 (FB_SV->FB_LOWER); series with R98 100R = 16.1k total (N18, E96 values, matches LCEDA)")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD0716K0L")
+					(name "MPN") "RT0402BRD0716K0L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9842,7 +9710,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD0716K0L")
+				(value "RT0402BRD0716K0L")
 			)
 			(property
 				(name "Manufacturer")
@@ -9886,15 +9754,15 @@
 		(comp
 			(ref "R20")
 			(value "4.7k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "4.7k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-074K7L")
+					(name "MPN") "RC0402FR-074K7L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9908,7 +9776,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-074K7L")
+				(value "RC0402FR-074K7L")
 			)
 			(property
 				(name "Manufacturer")
@@ -9952,15 +9820,15 @@
 		(comp
 			(ref "R21")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% Q4 gate pull-up to 5V_CORE (off default)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -9974,7 +9842,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -10018,15 +9886,15 @@
 		(comp
 			(ref "R22")
 			(value "4.7M")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "4.7M 1% USB_EN pull-down; with R4 gives 0.91*5V_CORE for Q11 gate")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-074M7L")
+					(name "MPN") "RC0402FR-074M7L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -10040,7 +9908,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-074M7L")
+				(value "RC0402FR-074M7L")
 			)
 			(property
 				(name "Manufacturer")
@@ -10084,15 +9952,15 @@
 		(comp
 			(ref "R23")
 			(value "12k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "12k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0712KL")
+					(name "MPN") "RC0402FR-0712KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -10106,7 +9974,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0712KL")
+				(value "RC0402FR-0712KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -10150,20 +10018,20 @@
 		(comp
 			(ref "R24")
 			(value "102k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "102k 0.1% 0603 VLIM upper (CHG_VIN -> U1.7/R25.1); VLIM 4.63V typ (4.55-4.70V worst-case)")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "102k 0.1% 0402 VLIM upper (CHG_VIN -> U1.7/R25.1); VLIM 4.63V typ (4.55-4.70V worst-case)")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD07102KL")
+					(name "MPN") "RT0402BRD07102KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "102k 0.1% 0603 VLIM upper (CHG_VIN -> U1.7/R25.1); VLIM 4.63V typ (4.55-4.70V worst-case)")
+					(name "Description") "102k 0.1% 0402 VLIM upper (CHG_VIN -> U1.7/R25.1); VLIM 4.63V typ (4.55-4.70V worst-case)")
 			)
 			(libsource
 				(lib "Device")
@@ -10172,7 +10040,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD07102KL")
+				(value "RT0402BRD07102KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -10216,20 +10084,20 @@
 		(comp
 			(ref "R25")
 			(value "35.7k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "35.7k 0.1% 0603 VLIM lower to GND")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "35.7k 0.1% 0402 VLIM lower to GND")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD0735K7L")
+					(name "MPN") "RT0402BRD0735K7L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "35.7k 0.1% 0603 VLIM lower to GND")
+					(name "Description") "35.7k 0.1% 0402 VLIM lower to GND")
 			)
 			(libsource
 				(lib "Device")
@@ -10238,7 +10106,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD0735K7L")
+				(value "RT0402BRD0735K7L")
 			)
 			(property
 				(name "Manufacturer")
@@ -10282,15 +10150,15 @@
 		(comp
 			(ref "R26")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "10k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "RC0402FR-0710KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -10304,7 +10172,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "RC0402FR-0710KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -10348,15 +10216,15 @@
 		(comp
 			(ref "R27")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "10k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "RC0402FR-0710KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -10370,7 +10238,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "RC0402FR-0710KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -10480,15 +10348,15 @@
 		(comp
 			(ref "R29")
 			(value "33k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "33k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733KL")
+					(name "MPN") "RC0402FR-0733KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -10502,7 +10370,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733KL")
+				(value "RC0402FR-0733KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -10546,15 +10414,15 @@
 		(comp
 			(ref "R30")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -10568,7 +10436,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -10612,15 +10480,15 @@
 		(comp
 			(ref "R31")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -10634,7 +10502,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -10678,15 +10546,15 @@
 		(comp
 			(ref "R32")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "10k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "RC0402FR-0710KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -10700,7 +10568,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "RC0402FR-0710KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -10744,15 +10612,15 @@
 		(comp
 			(ref "R33")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -10766,7 +10634,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -10810,15 +10678,15 @@
 		(comp
 			(ref "R34")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -10832,7 +10700,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -10876,15 +10744,15 @@
 		(comp
 			(ref "R35")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -10898,7 +10766,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -10942,20 +10810,20 @@
 		(comp
 			(ref "R36")
 			(value "200k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "200k 1% 0603 resistor TEST_TOP->LED_TEST")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "200k 1% 0402 resistor TEST_TOP->LED_TEST")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07200KL")
+					(name "MPN") "RC0402FR-07200KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "200k 1% 0603 resistor TEST_TOP->LED_TEST")
+					(name "Description") "200k 1% 0402 resistor TEST_TOP->LED_TEST")
 			)
 			(libsource
 				(lib "Device")
@@ -10964,7 +10832,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07200KL")
+				(value "RC0402FR-07200KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -11008,20 +10876,20 @@
 		(comp
 			(ref "R37")
 			(value "200k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "200k 1% 0603 resistor LED_TEST->GND")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "200k 1% 0402 resistor LED_TEST->GND")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07200KL")
+					(name "MPN") "RC0402FR-07200KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "200k 1% 0603 resistor LED_TEST->GND")
+					(name "Description") "200k 1% 0402 resistor LED_TEST->GND")
 			)
 			(libsource
 				(lib "Device")
@@ -11030,7 +10898,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07200KL")
+				(value "RC0402FR-07200KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -11074,15 +10942,15 @@
 		(comp
 			(ref "R38")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "10k 1% LED_KEY pull-down (HM1162 reference 10k)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "RC0402FR-0710KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -11096,7 +10964,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "RC0402FR-0710KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -11140,15 +11008,15 @@
 		(comp
 			(ref "R39")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -11162,7 +11030,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -11272,15 +11140,15 @@
 		(comp
 			(ref "R44")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -11294,7 +11162,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -11338,15 +11206,15 @@
 		(comp
 			(ref "R45")
 			(value "20k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "20k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0720KL")
+					(name "MPN") "RC0402FR-0720KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -11360,7 +11228,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0720KL")
+				(value "RC0402FR-0720KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -11404,15 +11272,15 @@
 		(comp
 			(ref "R46")
 			(value "1k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "1k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-071KL")
+					(name "MPN") "RC0402FR-071KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -11426,7 +11294,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-071KL")
+				(value "RC0402FR-071KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -11470,15 +11338,15 @@
 		(comp
 			(ref "R47")
 			(value "1.02M")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "1.02M 0.1% UV divider upper (with R77 16.2k series); trip 6.397V @VIT-0.3945")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD071M02L")
+					(name "MPN") "RT0402BRD071M02L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -11492,7 +11360,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD071M02L")
+				(value "RT0402BRD071M02L")
 			)
 			(property
 				(name "Manufacturer")
@@ -11536,15 +11404,15 @@
 		(comp
 			(ref "R48")
 			(value "68.1k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "68.1k 0.1% UV divider lower")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD0768K1L")
+					(name "MPN") "RT0402BRD0768K1L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -11558,7 +11426,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD0768K1L")
+				(value "RT0402BRD0768K1L")
 			)
 			(property
 				(name "Manufacturer")
@@ -11602,15 +11470,15 @@
 		(comp
 			(ref "R49")
 			(value "1.00M")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "1.00M 0.1% GOOD divider upper (with R78 13.7k series); release 6.648V @VIT+0.400")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD071ML")
+					(name "MPN") "RT0402BRD071ML")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -11624,7 +11492,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD071ML")
+				(value "RT0402BRD071ML")
 			)
 			(property
 				(name "Manufacturer")
@@ -11668,15 +11536,15 @@
 		(comp
 			(ref "R50")
 			(value "64.9k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "64.9k 0.1% GOOD divider lower")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD0764K9L")
+					(name "MPN") "RT0402BRD0764K9L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -11690,7 +11558,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD0764K9L")
+				(value "RT0402BRD0764K9L")
 			)
 			(property
 				(name "Manufacturer")
@@ -11734,15 +11602,15 @@
 		(comp
 			(ref "R57")
 			(value "1M")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "1M 1% pull-down on ARM_SET_N (D1 common cathode); sets ARM latch when both inputs low")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-071ML")
+					(name "MPN") "RC0402FR-071ML")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -11756,7 +11624,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-071ML")
+				(value "RC0402FR-071ML")
 			)
 			(property
 				(name "Manufacturer")
@@ -11800,15 +11668,15 @@
 		(comp
 			(ref "R58")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% ALLOW (ARM) pull-down; Q8 gate default off")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -11822,7 +11690,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -11866,15 +11734,15 @@
 		(comp
 			(ref "R59")
 			(value "4.7k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "4.7k 1% BMI_CS1/BMI_CS2/ADXL_CS pull-ups to 3V3_IMU")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-074K7L")
+					(name "MPN") "RC0402FR-074K7L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -11888,7 +11756,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-074K7L")
+				(value "RC0402FR-074K7L")
 			)
 			(property
 				(name "Manufacturer")
@@ -11932,15 +11800,15 @@
 		(comp
 			(ref "R60")
 			(value "4.7k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "4.7k 1% BMI_CS1/BMI_CS2/ADXL_CS pull-ups to 3V3_IMU")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-074K7L")
+					(name "MPN") "RC0402FR-074K7L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -11954,7 +11822,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-074K7L")
+				(value "RC0402FR-074K7L")
 			)
 			(property
 				(name "Manufacturer")
@@ -11998,15 +11866,15 @@
 		(comp
 			(ref "R61")
 			(value "4.7k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "4.7k 1% BMI_CS1/BMI_CS2/ADXL_CS pull-ups to 3V3_IMU")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-074K7L")
+					(name "MPN") "RC0402FR-074K7L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -12020,7 +11888,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-074K7L")
+				(value "RC0402FR-074K7L")
 			)
 			(property
 				(name "Manufacturer")
@@ -12064,15 +11932,15 @@
 		(comp
 			(ref "R62")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "10k 1% U6 input pull-downs PWM_S1-S4 (was 100k)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "RC0402FR-0710KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -12086,7 +11954,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "RC0402FR-0710KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -12196,15 +12064,15 @@
 		(comp
 			(ref "R64")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -12218,7 +12086,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -12262,15 +12130,15 @@
 		(comp
 			(ref "R65")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "10k 1% U6 input pull-downs PWM_S1-S4 (was 100k)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "RC0402FR-0710KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -12284,7 +12152,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "RC0402FR-0710KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -12394,15 +12262,15 @@
 		(comp
 			(ref "R67")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -12416,7 +12284,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -12460,15 +12328,15 @@
 		(comp
 			(ref "R68")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "10k 1% U6 input pull-downs PWM_S1-S4 (was 100k)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "RC0402FR-0710KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -12482,7 +12350,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "RC0402FR-0710KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -12592,15 +12460,15 @@
 		(comp
 			(ref "R70")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -12614,7 +12482,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -12658,15 +12526,15 @@
 		(comp
 			(ref "R71")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "10k 1% U6 input pull-downs PWM_S1-S4 (was 100k)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "RC0402FR-0710KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -12680,7 +12548,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "RC0402FR-0710KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -12790,15 +12658,15 @@
 		(comp
 			(ref "R73")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -12812,7 +12680,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -12856,15 +12724,15 @@
 		(comp
 			(ref "R74")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% ALLOW -> Q18 base (FB_CTRL)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -12878,7 +12746,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -12922,15 +12790,15 @@
 		(comp
 			(ref "R75")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% FB pull-up to V_CUT")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -12944,7 +12812,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -12988,15 +12856,15 @@
 		(comp
 			(ref "R76")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% TRIP -> Q19 base (RST_B)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13010,7 +12878,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -13054,15 +12922,15 @@
 		(comp
 			(ref "R77")
 			(value "16.2k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "16.2k 0.1% series trim with R47 for UV trip 6.40V")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD0716K2L")
+					(name "MPN") "RT0402BRD0716K2L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13076,7 +12944,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD0716K2L")
+				(value "RT0402BRD0716K2L")
 			)
 			(property
 				(name "Manufacturer")
@@ -13120,15 +12988,15 @@
 		(comp
 			(ref "R78")
 			(value "13.7k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "13.7k 0.1% series trim with R49 for GOOD release 6.65V")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD0713K7L")
+					(name "MPN") "RT0402BRD0713K7L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13142,7 +13010,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD0713K7L")
+				(value "RT0402BRD0713K7L")
 			)
 			(property
 				(name "Manufacturer")
@@ -13186,15 +13054,15 @@
 		(comp
 			(ref "R80")
 			(value "1.13k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "1.13k 0.1% 5V_CORE OVP REF top divider; Vth 5.325V typ with REF3025 2.5V and R81=1.0k")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD071K13L")
+					(name "MPN") "RT0402BRD071K13L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13208,7 +13076,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD071K13L")
+				(value "RT0402BRD071K13L")
 			)
 			(property
 				(name "Manufacturer")
@@ -13252,15 +13120,15 @@
 		(comp
 			(ref "R81")
 			(value "1.0k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "1.0k 0.1% 5V_CORE OVP REF bottom divider; low-Z")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD071K0L")
+					(name "MPN") "RT0402BRD071K0L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13274,7 +13142,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD071K0L")
+				(value "RT0402BRD071K0L")
 			)
 			(property
 				(name "Manufacturer")
@@ -13318,15 +13186,15 @@
 		(comp
 			(ref "R83")
 			(value "2.2k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "2.2k 1% 5V_CORE OVP trigger resistor (U11 OUT -> latch node B)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-072K2L")
+					(name "MPN") "RC0402FR-072K2L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13340,7 +13208,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-072K2L")
+				(value "RC0402FR-072K2L")
 			)
 			(property
 				(name "Manufacturer")
@@ -13384,15 +13252,15 @@
 		(comp
 			(ref "R84")
 			(value "4.7k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "4.7k 1% OVP latch node B pull-down; high-temp leakage margin")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-074K7L")
+					(name "MPN") "RC0402FR-074K7L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13406,7 +13274,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-074K7L")
+				(value "RC0402FR-074K7L")
 			)
 			(property
 				(name "Manufacturer")
@@ -13450,15 +13318,15 @@
 		(comp
 			(ref "R85")
 			(value "1.62k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "1.62k 0.1% V_SERVO OVP REF top divider; Vth 6.54V typ with R86=1.0k")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD071K62L")
+					(name "MPN") "RT0402BRD071K62L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13472,7 +13340,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD071K62L")
+				(value "RT0402BRD071K62L")
 			)
 			(property
 				(name "Manufacturer")
@@ -13516,15 +13384,15 @@
 		(comp
 			(ref "R86")
 			(value "1.0k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "1.0k 0.1% V_SERVO OVP REF bottom divider; low-Z")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD071K0L")
+					(name "MPN") "RT0402BRD071K0L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13538,7 +13406,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD071K0L")
+				(value "RT0402BRD071K0L")
 			)
 			(property
 				(name "Manufacturer")
@@ -13582,15 +13450,15 @@
 		(comp
 			(ref "R87")
 			(value "2.2k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "2.2k 1% TL431 cathode pull-up (Ika ~1.8mA at 6.54V; >Imin 0.6mA), V_SERVO OVP")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-072K2L")
+					(name "MPN") "RC0402FR-072K2L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13604,7 +13472,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-072K2L")
+				(value "RC0402FR-072K2L")
 			)
 			(property
 				(name "Manufacturer")
@@ -13648,15 +13516,15 @@
 		(comp
 			(ref "R88")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "10k 1% V_SERVO OVP trigger resistor (OVPSV_DRV -> latch node B)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "RC0402FR-0710KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13670,7 +13538,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "RC0402FR-0710KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -13714,15 +13582,15 @@
 		(comp
 			(ref "R89")
 			(value "4.7k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "4.7k 1% OVP latch node B pull-down; N16 stronger bias/high-temp leakage margin (~150uA holding)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-074K7L")
+					(name "MPN") "RC0402FR-074K7L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13736,7 +13604,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-074K7L")
+				(value "RC0402FR-074K7L")
 			)
 			(property
 				(name "Manufacturer")
@@ -13780,15 +13648,15 @@
 		(comp
 			(ref "R90")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "10k 1% EN_SV -> Q24 gate series (R90.1=EN_SV; R90.2=Net-(Q24-G))")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "RC0402FR-0710KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13802,7 +13670,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "RC0402FR-0710KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -13846,15 +13714,15 @@
 		(comp
 			(ref "R91")
 			(value "1M")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "1M 1% Q24 gate pull-down (default off; EN_SV floating safe)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-071ML")
+					(name "MPN") "RC0402FR-071ML")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13868,7 +13736,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-071ML")
+				(value "RC0402FR-071ML")
 			)
 			(property
 				(name "Manufacturer")
@@ -13912,15 +13780,15 @@
 		(comp
 			(ref "R92")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "10k 1% U6_OE pull-up to 5V_CORE; OE high=Hi-Z; U6 enabled only EN_SV high & Q24 on")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "RC0402FR-0710KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -13934,7 +13802,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "RC0402FR-0710KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -13978,20 +13846,20 @@
 		(comp
 			(ref "R93")
 			(value "4.7k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "4.7k 1% 0603 Q8 drain series; with C81=470nF Q1 soft-start; R5/R6=100k set AO_GATE ~0.52-0.69V; Q1 VGS ~-5.9..-7.7V; Q29 VGS below 1.0V min threshold")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "4.7k 1% 0402 Q8 drain series; with C81=1uF Q1 soft-start; R5/R6=100k set AO_GATE ~0.52-0.69V; Q1 VGS ~-5.9..-7.7V; Q29 VGS below 1.0V min threshold")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-074K7L")
+					(name "MPN") "RC0402FR-074K7L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "4.7k 1% 0603 Q8 drain series; with C81=470nF Q1 soft-start; R5/R6=100k set AO_GATE ~0.52-0.69V; Q1 VGS ~-5.9..-7.7V; Q29 VGS below 1.0V min threshold")
+					(name "Description") "4.7k 1% 0402 Q8 drain series; with C81=1uF Q1 soft-start; R5/R6=100k set AO_GATE ~0.52-0.69V; Q1 VGS ~-5.9..-7.7V; Q29 VGS below 1.0V min threshold")
 			)
 			(libsource
 				(lib "Device")
@@ -14000,7 +13868,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-074K7L")
+				(value "RC0402FR-074K7L")
 			)
 			(property
 				(name "Manufacturer")
@@ -14044,15 +13912,15 @@
 		(comp
 			(ref "R94")
 			(value "4.7k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "4.7k 1% OVP latch pull-up BAT_SW -> node A; N16 stronger bias/high-temp leakage margin")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-074K7L")
+					(name "MPN") "RC0402FR-074K7L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14066,7 +13934,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-074K7L")
+				(value "RC0402FR-074K7L")
 			)
 			(property
 				(name "Manufacturer")
@@ -14110,15 +13978,15 @@
 		(comp
 			(ref "R95")
 			(value "4.7k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "4.7k 1% OVP latch pull-up BAT_SW -> node A; N16 stronger bias/high-temp leakage margin")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-074K7L")
+					(name "MPN") "RC0402FR-074K7L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14132,7 +14000,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-074K7L")
+				(value "RC0402FR-074K7L")
 			)
 			(property
 				(name "Manufacturer")
@@ -14176,15 +14044,15 @@
 		(comp
 			(ref "R96")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "10k 1% USB_N pull-up to 5V_CORE (N5: OFF+USB with B+=0 keeps Q12 on / Q4 off; SW1 grounds USB_N in USB mode)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "RC0402FR-0710KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14198,7 +14066,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "RC0402FR-0710KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -14308,15 +14176,15 @@
 		(comp
 			(ref "R98")
 			(value "100R")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100R 1% series with R18 16.0k = 16.1k lower servo feedback leg (N18; E96/standard values, matches LCEDA)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100RL")
+					(name "MPN") "RC0402FR-07100RL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14330,7 +14198,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100RL")
+				(value "RC0402FR-07100RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -14374,15 +14242,15 @@
 		(comp
 			(ref "R99")
 			(value "470k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "470k 1% V_CUT discharge to GND (M6; latch reset, ~18uA @8.4V BAT only)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07470KL")
+					(name "MPN") "RC0402FR-07470KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14396,7 +14264,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07470KL")
+				(value "RC0402FR-07470KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -14440,15 +14308,15 @@
 		(comp
 			(ref "R100")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14462,7 +14330,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -14506,15 +14374,15 @@
 		(comp
 			(ref "R101")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14528,7 +14396,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -14572,15 +14440,15 @@
 		(comp
 			(ref "R102")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14594,7 +14462,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -14638,15 +14506,15 @@
 		(comp
 			(ref "R103")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14660,7 +14528,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -14704,20 +14572,20 @@
 		(comp
 			(ref "R104")
 			(value "1.5M")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "1.5M 1% 0603 CUT_RC timing resistor (with C63 1uF 50V 0805)")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "1.5M 1% 0402 CUT_RC timing resistor (with C63 1uF 50V 0805)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-071M5L")
+					(name "MPN") "RC0402FR-071M5L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "1.5M 1% 0603 CUT_RC timing resistor (with C63 1uF 50V 0805)")
+					(name "Description") "1.5M 1% 0402 CUT_RC timing resistor (with C63 1uF 50V 0805)")
 			)
 			(libsource
 				(lib "Device")
@@ -14726,7 +14594,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-071M5L")
+				(value "RC0402FR-071M5L")
 			)
 			(property
 				(name "Manufacturer")
@@ -14770,15 +14638,15 @@
 		(comp
 			(ref "R105")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "100k 1% resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "RC0402FR-07100KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14792,7 +14660,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "RC0402FR-07100KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -14836,15 +14704,15 @@
 		(comp
 			(ref "R106")
 			(value "33R")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "33R 1% UART2 TX series damping (SoC side J1.4/TP79 -> connector side)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0402FR-0733RL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14858,7 +14726,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0402FR-0733RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -14902,15 +14770,15 @@
 		(comp
 			(ref "R107")
 			(value "33R")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "33R 1% UART2 RX series damping (SoC side J1.5/TP80 -> connector side)")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0402FR-0733RL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -14924,7 +14792,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0402FR-0733RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -14966,149 +14834,17 @@
 			)
 		)
 		(comp
-			(ref "R108")
-			(value "4.7k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "4.7k 1% UART2 RX port pull-up to 3V3_CORE (connector side)")
-			(fields
-				(field
-					(name "MPN") "RC0603FR-074K7L")
-				(field
-					(name "Manufacturer") "Yageo")
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "4.7k 1% UART2 RX port pull-up to 3V3_CORE (connector side)")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "MPN")
-				(value "RC0603FR-074K7L")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Yageo")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "7a0cd368-2f6b-443a-b255-eb56437bcf7a")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R109")
-			(value "4.7k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "4.7k 1% UART2 TX port pull-up to 3V3_CORE (connector side)")
-			(fields
-				(field
-					(name "MPN") "RC0603FR-074K7L")
-				(field
-					(name "Manufacturer") "Yageo")
-				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "4.7k 1% UART2 TX port pull-up to 3V3_CORE (connector side)")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "MPN")
-				(value "RC0603FR-074K7L")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Yageo")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "8c562444-d67e-4d41-89f4-e492ce04cddf")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "R110")
 			(value "33R")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "33R 1% SPI_SCLK series damping")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0402FR-0733RL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -15122,7 +14858,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0402FR-0733RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -15166,15 +14902,15 @@
 		(comp
 			(ref "R111")
 			(value "33R")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "33R 1% SPI_MOSI series damping")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0402FR-0733RL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -15188,7 +14924,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0402FR-0733RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -15232,15 +14968,15 @@
 		(comp
 			(ref "R112")
 			(value "33R")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
 			(description "33R 1% SPI_MISO series damping")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0733RL")
+					(name "MPN") "RC0402FR-0733RL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
@@ -15254,7 +14990,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0733RL")
+				(value "RC0402FR-0733RL")
 			)
 			(property
 				(name "Manufacturer")
@@ -15298,20 +15034,20 @@
 		(comp
 			(ref "R113")
 			(value "49.9k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "49.9k 0.1% 0603 5V_IND LDO feedback upper; Vout=0.8*(1+49.9/10)=4.792V")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "49.9k 0.1% 0402 5V_IND LDO feedback upper; Vout=0.8*(1+49.9/10)=4.792V")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD0749K9L")
+					(name "MPN") "RT0402BRD0749K9L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "49.9k 0.1% 0603 5V_IND LDO feedback upper; Vout=0.8*(1+49.9/10)=4.792V")
+					(name "Description") "49.9k 0.1% 0402 5V_IND LDO feedback upper; Vout=0.8*(1+49.9/10)=4.792V")
 			)
 			(libsource
 				(lib "Device")
@@ -15320,7 +15056,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD0749K9L")
+				(value "RT0402BRD0749K9L")
 			)
 			(property
 				(name "Manufacturer")
@@ -15364,20 +15100,20 @@
 		(comp
 			(ref "R114")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(description "10k 0.1% 0603 5V_IND LDO feedback lower")
+			(footprint "Resistor_SMD:R_0402_1005Metric")
+			(description "10k 0.1% 0402 5V_IND LDO feedback lower")
 			(fields
 				(field
-					(name "MPN") "RT0603BRD0710K0L")
+					(name "MPN") "RT0402BRD0710K0L")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "10k 0.1% 0603 5V_IND LDO feedback lower")
+					(name "Description") "10k 0.1% 0402 5V_IND LDO feedback lower")
 			)
 			(libsource
 				(lib "Device")
@@ -15386,7 +15122,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD0710K0L")
+				(value "RT0402BRD0710K0L")
 			)
 			(property
 				(name "Manufacturer")
@@ -15645,15 +15381,15 @@
 		(comp
 			(ref "TP1")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -15667,7 +15403,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -15708,15 +15444,15 @@
 		(comp
 			(ref "TP2")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -15730,7 +15466,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -15771,15 +15507,15 @@
 		(comp
 			(ref "TP3")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -15793,7 +15529,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -15834,15 +15570,15 @@
 		(comp
 			(ref "TP4")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -15856,7 +15592,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -15897,15 +15633,15 @@
 		(comp
 			(ref "TP5")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -15919,7 +15655,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -15960,15 +15696,15 @@
 		(comp
 			(ref "TP6")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -15982,7 +15718,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -16023,15 +15759,15 @@
 		(comp
 			(ref "TP7")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -16045,7 +15781,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -16084,143 +15820,17 @@
 			)
 		)
 		(comp
-			(ref "TP8")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "fd2308c3-98a2-4ffc-a244-bc085bc37d45")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP9")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "50eefc63-e0e8-4141-9d32-48878fc61b86")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "TP10")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -16234,7 +15844,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -16273,80 +15883,17 @@
 			)
 		)
 		(comp
-			(ref "TP11")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "51896c63-9ab4-4776-9cbf-da46342d414b")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "TP12")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -16360,7 +15907,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -16399,332 +15946,17 @@
 			)
 		)
 		(comp
-			(ref "TP13")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "0854f71b-f354-4dd4-b646-f795774c2f7b")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP14")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "4e57fbeb-46a6-408b-8e67-97e93394045e")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP15")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "e24726bd-5c1c-49c9-bd2f-0ef1c4121c15")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP16")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "33045c4d-68f7-474f-8317-169d91e4d553")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP17")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "2aa0bf69-cff2-4b01-9390-dce91165f6d1")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "TP18")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -16738,7 +15970,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -16779,15 +16011,15 @@
 		(comp
 			(ref "TP19")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -16801,7 +16033,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -16840,80 +16072,17 @@
 			)
 		)
 		(comp
-			(ref "TP20")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "08e642b5-369c-4d0a-ab2f-0b937c1da51b")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "TP21")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -16927,7 +16096,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -16968,15 +16137,15 @@
 		(comp
 			(ref "TP22")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -16990,7 +16159,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -17029,269 +16198,17 @@
 			)
 		)
 		(comp
-			(ref "TP23")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "5b0cba38-5eaa-481b-b3f2-0c3ec2b0d74a")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP24")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "90bdddbd-ede2-4f6d-ba07-043319d116e5")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP25")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "bfaa0d5a-f433-4659-9075-16f5c76306eb")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP26")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "fbe82356-f6dd-4de1-b7c1-d0169bb5282b")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "TP27")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -17305,7 +16222,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -17344,269 +16261,17 @@
 			)
 		)
 		(comp
-			(ref "TP31")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "089c3e13-c1c5-41f3-b3e5-af8f4b2368da")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP32")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "adcb4896-1c3b-4ed4-84b7-00028c356527")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP33")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "90cb6cae-50f8-4243-bdeb-8bd73fc03ae7")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP34")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "7567bc29-43d2-4b89-a0bb-b97e31dc98b7")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "TP36")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "U7.2 (LED1.A/LED2.K) test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -17620,7 +16285,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -17661,15 +16326,15 @@
 		(comp
 			(ref "TP37")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "U7.3 (LED3.A/LED4.K) test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -17683,7 +16348,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -17724,15 +16389,15 @@
 		(comp
 			(ref "TP38")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "U7.5 / R40 U7-side LED drive test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -17746,7 +16411,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -17787,15 +16452,15 @@
 		(comp
 			(ref "TP39")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -17809,7 +16474,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -17850,15 +16515,15 @@
 		(comp
 			(ref "TP41")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "LED common node (LED1.K/LED2.A/LED3.K/LED4.A) test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -17872,7 +16537,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -17911,80 +16576,17 @@
 			)
 		)
 		(comp
-			(ref "TP46")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "7aea6a47-a0a3-4975-bfce-1393819eb18f")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "TP47")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -17998,7 +16600,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -18037,143 +16639,17 @@
 			)
 		)
 		(comp
-			(ref "TP50")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "5d1b7788-aaaa-4d0c-8e0d-0e1cf14d8569")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP51")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "dff877ab-4a33-4f98-93c6-facbae01c02b")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "TP52")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -18187,7 +16663,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -18228,15 +16704,15 @@
 		(comp
 			(ref "TP53")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -18250,7 +16726,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -18289,80 +16765,17 @@
 			)
 		)
 		(comp
-			(ref "TP55")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point TRIP_N")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point TRIP_N")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "2bdb2f6f-d7cf-4e17-a399-2dc088f1cc95")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "TP56")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point TRIP")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -18376,7 +16789,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -18417,15 +16830,15 @@
 		(comp
 			(ref "TP57")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point ARM_SET_N")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -18439,7 +16852,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -18478,80 +16891,17 @@
 			)
 		)
 		(comp
-			(ref "TP60")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point CUT_SET_N")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point CUT_SET_N")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "264561d8-8e9a-47ba-b56d-8261849a50d0")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "TP61")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point FB")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -18565,7 +16915,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -18606,15 +16956,15 @@
 		(comp
 			(ref "TP62")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point ALLOW")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -18628,7 +16978,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -18669,15 +17019,15 @@
 		(comp
 			(ref "TP63")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -18691,7 +17041,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -18730,80 +17080,17 @@
 			)
 		)
 		(comp
-			(ref "TP64")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "418b7fb1-0ef6-4409-8704-f14ee5df4c5a")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "TP65")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -18817,7 +17104,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -18858,15 +17145,15 @@
 		(comp
 			(ref "TP66")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -18880,7 +17167,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -18919,80 +17206,17 @@
 			)
 		)
 		(comp
-			(ref "TP68")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "30181787-dca2-419b-9878-97251a3fad7a")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "TP69")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19006,7 +17230,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19047,15 +17271,15 @@
 		(comp
 			(ref "TP70")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19069,7 +17293,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19110,15 +17334,15 @@
 		(comp
 			(ref "TP71")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19132,7 +17356,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19173,15 +17397,15 @@
 		(comp
 			(ref "TP72")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19195,7 +17419,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19236,15 +17460,15 @@
 		(comp
 			(ref "TP73")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19258,7 +17482,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19299,15 +17523,15 @@
 		(comp
 			(ref "TP74")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19321,7 +17545,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19362,15 +17586,15 @@
 		(comp
 			(ref "TP75")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19384,7 +17608,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19425,15 +17649,15 @@
 		(comp
 			(ref "TP76")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19447,7 +17671,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19488,15 +17712,15 @@
 		(comp
 			(ref "TP77")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19510,7 +17734,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19551,15 +17775,15 @@
 		(comp
 			(ref "TP78")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19573,7 +17797,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19614,15 +17838,15 @@
 		(comp
 			(ref "TP79")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19636,7 +17860,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19677,15 +17901,15 @@
 		(comp
 			(ref "TP80")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19699,7 +17923,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19740,15 +17964,15 @@
 		(comp
 			(ref "TP84")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19762,7 +17986,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19803,15 +18027,15 @@
 		(comp
 			(ref "TP85")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19825,7 +18049,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19866,15 +18090,15 @@
 		(comp
 			(ref "TP86")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19888,7 +18112,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19929,15 +18153,15 @@
 		(comp
 			(ref "TP87")
 			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(footprint "DartVision:TestPoint_Pad_D1.0mm_small")
 			(description "Test point")
 			(fields
 				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
+					(name "MPN") "TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Manufacturer") "generic")
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+					(name "Footprint") "DartVision:TestPoint_Pad_D1.0mm_small")
 				(field
 					(name "Datasheet")
 				)
@@ -19951,7 +18175,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
+				(value "TestPoint_Pad_D1.0mm_small")
 			)
 			(property
 				(name "Manufacturer")
@@ -19978,258 +18202,6 @@
 				(tstamps "/")
 			)
 			(tstamps "feba72ab-aeb2-48bb-8a2f-498142d5ca7d")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP88")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "c354a0ba-3599-4d4d-844d-cb2f8d2ceddb")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP89")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "0190ea34-b15b-449d-9caa-6623b1f43956")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP90")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "05b1916f-138a-4d35-aa80-e028d1a5025c")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP91")
-			(value "TP")
-			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
-			(description "Test point")
-			(fields
-				(field
-					(name "MPN") "TestPoint_Pad_D1.0mm")
-				(field
-					(name "Manufacturer") "generic")
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "MPN")
-				(value "TestPoint_Pad_D1.0mm")
-			)
-			(property
-				(name "Manufacturer")
-				(value "generic")
-			)
-			(property
-				(name "Sheetname")
-				(value "飞镖视觉载板")
-			)
-			(property
-				(name "Sheetfile")
-				(value "飞镖视觉载板.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "884528b0-54ae-4ff5-8ea2-1a38751af8c2")
 			(units
 				(unit
 					(name "A")
@@ -23873,22 +21845,6 @@
 				(pinfunction "3V3_3")
 				(pintype "power_out")
 			)
-			(node
-				(ref "R108")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R109")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP68")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
 		)
 		(net
 			(code "2")
@@ -24026,12 +21982,6 @@
 				(ref "Q3")
 				(pin "3")
 				(pinfunction "D_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP9")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 		)
@@ -24217,12 +22167,6 @@
 			(node
 				(ref "R31")
 				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP31")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
@@ -24987,12 +22931,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "TP23")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "U7")
 				(pin "4")
 				(pinfunction "CHG_EN_4")
@@ -25660,18 +23598,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "D5")
-				(pin "2")
-				(pinfunction "A2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "D6")
-				(pin "2")
-				(pinfunction "A2_2")
-				(pintype "passive")
-			)
-			(node
 				(ref "D8")
 				(pin "2")
 				(pinfunction "A2_2")
@@ -26256,12 +24182,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "TP20")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "U1")
 				(pin "12")
 				(pinfunction "SW_12")
@@ -26393,12 +24313,6 @@
 				(pin "1")
 				(pintype "passive")
 			)
-			(node
-				(ref "TP32")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
 		)
 		(net
 			(code "41")
@@ -26413,12 +24327,6 @@
 			(node
 				(ref "R36")
 				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP33")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 		)
@@ -26457,12 +24365,6 @@
 			(node
 				(ref "R35")
 				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP34")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 		)
@@ -26509,12 +24411,6 @@
 				(pin "1")
 				(pintype "passive")
 			)
-			(node
-				(ref "TP13")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
 		)
 		(net
 			(code "46")
@@ -26543,12 +24439,6 @@
 				(pin "1")
 				(pintype "passive")
 			)
-			(node
-				(ref "TP15")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
 		)
 		(net
 			(code "47")
@@ -26569,12 +24459,6 @@
 			(node
 				(ref "R9")
 				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP14")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 		)
@@ -26893,12 +24777,6 @@
 				(pin "1")
 				(pintype "passive")
 			)
-			(node
-				(ref "TP64")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
 		)
 		(net
 			(code "62")
@@ -26932,12 +24810,6 @@
 			(node
 				(ref "R46")
 				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP46")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 		)
@@ -27056,12 +24928,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "TP26")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "U1")
 				(pin "9")
 				(pinfunction "MID_9")
@@ -27085,12 +24951,6 @@
 			(node
 				(ref "R27")
 				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP25")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
@@ -27138,12 +24998,6 @@
 			(node
 				(ref "R26")
 				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP24")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
@@ -27265,12 +25119,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "TP17")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "U3")
 				(pin "4")
 				(pinfunction "VFB_4")
@@ -27294,12 +25142,6 @@
 			(node
 				(ref "R48")
 				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP50")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
@@ -27329,12 +25171,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "TP51")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "U4")
 				(pin "4")
 				(pinfunction "INB-_4")
@@ -27345,12 +25181,6 @@
 			(code "82")
 			(name "Net-(U5-1Y)")
 			(class "Default")
-			(node
-				(ref "TP60")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
 			(node
 				(ref "U5")
 				(pin "3")
@@ -27368,12 +25198,6 @@
 			(code "83")
 			(name "Net-(U5-2B)")
 			(class "Default")
-			(node
-				(ref "TP55")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
 			(node
 				(ref "U5")
 				(pin "10")
@@ -27602,12 +25426,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "TP88")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "U16")
 				(pin "1")
 				(pinfunction "IO1_1")
@@ -27632,12 +25450,6 @@
 			(node
 				(ref "R67")
 				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP89")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
@@ -27668,12 +25480,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "TP90")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "U16")
 				(pin "4")
 				(pinfunction "IO3_4")
@@ -27698,12 +25504,6 @@
 			(node
 				(ref "R73")
 				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP91")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
@@ -28098,12 +25898,6 @@
 				(pin "1")
 				(pintype "passive")
 			)
-			(node
-				(ref "TP11")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
 		)
 		(net
 			(code "111")
@@ -28165,12 +25959,6 @@
 			(name "UART2_RX_PORT")
 			(class "Default")
 			(node
-				(ref "D6")
-				(pin "1")
-				(pinfunction "A1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "J8")
 				(pin "1")
 				(pinfunction "Pin_1_1")
@@ -28179,11 +25967,6 @@
 			(node
 				(ref "R107")
 				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R108")
-				(pin "1")
 				(pintype "passive")
 			)
 		)
@@ -28214,12 +25997,6 @@
 			(name "UART2_TX_PORT")
 			(class "Default")
 			(node
-				(ref "D5")
-				(pin "1")
-				(pinfunction "A1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "J8")
 				(pin "2")
 				(pinfunction "Pin_2_2")
@@ -28228,11 +26005,6 @@
 			(node
 				(ref "R106")
 				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R109")
-				(pin "1")
 				(pintype "passive")
 			)
 		)
@@ -28322,12 +26094,6 @@
 				(pin "2")
 				(pintype "passive")
 			)
-			(node
-				(ref "TP8")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
 		)
 		(net
 			(code "119")
@@ -28384,12 +26150,6 @@
 			(node
 				(ref "R13")
 				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP16")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node

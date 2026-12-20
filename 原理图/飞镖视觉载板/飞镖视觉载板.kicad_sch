@@ -10063,7 +10063,7 @@
 		)
 		(uuid "2b4b7347-9217-411b-949e-cdad6044f8ea")
 	)
-	(text "CUTOFF_U5  (U5 CD4093 gates + R75/FB pull-up + C80 + TP55/56/60/61; 1 IC)"
+	(text "CUTOFF_U5  (U5 CD4093 gates + R75/FB pull-up + C80 + TP56/61; 1 IC)"
 		(exclude_from_sim no)
 		(at 442.468 106.68 0)
 		(effects
@@ -10096,7 +10096,7 @@
 		)
 		(uuid "3f1abb25-3b01-4050-98ed-cfc4eae2a999")
 	)
-	(text "ADC  (0-IC: R44/R45/R46 +\nC43/D4 + TP46/47)"
+	(text "ADC  (0-IC: R44/R45/R46 +\nC43/D4 + TP47)"
 		(exclude_from_sim no)
 		(at 90.424 133.35 0)
 		(effects
@@ -10118,7 +10118,7 @@
 		)
 		(uuid "56484faf-3c7c-4e5f-9572-d5de7749ef16")
 	)
-	(text "CUTOFF_UV  (U4 TPS3700 + R47+R77/R48/R49+R78/R50 + C44~C47 + TP50~53,63)"
+	(text "CUTOFF_UV  (U4 TPS3700 + R47+R77/R48/R49+R78/R50 + C44~C47 + TP52/53/63)"
 		(exclude_from_sim no)
 		(at 429.768 23.876 0)
 		(effects
@@ -10195,7 +10195,7 @@
 		)
 		(uuid "b0cc9a20-16e0-464c-b610-c84cc2fb2e41")
 	)
-	(text "CORE  (J1 Pico Mini 22P carrier header breakout; TP68/70/71/72/79/80)"
+	(text "CORE  (J1 Pico Mini 22P carrier header breakout; TP69/70/71/72/79/80)"
 		(exclude_from_sim no)
 		(at 13.208 185.674 0)
 		(effects
@@ -10206,7 +10206,7 @@
 		)
 		(uuid "c782a039-3d17-4226-9c08-c7b416f82b55")
 	)
-	(text "PWM_CONN  (J4..J7 + R63/66/69/72 270R + R64/67/70/73 100k + TP88..91 + U16 ESD/C72-C75; 0 IC)"
+	(text "PWM_CONN  (J4..J7 + R63/66/69/72 270R + R64/67/70/73 100k + TP84..87 + U16 ESD/C72-C75; 0 IC)"
 		(exclude_from_sim no)
 		(at 14.732 285.496 0)
 		(effects
@@ -10228,7 +10228,7 @@
 		)
 		(uuid "f129fd63-c7f6-459a-a0a7-325447d435be")
 	)
-	(text "CHARGER_STATUS  (0-IC: Q17/R30~R33 + TP21~23)"
+	(text "CHARGER_STATUS  (0-IC: Q17/R30~R33 + TP21/22)"
 		(exclude_from_sim no)
 		(at 13.208 133.096 0)
 		(effects
@@ -12386,16 +12386,7 @@
 		)
 		(uuid "03fbe8a9-9e8f-4bab-a94f-6ff5a72561cc")
 	)
-	(wire
-		(pts
-			(xy 328.93 68.58) (xy 328.93 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04f83607-7243-4847-bf58-4e660b412f07")
-	)
+	
 	(wire
 		(pts
 			(xy 379.73 318.77) (xy 383.54 318.77)
@@ -14316,16 +14307,7 @@
 		)
 		(uuid "47f7f543-6b0c-4a54-b9f7-97c9724b6a05")
 	)
-	(wire
-		(pts
-			(xy 184.15 152.4) (xy 184.15 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "480ef4af-12af-43d3-86e1-0fc5a4cc9920")
-	)
+	
 	(wire
 		(pts
 			(xy 234.95 115.57) (xy 234.95 127)
@@ -14466,16 +14448,7 @@
 		)
 		(uuid "4d4bdb2d-cc32-4d44-bd68-626010825794")
 	)
-	(wire
-		(pts
-			(xy 185.42 255.27) (xy 195.58 255.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d6addac-9c55-4b45-8922-35dcd3e328a6")
-	)
+	
 	(wire
 		(pts
 			(xy 72.39 127) (xy 123.19 127)
@@ -15148,16 +15121,7 @@
 		)
 		(uuid "607c3fb7-c2db-4a62-8dff-47f960441ae3")
 	)
-	(wire
-		(pts
-			(xy 317.5 76.2) (xy 320.04 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60803ae7-73a3-49d8-9bd8-07b77f5e39d1")
-	)
+	
 	(wire
 		(pts
 			(xy 92.71 165.1) (xy 130.81 165.1)
@@ -15408,16 +15372,7 @@
 		)
 		(uuid "65987b65-d8ec-4629-9864-7ad8204e5e58")
 	)
-	(wire
-		(pts
-			(xy 190.5 251.46) (xy 190.5 254)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65ce60fa-1565-4cba-9176-8e911e045b98")
-	)
+	
 	(wire
 		(pts
 			(xy 167.64 76.2) (xy 171.45 76.2)
@@ -15729,16 +15684,7 @@
 		)
 		(uuid "72db746e-1c6e-4ecc-964e-2f62129ff3ab")
 	)
-	(wire
-		(pts
-			(xy 317.5 48.26) (xy 320.04 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7302ea0c-2140-48d9-a96e-9ea2b2cd134e")
-	)
+	
 	(wire
 		(pts
 			(xy 30.48 331.47) (xy 33.02 331.47)
@@ -15950,16 +15896,7 @@
 		)
 		(uuid "7a6abfe8-3104-428c-bf67-f47c56e24bcf")
 	)
-	(wire
-		(pts
-			(xy 214.63 326.39) (xy 214.63 327.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ae517a2-0c39-4f19-b3a7-6a74926d29ef")
-	)
+	
 	(wire
 		(pts
 			(xy 78.74 142.24) (xy 72.39 142.24)
@@ -16223,16 +16160,7 @@
 		)
 		(uuid "83a6c023-0d91-478f-bce2-dfb7a808ee11")
 	)
-	(wire
-		(pts
-			(xy 184.15 152.4) (xy 185.42 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83b58128-e0ab-4144-9892-c06fba17e82f")
-	)
+	
 	(wire
 		(pts
 			(xy 220.98 335.28) (xy 231.14 335.28)
@@ -17269,16 +17197,7 @@
 		)
 		(uuid "a4c4066e-06f5-4eda-b982-17e5bd727ac8")
 	)
-	(wire
-		(pts
-			(xy 113.03 113.03) (xy 113.03 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4c85a84-ef63-47e5-b7e2-ff3b06adc168")
-	)
+	
 	(wire
 		(pts
 			(xy 464.82 120.65) (xy 518.16 120.65)
@@ -17369,16 +17288,7 @@
 		)
 		(uuid "a76f1bb8-b8e6-451a-8d41-39cf89476647")
 	)
-	(wire
-		(pts
-			(xy 195.58 254) (xy 195.58 255.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7ef1b14-54cd-4372-8b7f-d0985cbd96af")
-	)
+	
 	(wire
 		(pts
 			(xy 455.93 138.43) (xy 487.68 138.43)
@@ -17540,16 +17450,7 @@
 		)
 		(uuid "ae6cd34d-4cb6-4f5b-ba3a-00a42e3450b5")
 	)
-	(wire
-		(pts
-			(xy 66.04 63.5) (xy 66.04 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae9ed707-f2b1-4de5-82cb-ee8765cc7f6c")
-	)
+	
 	(wire
 		(pts
 			(xy 384.81 242.57) (xy 384.81 245.11)
@@ -18072,16 +17973,7 @@
 		(uuid "bdf5c99a-17bd-4f9e-8c60-6999abcd113a")
 	)
 	
-	(wire
-		(pts
-			(xy 41.91 196.85) (xy 41.91 204.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be4dba76-e55e-4fe8-8c53-068f2dc04e03")
-	)
+	
 	(wire
 		(pts
 			(xy 182.88 210.82) (xy 182.88 218.44)
@@ -18122,16 +18014,7 @@
 		)
 		(uuid "bef401d5-56ce-402b-ba10-950fd27453d8")
 	)
-	(wire
-		(pts
-			(xy 113.03 58.42) (xy 113.03 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf9b327f-6ad1-42bd-9cd9-48b732e91039")
-	)
+	
 	(wire
 		(pts
 			(xy 379.73 328.93) (xy 400.05 328.93)
@@ -18514,16 +18397,7 @@
 		)
 		(uuid "c99d60b7-82b2-47db-82c3-3796af1900a2")
 	)
-	(wire
-		(pts
-			(xy 29.21 173.99) (xy 29.21 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9d7ecfe-f209-45d3-9a68-c1269d270adc")
-	)
+	
 	(wire
 		(pts
 			(xy 356.87 299.72) (xy 356.87 306.07)
@@ -18754,16 +18628,7 @@
 		)
 		(uuid "d0e39b9f-5b36-4cb7-85cc-61954babe292")
 	)
-	(wire
-		(pts
-			(xy 102.87 151.13) (xy 102.87 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d10e9e16-ff5b-4344-a122-b5d3950e0182")
-	)
+	
 	(wire
 		(pts
 			(xy 317.5 250.19) (xy 317.5 259.08)
@@ -18844,16 +18709,7 @@
 		)
 		(uuid "d2f441c7-d514-4fbd-bc7f-71f4da3cbc6d")
 	)
-	(wire
-		(pts
-			(xy 195.58 85.09) (xy 198.12 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d32752e2-e691-4a71-ad76-4b99e665b2b8")
-	)
+	
 	(wire
 		(pts
 			(xy 300.99 118.11) (xy 300.99 119.38)
@@ -19044,16 +18900,7 @@
 		)
 		(uuid "d808d038-f171-477c-8557-afd9a1c521a4")
 	)
-	(wire
-		(pts
-			(xy 200.66 54.61) (xy 200.66 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8397113-1ab1-44df-9533-2c7d0047808e")
-	)
+	
 	(wire
 		(pts
 			(xy 478.79 33.02) (xy 478.79 62.23)
@@ -19064,16 +18911,7 @@
 		)
 		(uuid "d846636d-9e60-4e28-b7a4-5a2dc7be841f")
 	)
-	(wire
-		(pts
-			(xy 518.16 140.97) (xy 525.78 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d868e87d-1809-4aae-9762-a098b6a15adf")
-	)
+	
 	(wire
 		(pts
 			(xy 299.72 295.91) (xy 312.42 295.91)
@@ -19155,16 +18993,7 @@
 		)
 		(uuid "db006df9-6e23-4479-ba5d-46cbec3caf45")
 	)
-	(wire
-		(pts
-			(xy 60.96 66.04) (xy 66.04 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dbe706c4-c223-4057-9224-7afc59064ace")
-	)
+	
 	(wire
 		(pts
 			(xy 410.21 224.79) (xy 410.21 226.06)
@@ -19336,16 +19165,7 @@
 		)
 		(uuid "e03a9ad5-e6e4-4da0-8ae5-7098685f0fa3")
 	)
-	(wire
-		(pts
-			(xy 190.5 254) (xy 195.58 254)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e06f5ea0-1f13-4517-b300-f36161ee8c45")
-	)
+	
 	(wire
 		(pts
 			(xy 111.76 391.16) (xy 121.92 391.16)
@@ -19989,16 +19809,7 @@
 		)
 		(uuid "f47aad4d-e6d4-4994-b524-348f0b54517f")
 	)
-	(wire
-		(pts
-			(xy 518.16 151.13) (xy 525.78 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f50bd42b-0402-4939-abfc-3320e1cd524d")
-	)
+	
 	(wire
 		(pts
 			(xy 500.38 224.79) (xy 500.38 233.68)
@@ -22167,7 +21978,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -35.56 -154.94 0)
 			(hide yes)
 			(show_name no)
@@ -22200,7 +22011,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -35.56 -154.94 0)
 			(hide yes)
 			(show_name no)
@@ -22341,105 +22152,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 104.14 323.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0190ea34-b15b-449d-9caa-6623b1f43956")
-		(property "Reference" "TP89"
-			(at 102.14 320.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 102.14 319.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -355.6 -119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -355.6 -119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -355.6 -119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -355.6 -119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -355.6 -119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "98997f64-6d48-4994-891e-a8318c087518")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP89")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 476.25 140.97 0)
@@ -22472,7 +22185,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -99.06 -8.89 0)
 			(hide yes)
 			(show_name no)
@@ -22505,7 +22218,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -99.06 -8.89 0)
 			(hide yes)
 			(show_name no)
@@ -22570,7 +22283,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -22603,7 +22316,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD0713K7L"
+		(property "MPN" "RT0402BRD0713K7L"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -23006,7 +22719,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -25.4 -64.77 0)
 			(hide yes)
 			(show_name no)
@@ -23039,7 +22752,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -25.4 -64.77 0)
 			(hide yes)
 			(show_name no)
@@ -23228,106 +22941,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 40.64 308.61 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "05b1916f-138a-4d35-aa80-e028d1a5025c")
-		(property "Reference" "TP90"
-			(at 42.64 305.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 42.64 304.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 500.38 -152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 500.38 -152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at 500.38 -152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at 500.38 -152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at 500.38 -152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c0295e45-77a4-47f8-9c33-0fc428ba3530")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP90")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Device:C")
 		(at 45.72 363.22 0)
@@ -23642,7 +23256,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -355.6 -119.38 0)
 			(hide yes)
 			(show_name no)
@@ -23675,7 +23289,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -355.6 -119.38 0)
 			(hide yes)
 			(show_name no)
@@ -23743,7 +23357,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -74.93 -26.67 0)
 			(hide yes)
 			(show_name no)
@@ -23776,7 +23390,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -74.93 -26.67 0)
 			(hide yes)
 			(show_name no)
@@ -23813,105 +23427,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 185.42 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0854f71b-f354-4dd4-b646-f795774c2f7b")
-		(property "Reference" "TP13"
-			(at 188.976 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 189.182 154.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -101.6 -67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -101.6 -67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -101.6 -67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -101.6 -67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -101.6 -67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "69955a21-944c-49b6-90f3-56f50ed99401")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP13")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "DartVision:V_CUT")
 		(at 433.07 33.02 0)
@@ -23989,204 +23505,8 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 331.47 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "089c3e13-c1c5-41f3-b3e5-af8f4b2368da")
-		(property "Reference" "TP31"
-			(at 328.44 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 335.232 45.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -88.9 -128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -88.9 -128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -88.9 -128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -88.9 -128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -88.9 -128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea9b7d8f-d6e5-4287-85ff-e781ee315263")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 201.93 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "08e642b5-369c-4d0a-ab2f-0b937c1da51b")
-		(property "Reference" "TP20"
-			(at 204.13 43.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 205.692 46.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -64.77 -6.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -64.77 -6.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -64.77 -6.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -64.77 -6.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -64.77 -6.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0a5090c4-adf2-4f9c-b6c7-3f54812344f6")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP20")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
+	
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 40.64 105.41 0)
@@ -24219,7 +23539,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -22.86 -39.37 0)
 			(hide yes)
 			(show_name no)
@@ -24252,7 +23572,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -22.86 -39.37 0)
 			(hide yes)
 			(show_name no)
@@ -24318,7 +23638,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -43.18 -234.95 0)
 			(hide yes)
 			(show_name no)
@@ -24351,7 +23671,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -43.18 -234.95 0)
 			(hide yes)
 			(show_name no)
@@ -24416,7 +23736,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -123.19 -259.08 0)
 			(hide yes)
 			(show_name no)
@@ -24449,7 +23769,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-074K7L"
+		(property "MPN" "RC0402FR-074K7L"
 			(at -123.19 -259.08 0)
 			(hide yes)
 			(show_name no)
@@ -24802,7 +24122,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -22.86 -39.37 0)
 			(hide yes)
 			(show_name no)
@@ -24835,7 +24155,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -22.86 -39.37 0)
 			(hide yes)
 			(show_name no)
@@ -24903,7 +24223,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -82.55 -189.23 0)
 			(hide yes)
 			(show_name no)
@@ -24936,7 +24256,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -82.55 -189.23 0)
 			(hide yes)
 			(show_name no)
@@ -25004,7 +24324,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -123.19 -255.27 0)
 			(hide yes)
 			(show_name no)
@@ -25037,7 +24357,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC0402FR-0710KL"
 			(at -123.19 -255.27 0)
 			(hide yes)
 			(show_name no)
@@ -25391,7 +24711,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -360.68 -158.75 0)
 			(hide yes)
 			(show_name no)
@@ -25424,7 +24744,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -360.68 -158.75 0)
 			(hide yes)
 			(show_name no)
@@ -25489,7 +24809,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -25.4 -2.54 0)
 			(hide yes)
 			(show_name no)
@@ -25522,7 +24842,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -25.4 -2.54 0)
 			(hide yes)
 			(show_name no)
@@ -25768,7 +25088,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -90.17 -140.97 0)
 			(hide yes)
 			(show_name no)
@@ -25790,7 +25110,7 @@
 				)
 			)
 		)
-		(property "Description" "200k 1% 0603 resistor LED_TEST->GND"
+		(property "Description" "200k 1% 0402 resistor LED_TEST->GND"
 			(at -90.17 -140.97 0)
 			(hide yes)
 			(show_name no)
@@ -25801,7 +25121,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07200KL"
+		(property "MPN" "RC0402FR-07200KL"
 			(at -90.17 -140.97 0)
 			(hide yes)
 			(show_name no)
@@ -25869,7 +25189,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -25902,7 +25222,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -26072,7 +25392,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 499.11 -143.51 0)
 			(hide yes)
 			(show_name no)
@@ -26105,7 +25425,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at 499.11 -143.51 0)
 			(hide yes)
 			(show_name no)
@@ -26329,7 +25649,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 35.56 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -26362,7 +25682,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 35.56 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -26430,7 +25750,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 429.26 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -26452,7 +25772,7 @@
 				)
 			)
 		)
-		(property "Description" "35.7k 0.1% 0603 VLIM lower to GND"
+		(property "Description" "35.7k 0.1% 0402 VLIM lower to GND"
 			(at 429.26 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -26463,7 +25783,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD0735K7L"
+		(property "MPN" "RT0402BRD0735K7L"
 			(at 429.26 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -26531,7 +25851,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -35.56 -154.94 0)
 			(hide yes)
 			(show_name no)
@@ -26564,7 +25884,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -35.56 -154.94 0)
 			(hide yes)
 			(show_name no)
@@ -26815,7 +26135,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at 16.51 -105.41 0)
 			(hide yes)
 			(show_name no)
@@ -26848,7 +26168,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at 16.51 -105.41 0)
 			(hide yes)
 			(show_name no)
@@ -27216,7 +26536,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -261.62 -135.89 0)
 			(hide yes)
 			(show_name no)
@@ -27238,7 +26558,7 @@
 				)
 			)
 		)
-		(property "Description" "220pF 50V C0G 0603 OVP_5V REF filter; tau=0.118us with R80||R81=535ohm"
+		(property "Description" "220pF 50V C0G 0402 OVP_5V REF filter; tau=0.118us with R80||R81=535ohm"
 			(at -261.62 -135.89 0)
 			(hide yes)
 			(show_name no)
@@ -27249,7 +26569,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C221JB8NNNC"
+		(property "MPN" "CL05C221JB5NNNC"
 			(at -261.62 -135.89 0)
 			(hide yes)
 			(show_name no)
@@ -27394,7 +26714,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -7.62 -105.41 0)
 			(hide yes)
 			(show_name no)
@@ -27427,7 +26747,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -7.62 -105.41 0)
 			(hide yes)
 			(show_name no)
@@ -27565,105 +26885,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 525.78 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "264561d8-8e9a-47ba-b56d-8261849a50d0")
-		(property "Reference" "TP60"
-			(at 527.42 140.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 529.542 142.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -99.06 -8.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -99.06 -8.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point CUT_SET_N"
-			(at -99.06 -8.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -99.06 -8.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -99.06 -8.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3cdf07fa-559f-4bad-890b-ced8454f5926")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP60")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 378.46 45.72 0)
@@ -27696,7 +26918,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -88.9 -144.78 0)
 			(hide yes)
 			(show_name no)
@@ -27729,7 +26951,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -88.9 -144.78 0)
 			(hide yes)
 			(show_name no)
@@ -27795,7 +27017,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -27828,7 +27050,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -27970,7 +27192,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -360.68 -158.75 0)
 			(hide yes)
 			(show_name no)
@@ -28003,7 +27225,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -360.68 -158.75 0)
 			(hide yes)
 			(show_name no)
@@ -28118,105 +27340,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 195.58 327.66 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2aa0bf69-cff2-4b01-9390-dce91165f6d1")
-		(property "Reference" "TP17"
-			(at 197.58 328.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 199.342 329.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -245.11 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -245.11 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -245.11 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -245.11 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -245.11 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5b05c764-3db2-4fcb-8771-85c4872683b2")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP17")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Device:R")
 		(at 372.11 203.2 0)
@@ -28248,7 +27372,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -261.62 -135.89 0)
 			(hide yes)
 			(show_name no)
@@ -28281,7 +27405,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD071K13L"
+		(property "MPN" "RT0402BRD071K13L"
 			(at -261.62 -135.89 0)
 			(hide yes)
 			(show_name no)
@@ -28318,105 +27442,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 525.78 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2bdb2f6f-d7cf-4e17-a399-2dc088f1cc95")
-		(property "Reference" "TP55"
-			(at 527.42 150.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 529.542 153.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -99.06 -8.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -99.06 -8.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point TRIP_N"
-			(at -99.06 -8.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -99.06 -8.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -99.06 -8.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "63d42ceb-2327-42a3-a7d6-36a99e2978bf")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP55")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_GSD")
 		(at 87.63 71.12 270)
@@ -28658,7 +27684,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -11.43 7.62 0)
 			(hide yes)
 			(show_name no)
@@ -28691,7 +27717,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -11.43 7.62 0)
 			(hide yes)
 			(show_name no)
@@ -28916,7 +27942,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -238.76 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -28949,7 +27975,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -238.76 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -28986,105 +28012,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 41.91 196.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "30181787-dca2-419b-9878-97251a3fad7a")
-		(property "Reference" "TP68"
-			(at 40.07 196.85 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 43.91 193.088 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -382.27 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -382.27 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -382.27 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -382.27 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -382.27 242.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a0804dae-d854-499e-bc36-2b2427762cd9")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP68")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Transistor_BJT:Q_PNP_BEC")
 		(at 387.35 237.49 180)
@@ -29505,104 +28433,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 66.04 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "33045c4d-68f7-474f-8317-169d91e4d553")
-		(property "Reference" "TP16"
-			(at 68.04 61.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 68.04 65.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -25.4 -17.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -25.4 -17.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -25.4 -17.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -25.4 -17.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -25.4 -17.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e2c07408-3414-4d10-b6b4-471b506cd0a1")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP16")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Device:C")
 		(at 331.47 53.34 0)
@@ -29634,7 +28465,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -86.36 -124.46 0)
 			(hide yes)
 			(show_name no)
@@ -29667,7 +28498,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -86.36 -124.46 0)
 			(hide yes)
 			(show_name no)
@@ -29735,7 +28566,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 723.9 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -29768,7 +28599,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at 723.9 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -29836,7 +28667,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -87.63 -139.7 0)
 			(hide yes)
 			(show_name no)
@@ -29869,7 +28700,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B102KB8NNNC"
+		(property "MPN" "CL05B102KB5NNNC"
 			(at -87.63 -139.7 0)
 			(hide yes)
 			(show_name no)
@@ -29938,7 +28769,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at 208.28 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -29971,7 +28802,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at 208.28 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -30113,7 +28944,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -125.73 521.97 0)
 			(hide yes)
 			(show_name no)
@@ -30146,7 +28977,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07470KL"
+		(property "MPN" "RC0402FR-07470KL"
 			(at -125.73 521.97 0)
 			(hide yes)
 			(show_name no)
@@ -30318,7 +29149,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -82.55 -189.23 0)
 			(hide yes)
 			(show_name no)
@@ -30351,7 +29182,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC0402FR-0710KL"
 			(at -82.55 -189.23 0)
 			(hide yes)
 			(show_name no)
@@ -30420,7 +29251,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -251.46 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -30453,7 +29284,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -251.46 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -30595,7 +29426,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 147.32 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -30628,7 +29459,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD0756K2L"
+		(property "MPN" "RT0402BRD0756K2L"
 			(at 147.32 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -30775,7 +29606,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -15.24 495.3 0)
 			(hide yes)
 			(show_name no)
@@ -30808,7 +29639,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -15.24 495.3 0)
 			(hide yes)
 			(show_name no)
@@ -31152,7 +29983,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -19.05 -104.14 0)
 			(hide yes)
 			(show_name no)
@@ -31185,7 +30016,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC0402FR-0710KL"
 			(at -19.05 -104.14 0)
 			(hide yes)
 			(show_name no)
@@ -31331,7 +30162,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -31364,7 +30195,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD0716K2L"
+		(property "MPN" "RT0402BRD0716K2L"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -31510,7 +30341,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 5.08 -26.67 0)
 			(hide yes)
 			(show_name no)
@@ -31543,7 +30374,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 5.08 -26.67 0)
 			(hide yes)
 			(show_name no)
@@ -31580,105 +30411,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 190.5 251.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "418b7fb1-0ef6-4409-8704-f14ee5df4c5a")
-		(property "Reference" "TP64"
-			(at 192.2 250.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 194.262 253.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -35.56 -154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -35.56 -154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -35.56 -154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -35.56 -154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -35.56 -154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "58239f44-c2bb-4d82-bd51-b23fd9be41b6")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP64")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 118.11 57.15 0)
@@ -31788,7 +30521,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -31821,7 +30554,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD0764K9L"
+		(property "MPN" "RT0402BRD0764K9L"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -31889,7 +30622,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -25.4 -17.78 0)
 			(hide yes)
 			(show_name no)
@@ -31922,7 +30655,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -25.4 -17.78 0)
 			(hide yes)
 			(show_name no)
@@ -31991,7 +30724,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -88.9 -130.81 0)
 			(hide yes)
 			(show_name no)
@@ -32024,7 +30757,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -88.9 -130.81 0)
 			(hide yes)
 			(show_name no)
@@ -32089,7 +30822,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -35.56 -88.9 0)
 			(hide yes)
 			(show_name no)
@@ -32122,7 +30855,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -35.56 -88.9 0)
 			(hide yes)
 			(show_name no)
@@ -32190,7 +30923,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -25.4 -17.78 0)
 			(hide yes)
 			(show_name no)
@@ -32223,7 +30956,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD0710K2L"
+		(property "MPN" "RT0402BRD0710K2L"
 			(at -25.4 -17.78 0)
 			(hide yes)
 			(show_name no)
@@ -32291,7 +31024,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -22.86 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -32324,7 +31057,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -22.86 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -32714,7 +31447,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -90.17 -140.97 0)
 			(hide yes)
 			(show_name no)
@@ -32736,7 +31469,7 @@
 				)
 			)
 		)
-		(property "Description" "200k 1% 0603 resistor TEST_TOP->LED_TEST"
+		(property "Description" "200k 1% 0402 resistor TEST_TOP->LED_TEST"
 			(at -90.17 -140.97 0)
 			(hide yes)
 			(show_name no)
@@ -32747,7 +31480,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07200KL"
+		(property "MPN" "RC0402FR-07200KL"
 			(at -90.17 -140.97 0)
 			(hide yes)
 			(show_name no)
@@ -33238,7 +31971,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -99.06 -8.89 0)
 			(hide yes)
 			(show_name no)
@@ -33271,7 +32004,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -99.06 -8.89 0)
 			(hide yes)
 			(show_name no)
@@ -33864,105 +32597,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 198.12 162.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4e57fbeb-46a6-408b-8e67-97e93394045e")
-		(property "Reference" "TP14"
-			(at 196.4 161.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 194.358 160.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 505.46 400.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 505.46 400.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at 505.46 400.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at 505.46 400.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at 505.46 400.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e5b90e28-031d-42c8-b86d-2f7f02b5382a")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP14")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "power:GND")
 		(at 88.9 273.05 0)
@@ -34150,7 +32785,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -123.19 -238.76 0)
 			(hide yes)
 			(show_name no)
@@ -34183,7 +32818,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072K2L"
+		(property "MPN" "RC0402FR-072K2L"
 			(at -123.19 -238.76 0)
 			(hide yes)
 			(show_name no)
@@ -34297,104 +32932,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 113.03 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "50eefc63-e0e8-4141-9d32-48878fc61b86")
-		(property "Reference" "TP9"
-			(at 115.03 56.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 115.03 60.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -45.72 -13.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -45.72 -13.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -45.72 -13.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -45.72 -13.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -45.72 -13.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "59aafa10-29d8-486f-a1bd-394b3e9fa0b4")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP9")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Device:R")
 		(at 510.54 220.98 0)
@@ -34426,7 +32964,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -123.19 -238.76 0)
 			(hide yes)
 			(show_name no)
@@ -34459,7 +32997,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD071K62L"
+		(property "MPN" "RT0402BRD071K62L"
 			(at -123.19 -238.76 0)
 			(hide yes)
 			(show_name no)
@@ -34527,7 +33065,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -152.4 474.98 0)
 			(hide yes)
 			(show_name no)
@@ -34560,7 +33098,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B103KB8NNNC"
+		(property "MPN" "CL05B103KB5NNNC"
 			(at -152.4 474.98 0)
 			(hide yes)
 			(show_name no)
@@ -34597,105 +33135,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 214.63 326.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "51896c63-9ab4-4776-9cbf-da46342d414b")
-		(property "Reference" "TP11"
-			(at 216.31 325.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 218.392 328.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -278.13 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -278.13 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -278.13 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -278.13 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -278.13 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f9471ec5-c99b-4bc5-bb5f-9196a364313a")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP11")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	
 	(symbol
 		(lib_id "Device:R")
@@ -34728,7 +33168,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -261.62 -144.78 0)
 			(hide yes)
 			(show_name no)
@@ -34761,7 +33201,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072K2L"
+		(property "MPN" "RC0402FR-072K2L"
 			(at -261.62 -144.78 0)
 			(hide yes)
 			(show_name no)
@@ -34829,7 +33269,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 422.91 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -34862,7 +33302,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC0402FR-0710KL"
 			(at 422.91 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -35477,7 +33917,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -213.36 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -35510,7 +33950,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -213.36 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -35579,7 +34019,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -35612,7 +34052,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -35678,7 +34118,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at 33.02 -207.01 0)
 			(hide yes)
 			(show_name no)
@@ -35711,7 +34151,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at 33.02 -207.01 0)
 			(hide yes)
 			(show_name no)
@@ -35955,7 +34395,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -86.36 -139.7 0)
 			(hide yes)
 			(show_name no)
@@ -35988,7 +34428,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC0402FR-0710KL"
 			(at -86.36 -139.7 0)
 			(hide yes)
 			(show_name no)
@@ -36157,7 +34597,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 43.18 -207.01 0)
 			(hide yes)
 			(show_name no)
@@ -36190,7 +34630,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 43.18 -207.01 0)
 			(hide yes)
 			(show_name no)
@@ -36259,7 +34699,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -276.86 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -36292,7 +34732,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -276.86 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -36326,105 +34766,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 29.21 173.99 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5b0cba38-5eaa-481b-b3f2-0c3ec2b0d74a")
-		(property "Reference" "TP23"
-			(at 31.71 176.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 32.972 175.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -54.61 -113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -54.61 -113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -54.61 -113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -54.61 -113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -54.61 -113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0f5cacde-dbe4-45a7-abc1-881104b2a0a9")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP23")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "power:GND")
 		(at 106.68 331.47 0)
@@ -36534,7 +34876,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -86.36 -203.2 0)
 			(hide yes)
 			(show_name no)
@@ -36567,7 +34909,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC0402FR-0710KL"
 			(at -86.36 -203.2 0)
 			(hide yes)
 			(show_name no)
@@ -36635,7 +34977,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 52.07 -199.39 0)
 			(hide yes)
 			(show_name no)
@@ -36668,7 +35010,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at 52.07 -199.39 0)
 			(hide yes)
 			(show_name no)
@@ -36705,105 +35047,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 471.17 55.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5d1b7788-aaaa-4d0c-8e0d-0e1cf14d8569")
-		(property "Reference" "TP50"
-			(at 473.07 54.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 474.932 57.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -105.41 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -105.41 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -105.41 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -105.41 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -105.41 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ba43f86d-fbc7-4f6c-90af-75970e652ee6")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP50")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "DartVision:CHG_VIN")
 		(at 176.53 68.58 0)
@@ -36989,7 +35233,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -274.32 -144.78 0)
 			(hide yes)
 			(show_name no)
@@ -37022,7 +35266,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-074K7L"
+		(property "MPN" "RC0402FR-074K7L"
 			(at -274.32 -144.78 0)
 			(hide yes)
 			(show_name no)
@@ -37091,7 +35335,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at 77.47 633.73 0)
 			(hide yes)
 			(show_name no)
@@ -37124,7 +35368,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at 77.47 633.73 0)
 			(hide yes)
 			(show_name no)
@@ -37450,7 +35694,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -82.55 -129.54 0)
 			(hide yes)
 			(show_name no)
@@ -37483,7 +35727,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -82.55 -129.54 0)
 			(hide yes)
 			(show_name no)
@@ -37650,7 +35894,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -88.9 -135.89 0)
 			(hide yes)
 			(show_name no)
@@ -37683,7 +35927,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -88.9 -135.89 0)
 			(hide yes)
 			(show_name no)
@@ -37827,7 +36071,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -37860,7 +36104,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD071M02L"
+		(property "MPN" "RT0402BRD071M02L"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -37929,7 +36173,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at 466.09 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -37962,7 +36206,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at 466.09 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -38183,7 +36427,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 0 -252.73 0)
 			(hide yes)
 			(show_name no)
@@ -38216,7 +36460,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-074K7L"
+		(property "MPN" "RC0402FR-074K7L"
 			(at 0 -252.73 0)
 			(hide yes)
 			(show_name no)
@@ -38439,7 +36683,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 72.39 318.77 0)
 			(hide yes)
 			(show_name no)
@@ -38472,7 +36716,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC0402FR-0710KL"
 			(at 72.39 318.77 0)
 			(hide yes)
 			(show_name no)
@@ -38618,7 +36862,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -87.63 -139.7 0)
 			(hide yes)
 			(show_name no)
@@ -38651,7 +36895,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072M2L"
+		(property "MPN" "RC0402FR-072M2L"
 			(at -87.63 -139.7 0)
 			(hide yes)
 			(show_name no)
@@ -38719,7 +36963,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -88.9 -140.97 0)
 			(hide yes)
 			(show_name no)
@@ -38752,7 +36996,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -88.9 -140.97 0)
 			(hide yes)
 			(show_name no)
@@ -38820,7 +37064,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -254 452.12 0)
 			(hide yes)
 			(show_name no)
@@ -38853,7 +37097,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -254 452.12 0)
 			(hide yes)
 			(show_name no)
@@ -39224,7 +37468,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -11.43 383.54 0)
 			(hide yes)
 			(show_name no)
@@ -39257,7 +37501,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -11.43 383.54 0)
 			(hide yes)
 			(show_name no)
@@ -39325,7 +37569,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -355.6 -119.38 0)
 			(hide yes)
 			(show_name no)
@@ -39358,7 +37602,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -355.6 -119.38 0)
 			(hide yes)
 			(show_name no)
@@ -39426,7 +37670,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -40.64 -29.21 0)
 			(hide yes)
 			(show_name no)
@@ -39459,7 +37703,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -40.64 -29.21 0)
 			(hide yes)
 			(show_name no)
@@ -39631,7 +37875,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -260.35 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -39664,7 +37908,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100RL"
+		(property "MPN" "RC0402FR-07100RL"
 			(at -260.35 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -39732,7 +37976,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -3.81 561.34 0)
 			(hide yes)
 			(show_name no)
@@ -39765,7 +38009,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC0402FR-0710KL"
 			(at -3.81 561.34 0)
 			(hide yes)
 			(show_name no)
@@ -39802,105 +38046,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 320.04 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7567bc29-43d2-4b89-a0bb-b97e31dc98b7")
-		(property "Reference" "TP34"
-			(at 321.44 73.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 323.802 78.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -88.9 -140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -88.9 -140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -88.9 -140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -88.9 -140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -88.9 -140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f9fa3da4-579f-4ae7-bc37-dd85d998e84d")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP34")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 76.2 34.29 0)
@@ -40011,7 +38157,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -353.06 -156.21 0)
 			(hide yes)
 			(show_name no)
@@ -40044,7 +38190,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -353.06 -156.21 0)
 			(hide yes)
 			(show_name no)
@@ -40367,7 +38513,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -21.59 -252.73 0)
 			(hide yes)
 			(show_name no)
@@ -40400,7 +38546,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -21.59 -252.73 0)
 			(hide yes)
 			(show_name no)
@@ -40616,105 +38762,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 102.87 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7aea6a47-a0a3-4975-bfce-1393819eb18f")
-		(property "Reference" "TP46"
-			(at 104.81 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 106.632 153.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 52.07 -199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 52.07 -199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at 52.07 -199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at 52.07 -199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at 52.07 -199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3b11d69e-c736-4372-ae56-e83dd1e7865d")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP46")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "DartVision:CORE22")
 		(at 67.31 214.63 0)
@@ -40746,7 +38794,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DartVision:PicoMini_2x11_P2.54_Row17.78mm"
+		(property "Footprint" "DartVision:PicoMini_2x11_P2.54_Row17.78mm_trim"
 			(at -11.43 -219.71 0)
 			(hide yes)
 			(show_name no)
@@ -40908,7 +38956,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -34.29 -201.93 0)
 			(hide yes)
 			(show_name no)
@@ -40941,7 +38989,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -34.29 -201.93 0)
 			(hide yes)
 			(show_name no)
@@ -41006,7 +39054,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -257.81 530.86 0)
 			(hide yes)
 			(show_name no)
@@ -41039,7 +39087,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -257.81 530.86 0)
 			(hide yes)
 			(show_name no)
@@ -41771,7 +39819,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -49.53 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -41804,7 +39852,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -49.53 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -41949,7 +39997,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -278.13 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -41982,7 +40030,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -278.13 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -42050,7 +40098,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -21.59 -66.04 0)
 			(hide yes)
 			(show_name no)
@@ -42083,7 +40131,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -21.59 -66.04 0)
 			(hide yes)
 			(show_name no)
@@ -42152,7 +40200,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -353.06 -158.75 0)
 			(hide yes)
 			(show_name no)
@@ -42185,7 +40233,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -353.06 -158.75 0)
 			(hide yes)
 			(show_name no)
@@ -42250,7 +40298,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -43.18 -13.97 0)
 			(hide yes)
 			(show_name no)
@@ -42283,7 +40331,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -43.18 -13.97 0)
 			(hide yes)
 			(show_name no)
@@ -42428,7 +40476,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -123.19 -238.76 0)
 			(hide yes)
 			(show_name no)
@@ -42450,7 +40498,7 @@
 				)
 			)
 		)
-		(property "Description" "10nF 50V X7R 0603 OVP_SERVO REF filter; tau~6.2us with R85||R86=616ohm"
+		(property "Description" "10nF 50V X7R 0402 OVP_SERVO REF filter; tau~6.2us with R85||R86=616ohm"
 			(at -123.19 -238.76 0)
 			(hide yes)
 			(show_name no)
@@ -42461,7 +40509,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B103KB8NNNC"
+		(property "MPN" "CL05B103KB5NNNC"
 			(at -123.19 -238.76 0)
 			(hide yes)
 			(show_name no)
@@ -42529,7 +40577,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -21.59 -66.04 0)
 			(hide yes)
 			(show_name no)
@@ -42562,7 +40610,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -21.59 -66.04 0)
 			(hide yes)
 			(show_name no)
@@ -42630,7 +40678,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -34.29 -201.93 0)
 			(hide yes)
 			(show_name no)
@@ -42652,7 +40700,7 @@
 				)
 			)
 		)
-		(property "Description" "1.5M 1% 0603 CUT_RC timing resistor (with C63 1uF 50V 0805)"
+		(property "Description" "1.5M 1% 0402 CUT_RC timing resistor (with C63 1uF 50V 0805)"
 			(at -34.29 -201.93 0)
 			(hide yes)
 			(show_name no)
@@ -42663,7 +40711,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071M5L"
+		(property "MPN" "RC0402FR-071M5L"
 			(at -34.29 -201.93 0)
 			(hide yes)
 			(show_name no)
@@ -42732,7 +40780,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -87.63 -139.7 0)
 			(hide yes)
 			(show_name no)
@@ -42765,7 +40813,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -87.63 -139.7 0)
 			(hide yes)
 			(show_name no)
@@ -42934,7 +40982,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -42967,7 +41015,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B102KB8NNNC"
+		(property "MPN" "CL05B102KB5NNNC"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -43108,106 +41156,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 40.64 327.66 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "884528b0-54ae-4ff5-8ea2-1a38751af8c2")
-		(property "Reference" "TP91"
-			(at 42.64 324.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 42.64 323.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 500.38 -151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 500.38 -151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at 500.38 -151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at 500.38 -151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at 500.38 -151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a0b866e8-ff52-4686-b387-facb0bc8ab05")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP91")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Reference_Voltage:TL431DBZ")
 		(at 500.38 236.22 0)
@@ -43421,7 +41370,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -13.97 -83.82 0)
 			(hide yes)
 			(show_name no)
@@ -43454,7 +41403,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -13.97 -83.82 0)
 			(hide yes)
 			(show_name no)
@@ -43673,7 +41622,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 120.65 548.64 0)
 			(hide yes)
 			(show_name no)
@@ -43706,7 +41655,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at 120.65 548.64 0)
 			(hide yes)
 			(show_name no)
@@ -43955,7 +41904,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -92.71 -139.7 0)
 			(hide yes)
 			(show_name no)
@@ -43988,7 +41937,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B102KB8NNNC"
+		(property "MPN" "CL05B102KB5NNNC"
 			(at -92.71 -139.7 0)
 			(hide yes)
 			(show_name no)
@@ -44103,204 +42052,8 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 200.66 57.15 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "90bdddbd-ede2-4f6d-ba07-043319d116e5")
-		(property "Reference" "TP24"
-			(at 202.692 56.896 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 202.66 53.388 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 111.76 323.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 323.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at 111.76 323.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at 111.76 323.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at 111.76 323.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e37d7602-1f35-4a2b-bfbf-8e1da540ee03")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 328.93 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "90cb6cae-50f8-4243-bdeb-8bd73fc03ae7")
-		(property "Reference" "TP33"
-			(at 331.44 65.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 332.692 70.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -88.9 -140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -88.9 -140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -88.9 -140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -88.9 -140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -88.9 -140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "86f5054f-9e76-4a28-bd55-89322a86d55f")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP33")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
+	
 	(symbol
 		(lib_id "Device:R")
 		(at 304.8 147.32 0)
@@ -44332,7 +42085,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -86.36 -203.2 0)
 			(hide yes)
 			(show_name no)
@@ -44365,7 +42118,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071ML"
+		(property "MPN" "RC0402FR-071ML"
 			(at -86.36 -203.2 0)
 			(hide yes)
 			(show_name no)
@@ -44433,7 +42186,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -54.61 -110.49 0)
 			(hide yes)
 			(show_name no)
@@ -44466,7 +42219,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -54.61 -110.49 0)
 			(hide yes)
 			(show_name no)
@@ -44635,7 +42388,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -260.35 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -44668,7 +42421,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -260.35 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -44813,7 +42566,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -215.9 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -44846,7 +42599,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -215.9 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -44914,7 +42667,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -283.21 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -44947,7 +42700,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-074K7L"
+		(property "MPN" "RC0402FR-074K7L"
 			(at -283.21 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -45171,7 +42924,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -100.33 368.3 0)
 			(hide yes)
 			(show_name no)
@@ -45204,7 +42957,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -100.33 368.3 0)
 			(hide yes)
 			(show_name no)
@@ -45349,7 +43102,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -215.9 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -45382,7 +43135,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -215.9 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -45450,7 +43203,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -82.55 -189.23 0)
 			(hide yes)
 			(show_name no)
@@ -45483,7 +43236,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC0402FR-0710KL"
 			(at -82.55 -189.23 0)
 			(hide yes)
 			(show_name no)
@@ -45551,7 +43304,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -355.6 -158.75 0)
 			(hide yes)
 			(show_name no)
@@ -45584,7 +43337,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-074K7L"
+		(property "MPN" "RC0402FR-074K7L"
 			(at -355.6 -158.75 0)
 			(hide yes)
 			(show_name no)
@@ -45653,7 +43406,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at 41.91 -120.65 0)
 			(hide yes)
 			(show_name no)
@@ -45686,7 +43439,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at 41.91 -120.65 0)
 			(hide yes)
 			(show_name no)
@@ -45829,7 +43582,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -41.91 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -45862,7 +43615,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -41.91 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -45927,7 +43680,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -30.48 -66.04 0)
 			(hide yes)
 			(show_name no)
@@ -45960,7 +43713,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-074M7L"
+		(property "MPN" "RC0402FR-074M7L"
 			(at -30.48 -66.04 0)
 			(hide yes)
 			(show_name no)
@@ -46105,7 +43858,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -87.63 -144.78 0)
 			(hide yes)
 			(show_name no)
@@ -46138,7 +43891,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072M2L"
+		(property "MPN" "RC0402FR-072M2L"
 			(at -87.63 -144.78 0)
 			(hide yes)
 			(show_name no)
@@ -46592,7 +44345,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -5.08 485.14 0)
 			(hide yes)
 			(show_name no)
@@ -46625,7 +44378,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -5.08 485.14 0)
 			(hide yes)
 			(show_name no)
@@ -46690,7 +44443,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 52.07 -199.39 0)
 			(hide yes)
 			(show_name no)
@@ -46723,7 +44476,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0720KL"
+		(property "MPN" "RC0402FR-0720KL"
 			(at 52.07 -199.39 0)
 			(hide yes)
 			(show_name no)
@@ -46792,7 +44545,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -10.16 490.22 0)
 			(hide yes)
 			(show_name no)
@@ -46825,7 +44578,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -10.16 490.22 0)
 			(hide yes)
 			(show_name no)
@@ -46891,7 +44644,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -298.45 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -46924,7 +44677,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -298.45 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -47066,7 +44819,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -276.86 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -47088,7 +44841,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7k 1% 0603 Q8 drain series; with C81=470nF Q1 soft-start; R5/R6=100k set AO_GATE ~0.52-0.69V; Q1 VGS ~-5.9..-7.7V; Q29 VGS below 1.0V min threshold"
+		(property "Description" "4.7k 1% 0402 Q8 drain series; with C81=1uF Q1 soft-start; R5/R6=100k set AO_GATE ~0.52-0.69V; Q1 VGS ~-5.9..-7.7V; Q29 VGS below 1.0V min threshold"
 			(at -276.86 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -47099,7 +44852,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-074K7L"
+		(property "MPN" "RC0402FR-074K7L"
 			(at -276.86 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -47167,7 +44920,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -105.41 -66.04 0)
 			(hide yes)
 			(show_name no)
@@ -47200,7 +44953,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -105.41 -66.04 0)
 			(hide yes)
 			(show_name no)
@@ -47449,7 +45202,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -276.86 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -47482,7 +45235,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -276.86 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -47550,7 +45303,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -353.06 -158.75 0)
 			(hide yes)
 			(show_name no)
@@ -47583,7 +45336,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -353.06 -158.75 0)
 			(hide yes)
 			(show_name no)
@@ -47729,7 +45482,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -47762,7 +45515,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD071ML"
+		(property "MPN" "RT0402BRD071ML"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -48089,7 +45842,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at 472.44 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -48122,7 +45875,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at 472.44 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -48335,105 +46088,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 320.04 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "adcb4896-1c3b-4ed4-84b7-00028c356527")
-		(property "Reference" "TP32"
-			(at 321.44 46.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 323.802 50.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -88.9 -130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -88.9 -130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -88.9 -130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -88.9 -130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -88.9 -130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "36c952ab-c290-4d61-8035-ad1f4ef32d11")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP32")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "power:GND")
 		(at 443.23 266.7 0)
@@ -48543,7 +46198,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -246.38 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -48576,7 +46231,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "RC0402FR-071KL"
 			(at -246.38 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -48867,7 +46522,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -88.9 -140.97 0)
 			(hide yes)
 			(show_name no)
@@ -48900,7 +46555,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -88.9 -140.97 0)
 			(hide yes)
 			(show_name no)
@@ -48968,7 +46623,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -35.56 -154.94 0)
 			(hide yes)
 			(show_name no)
@@ -49001,7 +46656,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07470KL"
+		(property "MPN" "RC0402FR-07470KL"
 			(at -35.56 -154.94 0)
 			(hide yes)
 			(show_name no)
@@ -49069,7 +46724,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -261.62 -135.89 0)
 			(hide yes)
 			(show_name no)
@@ -49102,7 +46757,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD071K0L"
+		(property "MPN" "RT0402BRD071K0L"
 			(at -261.62 -135.89 0)
 			(hide yes)
 			(show_name no)
@@ -49349,7 +47004,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 275.59 -106.68 0)
 			(hide yes)
 			(show_name no)
@@ -49382,7 +47037,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD0716K0L"
+		(property "MPN" "RT0402BRD0716K0L"
 			(at 275.59 -106.68 0)
 			(hide yes)
 			(show_name no)
@@ -49551,7 +47206,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 280.67 -201.93 0)
 			(hide yes)
 			(show_name no)
@@ -49584,7 +47239,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 280.67 -201.93 0)
 			(hide yes)
 			(show_name no)
@@ -50012,7 +47667,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -1.27 -252.73 0)
 			(hide yes)
 			(show_name no)
@@ -50045,7 +47700,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -1.27 -252.73 0)
 			(hide yes)
 			(show_name no)
@@ -50553,7 +48208,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -50586,7 +48241,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B102KB8NNNC"
+		(property "MPN" "CL05B102KB5NNNC"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -50654,7 +48309,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 1.27 -87.63 0)
 			(hide yes)
 			(show_name no)
@@ -50687,7 +48342,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0733KL"
+		(property "MPN" "RC0402FR-0733KL"
 			(at 1.27 -87.63 0)
 			(hide yes)
 			(show_name no)
@@ -50933,7 +48588,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -48.26 13.97 0)
 			(hide yes)
 			(show_name no)
@@ -50966,7 +48621,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0712KL"
+		(property "MPN" "RC0402FR-0712KL"
 			(at -48.26 13.97 0)
 			(hide yes)
 			(show_name no)
@@ -51112,7 +48767,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -87.63 -139.7 0)
 			(hide yes)
 			(show_name no)
@@ -51145,7 +48800,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -87.63 -139.7 0)
 			(hide yes)
 			(show_name no)
@@ -51210,7 +48865,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -353.06 -158.75 0)
 			(hide yes)
 			(show_name no)
@@ -51243,7 +48898,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-074K7L"
+		(property "MPN" "RC0402FR-074K7L"
 			(at -353.06 -158.75 0)
 			(hide yes)
 			(show_name no)
@@ -51587,7 +49242,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -142.24 -256.54 0)
 			(hide yes)
 			(show_name no)
@@ -51620,7 +49275,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-074K7L"
+		(property "MPN" "RC0402FR-074K7L"
 			(at -142.24 -256.54 0)
 			(hide yes)
 			(show_name no)
@@ -51767,7 +49422,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -353.06 -161.29 0)
 			(hide yes)
 			(show_name no)
@@ -51800,7 +49455,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -353.06 -161.29 0)
 			(hide yes)
 			(show_name no)
@@ -51911,105 +49566,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 199.39 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bfaa0d5a-f433-4659-9075-16f5c76306eb")
-		(property "Reference" "TP25"
-			(at 201.59 74.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 203.152 78.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -67.31 -20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -67.31 -20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -67.31 -20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -67.31 -20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -67.31 -20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a05f70d3-b7e1-426a-a0a4-197157570bd4")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP25")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 398.78 57.15 0)
@@ -52042,7 +49599,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -88.9 -148.59 0)
 			(hide yes)
 			(show_name no)
@@ -52075,7 +49632,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -88.9 -148.59 0)
 			(hide yes)
 			(show_name no)
@@ -52244,7 +49801,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -1.27 -252.73 0)
 			(hide yes)
 			(show_name no)
@@ -52277,7 +49834,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -1.27 -252.73 0)
 			(hide yes)
 			(show_name no)
@@ -52314,105 +49871,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 104.14 306.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c354a0ba-3599-4d4d-844d-cb2f8d2ceddb")
-		(property "Reference" "TP88"
-			(at 102.14 302.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 102.14 301.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -355.6 -119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -355.6 -119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -355.6 -119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -355.6 -119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -355.6 -119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1933cd0f-6b91-44bd-afd7-9ec95adcd7e7")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP88")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 35.56 252.73 0)
@@ -52445,7 +49904,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at 0 -252.73 0)
 			(hide yes)
 			(show_name no)
@@ -52478,7 +49937,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at 0 -252.73 0)
 			(hide yes)
 			(show_name no)
@@ -52543,7 +50002,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -261.62 -144.78 0)
 			(hide yes)
 			(show_name no)
@@ -52576,7 +50035,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-074K7L"
+		(property "MPN" "RC0402FR-074K7L"
 			(at -261.62 -144.78 0)
 			(hide yes)
 			(show_name no)
@@ -52644,7 +50103,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 125.73 320.04 0)
 			(hide yes)
 			(show_name no)
@@ -52666,7 +50125,7 @@
 				)
 			)
 		)
-		(property "Description" "102k 0.1% 0603 VLIM upper (CHG_VIN -> U1.7/R25.1); VLIM 4.63V typ (4.55-4.70V worst-case)"
+		(property "Description" "102k 0.1% 0402 VLIM upper (CHG_VIN -> U1.7/R25.1); VLIM 4.63V typ (4.55-4.70V worst-case)"
 			(at 125.73 320.04 0)
 			(hide yes)
 			(show_name no)
@@ -52677,7 +50136,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD07102KL"
+		(property "MPN" "RT0402BRD07102KL"
 			(at 125.73 320.04 0)
 			(hide yes)
 			(show_name no)
@@ -52924,7 +50383,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -251.46 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -52957,7 +50416,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071ML"
+		(property "MPN" "RC0402FR-071ML"
 			(at -251.46 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -53222,7 +50681,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -260.35 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -53255,7 +50714,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -260.35 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -53323,7 +50782,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -87.63 -139.7 0)
 			(hide yes)
 			(show_name no)
@@ -53356,7 +50815,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072M2L"
+		(property "MPN" "RC0402FR-072M2L"
 			(at -87.63 -139.7 0)
 			(hide yes)
 			(show_name no)
@@ -53425,7 +50884,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 500.38 -152.4 0)
 			(hide yes)
 			(show_name no)
@@ -53458,7 +50917,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at 500.38 -152.4 0)
 			(hide yes)
 			(show_name no)
@@ -53705,7 +51164,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -88.9 -140.97 0)
 			(hide yes)
 			(show_name no)
@@ -53738,7 +51197,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -88.9 -140.97 0)
 			(hide yes)
 			(show_name no)
@@ -53804,7 +51263,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -87.63 -144.78 0)
 			(hide yes)
 			(show_name no)
@@ -53837,7 +51296,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -87.63 -144.78 0)
 			(hide yes)
 			(show_name no)
@@ -54003,7 +51462,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -283.21 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -54036,7 +51495,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -283.21 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -54781,7 +52240,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -30.48 -87.63 0)
 			(hide yes)
 			(show_name no)
@@ -54814,7 +52273,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -30.48 -87.63 0)
 			(hide yes)
 			(show_name no)
@@ -55164,7 +52623,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -55197,7 +52656,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -55231,105 +52690,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 473.71 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dff877ab-4a33-4f98-93c6-facbae01c02b")
-		(property "Reference" "TP51"
-			(at 475.47 80.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 477.472 83.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -105.41 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -105.41 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -105.41 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -105.41 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -105.41 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4a9d07b6-2d57-4d51-8ec4-b8fd532d790d")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP51")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Device:R")
 		(at 304.8 109.22 90)
@@ -55361,7 +52722,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -82.55 -189.23 0)
 			(hide yes)
 			(show_name no)
@@ -55394,7 +52755,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC0402FR-0710KL"
 			(at -82.55 -189.23 0)
 			(hide yes)
 			(show_name no)
@@ -55714,105 +53075,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 179.07 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e24726bd-5c1c-49c9-bd2f-0ef1c4121c15")
-		(property "Reference" "TP15"
-			(at 183.24 130.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 175.308 130.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 444.5 379.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 444.5 379.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at 444.5 379.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at 444.5 379.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at 444.5 379.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ef00ebfa-ac44-408e-b851-428230b7ab2e")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP15")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "power:GND")
 		(at 171.45 83.82 0)
@@ -55922,7 +53185,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -88.9 -130.81 0)
 			(hide yes)
 			(show_name no)
@@ -55955,7 +53218,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC0402FR-0710KL"
 			(at -88.9 -130.81 0)
 			(hide yes)
 			(show_name no)
@@ -56023,7 +53286,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -56056,7 +53319,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD0768K1L"
+		(property "MPN" "RT0402BRD0768K1L"
 			(at -105.41 0 0)
 			(hide yes)
 			(show_name no)
@@ -56417,7 +53680,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 422.91 -137.16 0)
 			(hide yes)
 			(show_name no)
@@ -56450,7 +53713,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at 422.91 -137.16 0)
 			(hide yes)
 			(show_name no)
@@ -56697,7 +53960,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -35.56 -101.6 0)
 			(hide yes)
 			(show_name no)
@@ -56730,7 +53993,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -35.56 -101.6 0)
 			(hide yes)
 			(show_name no)
@@ -56873,7 +54136,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -35.56 -154.94 0)
 			(hide yes)
 			(show_name no)
@@ -56906,7 +54169,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -35.56 -154.94 0)
 			(hide yes)
 			(show_name no)
@@ -57076,7 +54339,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -123.19 -238.76 0)
 			(hide yes)
 			(show_name no)
@@ -57109,7 +54372,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD071K0L"
+		(property "MPN" "RT0402BRD071K0L"
 			(at -123.19 -238.76 0)
 			(hide yes)
 			(show_name no)
@@ -57177,7 +54440,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -191.77 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -57210,7 +54473,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC0402FR-07100KL"
 			(at -191.77 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -57719,7 +54982,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -213.36 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -57752,7 +55015,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD07110KL"
+		(property "MPN" "RT0402BRD07110KL"
 			(at -213.36 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -57822,7 +55085,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -90.17 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -57855,7 +55118,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -90.17 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -57920,7 +55183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at -82.55 -189.23 0)
 			(hide yes)
 			(show_name no)
@@ -57953,7 +55216,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC0402FR-0710KL"
 			(at -82.55 -189.23 0)
 			(hide yes)
 			(show_name no)
@@ -58099,7 +55362,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -353.06 -158.75 0)
 			(hide yes)
 			(show_name no)
@@ -58132,7 +55395,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -353.06 -158.75 0)
 			(hide yes)
 			(show_name no)
@@ -58454,7 +55717,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at -40.64 -234.95 0)
 			(hide yes)
 			(show_name no)
@@ -58487,7 +55750,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at -40.64 -234.95 0)
 			(hide yes)
 			(show_name no)
@@ -58907,204 +56170,8 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 198.12 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fbe82356-f6dd-4de1-b7c1-d0169bb5282b")
-		(property "Reference" "TP26"
-			(at 200.32 83.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 201.882 87.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea8df0e2-cdd6-4990-ac3e-cc52d2aba8ab")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 113.03 113.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fd2308c3-98a2-4ffc-a244-bc085bc37d45")
-		(property "Reference" "TP8"
-			(at 115.536 110.366 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "TP"
-			(at 116.792 115.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at -34.29 -66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -34.29 -66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at -34.29 -66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
-			(at -34.29 -66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "generic"
-			(at -34.29 -66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "572d2a9e-211f-4023-b625-e013b80f5d8a")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "TP8")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
+	
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 97.79 198.12 0)
@@ -59137,7 +56204,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at 527.05 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -59170,7 +56237,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at 527.05 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -59236,7 +56303,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -20.32 500.38 0)
 			(hide yes)
 			(show_name no)
@@ -59269,7 +56336,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -20.32 500.38 0)
 			(hide yes)
 			(show_name no)
@@ -59335,7 +56402,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "DartVision:TestPoint_Pad_D1.0mm_small"
 			(at -99.06 -8.89 0)
 			(hide yes)
 			(show_name no)
@@ -59368,7 +56435,7 @@
 				)
 			)
 		)
-		(property "MPN" "TestPoint_Pad_D1.0mm"
+		(property "MPN" "TestPoint_Pad_D1.0mm_small"
 			(at -99.06 -8.89 0)
 			(hide yes)
 			(show_name no)
@@ -59820,7 +56887,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -59853,7 +56920,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0402FR-0733RL"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -59967,7 +57034,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -60000,7 +57067,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0402FR-0733RL"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -60083,410 +57150,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 558.8 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7a0cd368-2f6b-443a-b255-eb56437bcf7a")
-		(property "Reference" "R108"
-			(at 0 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "4.7k"
-			(at 0 2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "4.7k 1% UART2 RX port pull-up to 3V3_CORE (connector side)"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-074K7L"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3deef507-4b54-44c2-9bca-ef51fa802455")
-		)
-		(pin "2"
-			(uuid "375bc16f-db4f-4c4d-a713-eb8b07e97de2")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "R108")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(global_label "UART2_RX_PORT"
-		(shape bidirectional)
-		(at 558.8 46.99 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left)
-		)
-		(uuid "8d08b205-1a99-41b0-953e-83b9ba7e87b2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 558.8 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "DartVision:3V3_CORE")
-		(at 558.8 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0e303230-796e-42fe-8f4f-d967f3ac581e")
-		(property "Reference" "#PWR0109"
-			(at 0 -2.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "3V3_CORE"
-			(at 0 2.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "10dc4c96-e77c-407f-8056-f2a7ceae0ca2")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "#PWR0109")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 558.8 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8c562444-d67e-4d41-89f4-e492ce04cddf")
-		(property "Reference" "R109"
-			(at 0 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "4.7k"
-			(at 0 2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "4.7k 1% UART2 TX port pull-up to 3V3_CORE (connector side)"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-074K7L"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ad2302f8-b32a-4b8a-9b4b-2376eb65d42d")
-		)
-		(pin "2"
-			(uuid "dd03e7c4-c162-413c-8925-8c79e6948283")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "R109")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(global_label "UART2_TX_PORT"
-		(shape bidirectional)
-		(at 558.8 59.69 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left)
-		)
-		(uuid "4d2b00b4-99eb-4d38-a604-a68c64e34c5e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 558.8 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "DartVision:3V3_CORE")
-		(at 558.8 67.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "20e0cf03-f3bf-4663-bd57-7ca23e787f29")
-		(property "Reference" "#PWR0110"
-			(at 0 -2.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "3V3_CORE"
-			(at 0 2.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ab76227e-3910-46a1-bac0-5e0bd700e1ee")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "#PWR0110")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
+	
+	
+	
+	
+	
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 558.8 165.1 0)
@@ -61283,410 +57952,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 558.8 212.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "47696009-5781-4000-8bee-21f100cdc32d")
-		(property "Reference" "D5"
-			(at 0 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "ESD 5V"
-			(at 0 2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "UART2 TX ESD, bidirectional 5V, 0.4pF, SOD-882; connector side"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "PESD5V0F1BL,315"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "Nexperia"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f7391b87-5488-41df-a2b8-10f775f8bc07")
-		)
-		(pin "2"
-			(uuid "ee9d0948-dc4b-4be5-8572-d5f9745ed505")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "D5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(global_label "UART2_TX_PORT"
-		(shape bidirectional)
-		(at 554.99 212.09 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left)
-		)
-		(uuid "29260abb-64aa-468b-b9ce-0e2c6b36936d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 554.99 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 562.61 212.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cfd1eac5-4817-4bcb-a375-adb8bfcc36d8")
-		(property "Reference" "#PWR0116"
-			(at 0 -2.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 0 2.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "222bf605-0f1c-45a1-bc61-134878b7a673")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "#PWR0116")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 558.8 226.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "227f1e43-ecd6-4448-b584-01f77ecb725c")
-		(property "Reference" "D6"
-			(at 0 -2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "ESD 5V"
-			(at 0 2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" "UART2 RX ESD, bidirectional 5V, 0.4pF, SOD-882; connector side"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "MPN" "PESD5V0F1BL,315"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Manufacturer" "Nexperia"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7f69179a-0674-452d-9784-37ac3db8056d")
-		)
-		(pin "2"
-			(uuid "a9a159a7-0c62-4974-aa11-3d8c21a1d8a4")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(global_label "UART2_RX_PORT"
-		(shape bidirectional)
-		(at 554.99 226.06 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 0.9 0.9)
-			)
-			(justify left)
-		)
-		(uuid "32c16ad4-5352-43da-a91a-760eadb47169")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 554.99 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 562.61 226.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a99b4b3d-30b2-4ee5-8cdb-ae0ede78f3e1")
-		(property "Reference" "#PWR0117"
-			(at 0 -2.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 0 2.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a5efd754-dac1-4853-b1ce-79f6d886dbcd")
-		)
-		(instances
-			(project "飞镖视觉载板"
-				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
-					(reference "#PWR0117")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
+	
+	
+	
+	
+	
 	(symbol
 		(lib_id "Device:D_TVS")
 		(at 558.8 240.03 0)
@@ -61920,7 +58191,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -61942,7 +58213,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V X7R 0603 UART_5V_IN bypass"
+		(property "Description" "100nF 50V X7R 0402 UART_5V_IN bypass"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -61953,7 +58224,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -62324,7 +58595,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -62346,7 +58617,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V X7R 0603 UART_5V output high-frequency bypass"
+		(property "Description" "100nF 50V X7R 0402 UART_5V output high-frequency bypass"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -62357,7 +58628,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -62526,7 +58797,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -62559,7 +58830,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0402FR-0733RL"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -62627,7 +58898,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -62660,7 +58931,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0402FR-0733RL"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -62728,7 +58999,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -62761,7 +59032,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0733RL"
+		(property "MPN" "RC0402FR-0733RL"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -62967,7 +59238,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -62989,7 +59260,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V X7R 0603 U12 SN74LVC1G32 VCC decoupling"
+		(property "Description" "100nF 50V X7R 0402 U12 SN74LVC1G32 VCC decoupling"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -63000,7 +59271,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -63224,7 +59495,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -63246,7 +59517,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V X7R 0603 BMI088 VDDIO decoupling"
+		(property "Description" "100nF 50V X7R 0402 BMI088 VDDIO decoupling"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -63257,7 +59528,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -63824,7 +60095,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -63846,7 +60117,7 @@
 				)
 			)
 		)
-		(property "Description" "49.9k 0.1% 0603 5V_IND LDO feedback upper; Vout=0.8*(1+49.9/10)=4.792V"
+		(property "Description" "49.9k 0.1% 0402 5V_IND LDO feedback upper; Vout=0.8*(1+49.9/10)=4.792V"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -63857,7 +60128,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD0749K9L"
+		(property "MPN" "RT0402BRD0749K9L"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -64026,7 +60297,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -64048,7 +60319,7 @@
 				)
 			)
 		)
-		(property "Description" "10k 0.1% 0603 5V_IND LDO feedback lower"
+		(property "Description" "10k 0.1% 0402 5V_IND LDO feedback lower"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -64059,7 +60330,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD0710K0L"
+		(property "MPN" "RT0402BRD0710K0L"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -64430,7 +60701,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -64452,7 +60723,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V X7R 0603 U5 CD4093B local V_CUT decoupling"
+		(property "Description" "100nF 50V X7R 0402 U5 CD4093B local V_CUT decoupling"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -64463,7 +60734,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -64912,7 +61183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -64934,7 +61205,7 @@
 				)
 			)
 		)
-		(property "Description" "47pF C0G 0603 DNP feed-forward across R12 (5V_CORE -> VFB)"
+		(property "Description" "47pF C0G 0402 DNP feed-forward across R12 (5V_CORE -> VFB)"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -64945,7 +61216,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C470JB8NNNC"
+		(property "MPN" "CL05C470JB5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -65914,7 +62185,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DartVision:BATT_PAD_MAIN_2xPTH"
+		(property "Footprint" "DartVision:BATT_PAD_MAIN_2xPTH_compact"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -66171,7 +62442,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DartVision:BATT_PAD_MAIN_2xPTH"
+		(property "Footprint" "DartVision:BATT_PAD_MAIN_2xPTH_compact"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -66428,7 +62699,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DartVision:BATT_PAD_BM_1xPTH"
+		(property "Footprint" "DartVision:BATT_PAD_BM_1xPTH_compact"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -67213,7 +63484,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -67235,7 +63506,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V X7R 0603 U11 TLV3201 VCC decoupling"
+		(property "Description" "100nF 50V X7R 0402 U11 TLV3201 VCC decoupling"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -67246,7 +63517,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -67470,7 +63741,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -67492,7 +63763,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V X7R 0603 U18 REF3025 VIN decoupling"
+		(property "Description" "100nF 50V X7R 0402 U18 REF3025 VIN decoupling"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -67503,7 +63774,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -69040,7 +65311,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -69062,7 +65333,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V X7R 0603 local V_SERVO decoupling at J4"
+		(property "Description" "100nF 50V X7R 0402 local V_SERVO decoupling at J4"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -69073,7 +65344,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -69297,7 +65568,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -69319,7 +65590,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V X7R 0603 local V_SERVO decoupling at J5"
+		(property "Description" "100nF 50V X7R 0402 local V_SERVO decoupling at J5"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -69330,7 +65601,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -69554,7 +65825,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -69576,7 +65847,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V X7R 0603 local V_SERVO decoupling at J6"
+		(property "Description" "100nF 50V X7R 0402 local V_SERVO decoupling at J6"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -69587,7 +65858,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -69811,7 +66082,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -69833,7 +66104,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V X7R 0603 local V_SERVO decoupling at J7"
+		(property "Description" "100nF 50V X7R 0402 local V_SERVO decoupling at J7"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -69844,7 +66115,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -70589,7 +66860,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -70611,7 +66882,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V X7R 0603 high-frequency decoupling at J9 trigger connector"
+		(property "Description" "100nF 50V X7R 0402 high-frequency decoupling at J9 trigger connector"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -70622,7 +66893,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05B104KB5NNNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -71227,6 +67498,16 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 185.42 255.27) (xy 193.04 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "167f2db8-3d6f-4c9c-9e59-7c5a7d69788e")
 	)
 	(sheet_instances
 		(path "/"
