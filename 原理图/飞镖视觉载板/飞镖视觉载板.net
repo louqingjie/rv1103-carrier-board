@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/lou/文档/RV1103载板/原理图/飞镖视觉载板/飞镖视觉载板.kicad_sch")
-		(date "2026-12-20T20:16:33")
+		(date "2026-12-20T20:24:07")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(sheet
 			(number "1")
@@ -4350,29 +4350,29 @@
 		(comp
 			(ref "J1")
 			(value "Pico Mini 22P")
-			(footprint "Connector_PinSocket_2.54mm:PinSocket_2x11_P2.54mm_Vertical")
-			(description "Luckfox Pico Mini A/B 22-pin 2x11 2.54mm header socket")
+			(footprint "DartVision:PicoMini_2x11_P2.54_Row17.78mm")
+			(description "2x 1x11 2.54mm female sockets (two rows, 17.78mm row spacing) for Luckfox Pico Mini A/B 22-pin")
 			(fields
 				(field
-					(name "MPN") "PPTC102LFBN-RC")
+					(name "MPN") "PPTC101LFBN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_2x11_P2.54mm_Vertical")
+					(name "Footprint") "DartVision:PicoMini_2x11_P2.54_Row17.78mm")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Luckfox Pico Mini A/B 22-pin 2x11 2.54mm header socket")
+					(name "Description") "2x 1x11 2.54mm female sockets (two rows, 17.78mm row spacing) for Luckfox Pico Mini A/B 22-pin")
 			)
 			(libsource
 				(lib "DartVision")
 				(part "CORE22")
-				(description "Luckfox Pico Mini A/B 22-pin 2x11 2.54mm header (pin1 VBUS, pin2/21 GND, pin3 3V3)")
+				(description "Luckfox Pico Mini A/B 22-pin header (two 1x11 rows, 2.54mm pitch, 17.78mm row spacing; pin1 VBUS, pin2/21 GND, pin3 3V3)")
 			)
 			(property
 				(name "MPN")
-				(value "PPTC102LFBN-RC")
+				(value "PPTC101LFBN-RC")
 			)
 			(property
 				(name "Manufacturer")
@@ -19617,19 +19617,19 @@
 		(libpart
 			(lib "DartVision")
 			(part "CORE22")
-			(description "Luckfox Pico Mini A/B 22-pin 2x11 2.54mm header (pin1 VBUS, pin2/21 GND, pin3 3V3)")
+			(description "Luckfox Pico Mini A/B 22-pin header (two 1x11 rows, 2.54mm pitch, 17.78mm row spacing; pin1 VBUS, pin2/21 GND, pin3 3V3)")
 			(fields
 				(field
 					(name "Reference") "J")
 				(field
 					(name "Value") "Luckfox Pico Mini 22-pin")
 				(field
-					(name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_2x11_P2.54mm_Vertical")
+					(name "Footprint") "DartVision:PicoMini_2x11_P2.54_Row17.78mm")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Luckfox Pico Mini A/B 22-pin 2x11 2.54mm header (pin1 VBUS, pin2/21 GND, pin3 3V3)")
+					(name "Description") "Luckfox Pico Mini A/B 22-pin header (two 1x11 rows, 2.54mm pitch, 17.78mm row spacing; pin1 VBUS, pin2/21 GND, pin3 3V3)")
 			)
 			(pins
 				(pin

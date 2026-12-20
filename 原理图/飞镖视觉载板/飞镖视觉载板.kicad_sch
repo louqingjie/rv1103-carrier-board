@@ -2686,7 +2686,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x11_P2.54mm_Vertical"
+			(property "Footprint" "DartVision:PicoMini_2x11_P2.54_Row17.78mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2708,7 +2708,7 @@
 					)
 				)
 			)
-			(property "Description" "Luckfox Pico Mini A/B 22-pin 2x11 2.54mm header (pin1 VBUS, pin2/21 GND, pin3 3V3)"
+			(property "Description" "Luckfox Pico Mini A/B 22-pin header (two 1x11 rows, 2.54mm pitch, 17.78mm row spacing; pin1 VBUS, pin2/21 GND, pin3 3V3)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -40230,7 +40230,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x11_P2.54mm_Vertical"
+		(property "Footprint" "DartVision:PicoMini_2x11_P2.54_Row17.78mm"
 			(at -11.43 -219.71 0)
 			(hide yes)
 			(show_name no)
@@ -40252,7 +40252,7 @@
 				)
 			)
 		)
-		(property "Description" "Luckfox Pico Mini A/B 22-pin 2x11 2.54mm header socket"
+		(property "Description" "2x 1x11 2.54mm female sockets (two rows, 17.78mm row spacing) for Luckfox Pico Mini A/B 22-pin"
 			(at -11.43 -219.71 0)
 			(hide yes)
 			(show_name no)
@@ -40263,7 +40263,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPTC102LFBN-RC"
+		(property "MPN" "PPTC101LFBN-RC"
 			(at -11.43 -219.71 0)
 			(hide yes)
 			(show_name no)
