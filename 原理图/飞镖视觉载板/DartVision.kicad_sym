@@ -728,7 +728,7 @@
 			(pin passive line
 				(at -15.2400 -5.0800 0)
 				(length 2.54)
-				(name "3A"
+				(name "3B"
 					(effects (font (size 1.016 1.016)))
 				)
 				(number "9"
@@ -778,10 +778,10 @@
 			(pin passive line
 				(at 15.2400 0.0000 180)
 				(length 2.54)
-				(name "3B"
+				(name "3A"
 					(effects (font (size 1.016 1.016)))
 				)
-				(number "10"
+				(number "8"
 					(effects (font (size 1.016 1.016)))
 				)
 			)
@@ -791,7 +791,7 @@
 				(name "3Y"
 					(effects (font (size 1.016 1.016)))
 				)
-				(number "8"
+				(number "10"
 					(effects (font (size 1.016 1.016)))
 				)
 			)
@@ -1217,216 +1217,430 @@
 		(embedded_fonts no)
 	)
 	(symbol "MP2672A"
-		(pin_names
-			(offset 0.254)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -9.652 5.334 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+				)
+			)
+			(property "Value" "MP2672A"
+				(at 10.348 5.334 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+				)
+			)
+			(property "Footprint" "Package_DFN_QFN:MPS_QFN-18_2x3mm_P0.4mm"
+				(at -318.77 109.22 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at -318.77 109.22 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+				)
+			)
+			(property "Description" "MP2672A NVDC variant (-0000-Z); SYS 2x22uF+1uF (C38,C60,C39); standalone/charge-only system load not on SYS; verify stock"
+				(at -318.77 109.22 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+				)
+			)
+			(property "MPN" "MP2672AGD-0000-Z"
+				(at -318.77 109.22 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+				)
+			)
+			(property "Manufacturer" "Monolithic Power Systems"
+				(at -318.77 109.22 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+				)
+			)
+			(symbol "MP2672A_0_1"
+				(rectangle
+					(start -12.7 2.54)
+					(end 12.7 -43.18)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "MP2672A_1_1"
+				(pin power_in line
+					(at -15.24 0 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -5.08 0)
+					(length 2.54)
+					(name "SW"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -10.16 0)
+					(length 2.54)
+					(name "BST"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at -15.24 -15.24 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -20.32 0)
+					(length 2.54)
+					(name "ISET"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 -25.4 0)
+					(length 2.54)
+					(name "AGND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -30.48 0)
+					(length 2.54)
+					(name "VLIM"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -35.56 0)
+					(length 2.54)
+					(name "NTC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -40.64 0)
+					(length 2.54)
+					(name "MID"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 -40.64 180)
+					(length 2.54)
+					(name "BATT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 15.24 -35.56 180)
+					(length 2.54)
+					(name "SYS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -30.48 180)
+					(length 2.54)
+					(name "SW"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 -25.4 180)
+					(length 2.54)
+					(name "PGND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -20.32 180)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -15.24 180)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 -10.16 180)
+					(length 2.54)
+					(name "STAT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -5.08 180)
+					(length 2.54)
+					(name "CV"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name "ACOK"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
 		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
-			(at 0 77.4700 0)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Value" "MP2672A"
-			(at 0 80.0100 0)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" "Package_DFN_QFN:MPS_QFN-18_2x3mm_P0.4mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "https://www.monolithicpower.com/en/mp2672a.html" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "2-cell boost charger with cell balance, standalone, QFN-18 2x3mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(symbol "MP2672A_0_1"
-			(rectangle
-				(start -12.7000 -57.1500) (end 12.7000 74.9300)
-				(stroke (width 0.254) (type default))
-				(fill (type background))
-			)
-		)
-		(symbol "MP2672A_1_1"
-			(pin passive line
-				(at -15.2400 71.1200 0)
-				(length 2.54)
-				(name "MID"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "9"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin passive line
-				(at -15.2400 63.5000 0)
-				(length 2.54)
-				(name "ISET"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "5"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin passive line
-				(at -15.2400 55.8800 0)
-				(length 2.54)
-				(name "SW"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "2"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin power_in line
-				(at -15.2400 48.2600 0)
-				(length 2.54)
-				(name "IN"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "1"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin passive line
-				(at -15.2400 40.6400 0)
-				(length 2.54)
-				(name "VLIM"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "7"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin passive line
-				(at -15.2400 33.0200 0)
-				(length 2.54)
-				(name "SW"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "12"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin passive line
-				(at -15.2400 25.4000 0)
-				(length 2.54)
-				(name "BST"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "3"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin power_out line
-				(at -15.2400 17.7800 0)
-				(length 2.54)
-				(name "VCC"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "4"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin passive line
-				(at -15.2400 10.1600 0)
-				(length 2.54)
-				(name "NTC"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "8"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin power_in line
-				(at -15.2400 -3.8100 0)
-				(length 2.54)
-				(name "BATT"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "10"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin power_out line
-				(at -15.2400 -15.2400 0)
-				(length 2.54)
-				(name "SYS"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "11"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin passive line
-				(at -15.2400 -22.8600 0)
-				(length 2.54)
-				(name "CV"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "17"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin power_in line
-				(at -15.2400 -30.4800 0)
-				(length 2.54)
-				(name "AGND"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "6"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin power_in line
-				(at -15.2400 -38.1000 0)
-				(length 2.54)
-				(name "PGND"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "13"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin passive line
-				(at -15.2400 -45.7200 0)
-				(length 2.54)
-				(name "SCL"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "14"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin passive line
-				(at -15.2400 -53.3400 0)
-				(length 2.54)
-				(name "SDA"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "15"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin output line
-				(at 15.2400 6.3500 180)
-				(length 2.54)
-				(name "STAT"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "16"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-			(pin output line
-				(at 15.2400 -1.2700 180)
-				(length 2.54)
-				(name "ACOK"
-					(effects (font (size 1.016 1.016)))
-				)
-				(number "18"
-					(effects (font (size 1.016 1.016)))
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
 	(symbol "SN74AHCT125"
 		(pin_names
 			(offset 0.254)

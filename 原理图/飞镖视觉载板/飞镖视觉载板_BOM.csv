@@ -2,11 +2,11 @@
 C1 C2 C46 C47,1nF,CL10B102KB8NNNC,Murata,Capacitor_SMD:C_0603_1608Metric,4,1nF capacitor,0603 X7R 1nF 50V,same value/voltage/size,待核（采购前补）,N
 C3,10nF,CL10B103KB8NNNC,Murata,Capacitor_SMD:C_0603_1608Metric,1,10nF capacitor,0603 X7R 10nF 50V,same value/voltage/size,待核（采购前补）,N
 C5 C6 C12 C13 C30 C40 C50 C52 C54,10uF,CL21B106KOQNNNE,Murata,Capacitor_SMD:C_0805_2012Metric,9,10uF capacitor,0805 X7R 10uF 16V,same value/voltage/size,待核（采购前补）,N
-C7 C8 C11 C14 C15 C18 C20 C23 C25 C28 C31 C32 C34 C35 C37 C41 C42 C43 C45 C49 C51 C53 C55 C57,100nF,CL10B104KB8NNNC,Murata,Capacitor_SMD:C_0603_1608Metric,24,100nF capacitor,0603 X7R 100nF 50V,same value/voltage/size,待核（采购前补）,N
+C7 C8 C11 C14 C15 C18 C20 C23 C25 C28 C31 C32 C34 C35 C37 C41 C42 C43 C45 C51 C53 C55 C57 C64,100nF,CL10B104KB8NNNC,Murata,Capacitor_SMD:C_0603_1608Metric,24,100nF capacitor,0603 X7R 100nF 50V,same value/voltage/size,待核（采购前补）,N
 C9 C10 C16 C17 C19 C21 C22 C26 C27 C36,22uF,CL31B226KAHNNNE,Murata,Capacitor_SMD:C_1206_3216Metric,10,22uF capacitor,1206 X7R 22uF 25V,same value/voltage/size,待核（采购前补）,N
 C24,47uF,C3225X5R1A476M250AC,TDK,Capacitor_SMD:C_1210_3225Metric,1,47uF 10V X5R 1210 non-NRND replacement for 5V_CORE (Murata GRM32ER61A476KE20L NRND),"1210 X5R 47uF 10V (TDK, non-NRND)",Murata GRM32ER61A476KE20L (NRND; do not use for new design),C2168056,N
 C29,470uF,EEE-FK1C471P,Panasonic,Capacitor_SMD:CP_Elec_8x10.5,1,"470uF 16V electrolytic, body 8x10.2mm, footprint CP_Elec_8x10.5 (0.3mm height allowance; verify pad/3D)","470uF 16V electrolytic, body 8x10.2mm, 8x10.5 footprint",Other 470uF 16V 8x10.5mm (verify case),C79121,N
-C33 C44 C48 C56,1uF,CL10B105KA8NNNC,Murata,Capacitor_SMD:C_0603_1608Metric,4,1uF capacitor,0603 X7R 1uF 25V,same value/voltage/size,待核（采购前补）,N
+C33 C44 C56 C63,1uF,CL10B105KA8NNNC,Murata,Capacitor_SMD:C_0603_1608Metric,4,1uF capacitor,0603 X7R 1uF 25V,same value/voltage/size,待核（采购前补）,N
 C38 C60,22uF,CL31B226KAHNNNE,Murata,Capacitor_SMD:C_1206_3216Metric,2,22uF 25V X7R 1206 SYS bulk cap (NVDC 2x22uF+1uF),1206 X7R 22uF 25V,same value/voltage/size,待核（采购前补）,N
 C39,1uF,CL10B105KA8NNNC,Murata,Capacitor_SMD:C_0603_1608Metric,1,1uF 25V X7R 0603 SYS cap (NVDC 2x22uF+1uF),0603 X7R 1uF 25V,same value/voltage/size,待核（采购前补）,N
 C58,100nF,CL10B104KB8NNNC,Murata,Capacitor_SMD:C_0603_1608Metric,1,100nF U6 VCC decoupling (5V_CORE),0603 X7R 100nF 50V,same value/voltage/size,待核（采购前补）,N
@@ -30,7 +30,6 @@ LED1 LED2 LED3 LED4,Green,LTST-C190KGKT,Lite-On,LED_SMD:LED_0603_1608Metric,4,LE
 Q1 Q2,AO4407A,AO4407A,Alpha & Omega,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,2,"P-MOS -30V -12A SO-8 (1-3 S, 4 G, 5-8 D)","P-MOS -30V -12A, SO-8",verify before order,待核（采购前补）,N
 Q3,AO3401A,AO3401A,Alpha & Omega,Package_TO_SOT_SMD:SOT-23,1,P-MOS -30V -4A SOT-23,"P-MOS -30V -4A, SOT-23",verify before order,待核（采购前补）,N
 Q4,AO3401A,AO3401A,Alpha & Omega,Package_TO_SOT_SMD:SOT-23,1,"P-MOS -30V -4A SOT-23, charger VIN gate","P-MOS -30V -4A, SOT-23",verify before order,待核（采购前补）,N
-Q5,AO3401A,AO3401A,Alpha & Omega,Package_TO_SOT_SMD:SOT-23,1,"P-MOS -30V -4A SOT-23, cutoff logic supply switch","P-MOS -30V -4A, SOT-23",verify before order,待核（采购前补）,N
 Q6,AO3401A,AO3401A,Alpha & Omega,Package_TO_SOT_SMD:SOT-23,1,"P-MOS -30V -4A SOT-23, 5V_IND switch","P-MOS -30V -4A, SOT-23",verify before order,待核（采购前补）,N
 Q7,AO3401A,AO3401A,Alpha & Omega,Package_TO_SOT_SMD:SOT-23,1,"P-MOS -30V -4A SOT-23, Test divider top switch","P-MOS -30V -4A, SOT-23",verify before order,待核（采购前补）,N
 Q8,2N7002,2N7002,onsemi,Package_TO_SOT_SMD:SOT-23,1,"N-MOS 60V 0.3A SOT-23, AO4407A gate pull-down","N-MOS 60V 300mA, SOT-23",verify before order,待核（采购前补）,N
@@ -39,7 +38,6 @@ Q10,2N7002,2N7002,onsemi,Package_TO_SOT_SMD:SOT-23,1,"N-MOS 60V 0.3A SOT-23, Tes
 Q11,2N7002,2N7002,onsemi,Package_TO_SOT_SMD:SOT-23,1,"N-MOS 60V 0.3A SOT-23, charger VIN enable","N-MOS 60V 300mA, SOT-23",verify before order,待核（采购前补）,N
 Q12 Q13 Q14,2N7002,2N7002,onsemi,Package_TO_SOT_SMD:SOT-23,3,N-MOS 60V 0.3A SOT-23,"N-MOS 60V 300mA, SOT-23",verify before order,待核（采购前补）,N
 Q15,MMBT3906,MMBT3906LT1G,onsemi,Package_TO_SOT_SMD:SOT-23,1,PNP 40V 200mA SOT-23,"PNP 40V 200mA, SOT-23",verify before order,待核（采购前补）,N
-Q16,MMBT3904,MMBT3904LT1G,onsemi,Package_TO_SOT_SMD:SOT-23,1,"NPN 40V 200mA SOT-23, RC discharge","NPN 40V 200mA, SOT-23",verify before order,待核（采购前补）,N
 Q17,MMBT3906,MMBT3906LT1G,onsemi,Package_TO_SOT_SMD:SOT-23,1,"PNP 40V 200mA SOT-23, charge_en from ACOK","PNP 40V 200mA, SOT-23",verify before order,待核（采购前补）,N
 Q18,MMBT3904,MMBT3904LT1G,onsemi,Package_TO_SOT_SMD:SOT-23,1,MMBT3904 NPN feedback inverter: ALLOW high -> FB low (cutoff Arm latch),"NPN 40V 200mA, SOT-23",verify before order,待核（采购前补）,N
 Q19,MMBT3904,MMBT3904LT1G,onsemi,Package_TO_SOT_SMD:SOT-23,1,MMBT3904 NPN reset clamp: TRIP=1 pulls FB_CTRL low -> FB high -> ALLOW=0,"NPN 40V 200mA, SOT-23",verify before order,待核（采购前补）,N
@@ -53,9 +51,11 @@ Q26,MMBT3904,MMBT3904LT1G,onsemi,Package_TO_SOT_SMD:SOT-23,1,"MMBT3904 NPN latch
 Q27,MMBT3906,MMBT3906LT1G,onsemi,Package_TO_SOT_SMD:SOT-23,1,"MMBT3906 PNP latch transistor (U10 OVP): emitter=BAT_SW, base=OVPSV_LATCH_A, collector=OVPSV_BASE ; N16 bias with R84/R94=4.7k gives ~150uA holding, base current uA-level","PNP 40V 200mA, SOT-23",verify before order,待核（采购前补）,N
 Q28,MMBT3904,MMBT3904LT1G,onsemi,Package_TO_SOT_SMD:SOT-23,1,"MMBT3904 NPN latch transistor (U10 OVP): collector=OVPSV_LATCH_A, base=OVPSV_BASE, emitter=GND; latch holds until BAT_SW removed ; N16 bias with R84/R94=4.7k gives ~150uA holding","NPN 40V 200mA, SOT-23",verify before order,待核（采购前补）,N
 Q29,2N7002,2N7002,onsemi,Package_TO_SOT_SMD:SOT-23,1,"2N7002 BAT_SW active discharge N-MOS: gate=AO_GATE (high when Q1 off: USB/OFF/cutoff), source=GND, drain=BAT_SW_DIS via R97; off/no leakage in normal BAT (N15)","N-MOS 60V 300mA, SOT-23",verify before order,待核（采购前补）,N
+Q30,MMBT3904,MMBT3904LT1G,onsemi,Package_TO_SOT_SMD:SOT-23,1,"NPN 40V 200mA SOT-23, RC discharge","NPN 40V 200mA, SOT-23",verify before order,待核（采购前补）,N
+Q31,AO3401A,AO3401A,Alpha & Omega,Package_TO_SOT_SMD:SOT-23,1,"P-MOS -30V -4A SOT-23, cutoff logic supply switch","P-MOS -30V -4A, SOT-23",verify before order,待核（采购前补）,N
 R1 R2 R3,2.2M,RC0603FR-072M2L,Yageo,Resistor_SMD:R_0603_1608Metric,3,2.2M 1% resistor,0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R4,470k,RC0603FR-07470KL,Yageo,Resistor_SMD:R_0603_1608Metric,1,470k 1% pull-up 5V_CORE -> USB_EN (S4; USB_EN=0.91*5V_CORE),0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
-R5 R6 R7 R8 R9 R10 R11 R15 R16 R24 R30 R31 R33 R34 R35 R39 R44 R51 R52 R54 R55 R56 R59 R60 R61 R62 R64 R65 R67 R68 R70 R71 R73,100k,RC0603FR-07100KL,Yageo,Resistor_SMD:R_0603_1608Metric,33,100k 1% resistor,0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
+R5 R6 R7 R8 R9 R10 R11 R15 R16 R24 R30 R31 R33 R34 R35 R39 R44 R59 R60 R61 R62 R64 R65 R67 R68 R70 R71 R73 R100 R101 R102 R103 R105,100k,RC0603FR-07100KL,Yageo,Resistor_SMD:R_0603_1608Metric,33,100k 1% resistor,0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R12,54.9k,RT0603BRD0754K9L,Yageo,Resistor_SMD:R_0603_1608Metric,1,54.9k 0.1% 5V_CORE feedback upper (sampled after Q3); nominal 4.98V,0603 0.1W 0.1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R13,10k,RT0603BRD0710KL,Yageo,Resistor_SMD:R_0603_1608Metric,1,10k 0.1% 5V_CORE feedback lower,0603 0.1W 0.1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R14 R26 R27 R32,10k,RC0603FR-0710KL,Yageo,Resistor_SMD:R_0603_1608Metric,4,10k 1% resistor,0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
@@ -78,7 +78,6 @@ R47,1.02M,RT0603BRD071M02L,Yageo,Resistor_SMD:R_0603_1608Metric,1,1.02M 0.1% UV 
 R48,68.1k,RT0603BRD0768K1L,Yageo,Resistor_SMD:R_0603_1608Metric,1,68.1k 0.1% UV divider lower,0603 0.1W 0.1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R49,1.00M,RT0603BRD071ML,Yageo,Resistor_SMD:R_0603_1608Metric,1,1.00M 0.1% GOOD divider upper (with R78 13.7k series); release 6.648V @VIT+0.400,0603 0.1W 0.1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R50,64.9k,RT0603BRD0764K9L,Yageo,Resistor_SMD:R_0603_1608Metric,1,64.9k 0.1% GOOD divider lower,0603 0.1W 0.1% resistor,same value/tolerance 0603,待核（采购前补）,N
-R53,1.5M,RC0603FR-071M5L,Yageo,Resistor_SMD:R_0603_1608Metric,1,1.5M 1% resistor,0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R57,1M,RC0603FR-071ML,Yageo,Resistor_SMD:R_0603_1608Metric,1,1M 1% pull-down on ARM_SET_N (D1 common cathode); sets ARM latch when both inputs low,0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R58,100k,RC0603FR-07100KL,Yageo,Resistor_SMD:R_0603_1608Metric,1,100k 1% ALLOW (ARM) pull-down; Q8 gate default off,0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R74,100k,RC0603FR-07100KL,Yageo,Resistor_SMD:R_0603_1608Metric,1,100k 1% ALLOW -> Q18 base (FB_CTRL),0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
@@ -86,7 +85,6 @@ R75,100k,RC0603FR-07100KL,Yageo,Resistor_SMD:R_0603_1608Metric,1,100k 1% FB pull
 R76,100k,RC0603FR-07100KL,Yageo,Resistor_SMD:R_0603_1608Metric,1,100k 1% TRIP -> Q19 base (RST_B),0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R77,16.2k,RT0603BRD0716K2L,Yageo,Resistor_SMD:R_0603_1608Metric,1,16.2k 0.1% series trim with R47 for UV trip 6.40V,0603 0.1W 0.1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R78,13.7k,RT0603BRD0713K7L,Yageo,Resistor_SMD:R_0603_1608Metric,1,13.7k 0.1% series trim with R49 for GOOD release 6.65V,0603 0.1W 0.1% resistor,same value/tolerance 0603,待核（采购前补）,N
-R79,470k,RC0603FR-07470KL,Yageo,Resistor_SMD:R_0603_1608Metric,1,"470k 1% V_CUT discharge to GND (M6; latch reset, ~18uA @8.4V BAT only)",0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R80,1.15k,RT0603BRD071K15L,Yageo,Resistor_SMD:R_0603_1608Metric,1,1.15k 0.1% 5V_CORE OVP REF top divider; low-Z; 5.366V typ with R81=1.0k incl Iref,0603 0.1W 0.1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R81,1.0k,RT0603BRD071K0L,Yageo,Resistor_SMD:R_0603_1608Metric,1,1.0k 0.1% 5V_CORE OVP REF bottom divider; low-Z,0603 0.1W 0.1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R82,2.2k,RC0603FR-072K2L,Yageo,Resistor_SMD:R_0603_1608Metric,1,"2.2k 1% TL431 cathode pull-up (Ika ~1.3mA at 5.36V; >Imin 0.6mA), 5V_CORE OVP",0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
@@ -104,10 +102,12 @@ R94 R95,4.7k,RC0603FR-074K7L,Yageo,Resistor_SMD:R_0603_1608Metric,2,4.7k 1% OVP 
 R96,10k,RC0603FR-0710KL,Yageo,Resistor_SMD:R_0603_1608Metric,1,10k 1% USB_N pull-up to 5V_CORE (N5: OFF+USB with B+=0 keeps Q12 on / Q4 off; SW1 grounds USB_N in USB mode),0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R97,470R,RC0805FR-07470RL,Yageo,Resistor_SMD:R_0805_2012Metric,1,"470R 1% 0805 0.125W active BAT_SW discharge resistor (N15); tau~40ms with 84.3uF, peak~0.15W, energy~3mJ; 0805 pulse margin",0805 0.125W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
 R98,100R,RC0603FR-07100RL,Yageo,Resistor_SMD:R_0603_1608Metric,1,"100R 1% series with R18 16.0k = 16.1k lower servo feedback leg (N18; E96/standard values, matches LCEDA)",0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
+R99,470k,RC0603FR-07470KL,Yageo,Resistor_SMD:R_0603_1608Metric,1,"470k 1% V_CUT discharge to GND (M6; latch reset, ~18uA @8.4V BAT only)",0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
+R104,1.5M,RC0603FR-071M5L,Yageo,Resistor_SMD:R_0603_1608Metric,1,1.5M 1% resistor,0603 0.1W 1% resistor,same value/tolerance 0603,待核（采购前补）,N
 RV1,10k,T93YA103KT20,Vishay,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical,1,"10k sealed trimmer T93YA103KT20 (Vishay; +/-10% assumed, verify datasheet), rheostat pin1+pin2=POT_TOP, pin3=GND; V_SERVO 4.0-6.0V; production calibration required for +/-1%","10k sealed trimmer, +/-10% (verify datasheet)",Other sealed 10k +/-10% trimmer; production calibration required,待核（采购前补）,N
 SW1,BAT/USB/OFF,SK-23D02,Generic,Switch_Slide:SW_2P3T_SK-23D02,1,DPDT 3-position slide switch BAT/USB/OFF; SK-23D02 pinout/footprint placeholder UNVERIFIED - confirm sample/pinout before PCB (M4),DPDT 3-pos slide switch (pinout/footprint UNVERIFIED),verify before order,待核（采购前补）,N
-SW2,RESET,TL3342F160QG,E-Switch,Button_Switch_SMD:SW_SPST_TL3342,1,Manual cutoff latch reset pushbutton,SPST tactile reset button,verify before order,待核（采购前补）,N
-TP1 TP2 TP3 TP4 TP5 TP6 TP7 TP8 TP9 TP10 TP11 TP12 TP13 TP14 TP15 TP16 TP17 TP18 TP19 TP20 TP21 TP22 TP23 TP24 TP25 TP26 TP27 TP31 TP32 TP33 TP34 TP39 TP46 TP47 TP50 TP51 TP52 TP53 TP54 TP58 TP59 TP63 TP68 TP69 TP70 TP71 TP72 TP73 TP74 TP75 TP76 TP77 TP78 TP79 TP80 TP84 TP85 TP86 TP87 TP88 TP89 TP90 TP91,TP,TestPoint_Pad_D1.0mm,generic,TestPoint:TestPoint_Pad_D1.0mm,63,Test point,Test pad 1.0mm,-,待核（采购前补）,N
+SW3,RESET,TL3342F160QG,E-Switch,Button_Switch_SMD:SW_SPST_TL3342,1,Manual cutoff latch reset pushbutton,SPST tactile reset button,verify before order,待核（采购前补）,N
+TP1 TP2 TP3 TP4 TP5 TP6 TP7 TP8 TP9 TP10 TP11 TP12 TP13 TP14 TP15 TP16 TP17 TP18 TP19 TP20 TP21 TP22 TP23 TP24 TP25 TP26 TP27 TP31 TP32 TP33 TP34 TP39 TP46 TP47 TP50 TP51 TP52 TP53 TP63 TP64 TP65 TP66 TP68 TP69 TP70 TP71 TP72 TP73 TP74 TP75 TP76 TP77 TP78 TP79 TP80 TP84 TP85 TP86 TP87 TP88 TP89 TP90 TP91,TP,TestPoint_Pad_D1.0mm,generic,TestPoint:TestPoint_Pad_D1.0mm,63,Test point,Test pad 1.0mm,-,待核（采购前补）,N
 TP36,TP,TestPoint_Pad_D1.0mm,generic,TestPoint:TestPoint_Pad_D1.0mm,1,Test point LED1 (U7.2),Test pad 1.0mm,-,待核（采购前补）,N
 TP37,TP,TestPoint_Pad_D1.0mm,generic,TestPoint:TestPoint_Pad_D1.0mm,1,Test point LED2 (U7.3),Test pad 1.0mm,-,待核（采购前补）,N
 TP38,TP,TestPoint_Pad_D1.0mm,generic,TestPoint:TestPoint_Pad_D1.0mm,1,Test point LED3 drive (U7.5 side of R40),Test pad 1.0mm,-,待核（采购前补）,N
@@ -118,10 +118,6 @@ TP57,TP,TestPoint_Pad_D1.0mm,generic,TestPoint:TestPoint_Pad_D1.0mm,1,Test point
 TP60,TP,TestPoint_Pad_D1.0mm,generic,TestPoint:TestPoint_Pad_D1.0mm,1,Test point CUT_SET_N,Test pad 1.0mm,-,待核（采购前补）,N
 TP61,TP,TestPoint_Pad_D1.0mm,generic,TestPoint:TestPoint_Pad_D1.0mm,1,Test point FB,Test pad 1.0mm,-,待核（采购前补）,N
 TP62,TP,TestPoint_Pad_D1.0mm,generic,TestPoint:TestPoint_Pad_D1.0mm,1,Test point ALLOW,Test pad 1.0mm,-,待核（采购前补）,N
-TP95,TP,TestPoint_Pad_D1.0mm,generic,TestPoint:TestPoint_Pad_D1.0mm,1,V_SERVO at J4 V+ test point,Test pad 1.0mm,-,待核（采购前补）,N
-TP96,TP,TestPoint_Pad_D1.0mm,generic,TestPoint:TestPoint_Pad_D1.0mm,1,V_SERVO at J5 V+ test point,Test pad 1.0mm,-,待核（采购前补）,N
-TP97,TP,TestPoint_Pad_D1.0mm,generic,TestPoint:TestPoint_Pad_D1.0mm,1,V_SERVO at J6 V+ test point,Test pad 1.0mm,-,待核（采购前补）,N
-TP98,TP,TestPoint_Pad_D1.0mm,generic,TestPoint:TestPoint_Pad_D1.0mm,1,V_SERVO at J7 V+ test point,Test pad 1.0mm,-,待核（采购前补）,N
 U1,MP2672A,MP2672AGD-0000-Z,Monolithic Power Systems,Package_DFN_QFN:MPS_QFN-18_2x3mm_P0.4mm,1,"MP2672A NVDC variant (-0000-Z); SYS 2x22uF+1uF (C38,C60,C39); standalone/charge-only system load not on SYS; verify stock","2S boost charger 5V/3A in, 8.4V/1A, NVDC, QFN-18",MP2672AGD-000E-Z + 4.7uF SYS only (charge-only; verify),待核（采购前补）,N
 U2,TPS563201,TPS563201DDCR,Texas Instruments,Package_TO_SOT_SMD:SOT-23-6,1,"4.5-17V input 3A synchronous step-down, 5V rail","4.5-17V 3A synchronous buck, SOT-23-6",verify before order,待核（采购前补）,N
 U3,TPS563201,TPS563201DDCR,Texas Instruments,Package_TO_SOT_SMD:SOT-23-6,1,"4.5-17V input 3A synchronous step-down, V_SERVO rail","4.5-17V 3A synchronous buck, SOT-23-6",verify before order,待核（采购前补）,N
@@ -132,4 +128,4 @@ U7,HM1162,HM1162,H&M Semi,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,1,"2S 4-LED batter
 U8,BMI088,BMI088,Bosch Sensortec,Package_LGA:Bosch_LGA-16_4.5x3mm_P0.5mm_LayoutBorder7x1y_ClockwisePinNumbering,1,"6-axis IMU, SPI, LGA-16","6-axis IMU, 16-pin LGA",verify before order,待核（采购前补）,N
 U9,ADXL375,ADXL375BCCZ,Analog Devices,Package_LGA:LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y,1,"3-axis +/-200g high-g accelerometer, SPI, LGA-14",per MPN datasheet,verify before order,待核（采购前补）,N
 U10,TL431B,TL431BL3T,STMicroelectronics,Package_TO_SOT_SMD:SOT-23-3,1,"ST TL431BL3T SOT-23-3, Vref 2.495V typ (2.453-2.537V full temp), Iref max 6.5uA, Imin max 0.6mA; pin1=K pin2=REF pin3=A per ST DocID4467 Rev17 Fig.3; V_SERVO OVP 6.34V typ (6.233-6.462V full temp), latched","Vref 2.495V typ, 2.453-2.537V full temp; Iref max 6.5uA; Imin max 0.6mA; 36V; SOT-23-3",TL431AIDBZR (full temp/Iref threshold must be recalculated); pinout must match,C5267728,N
-U11,TL431B,TL431BL3T,STMicroelectronics,Package_TO_SOT_SMD:SOT-23-3,1,"ST TL431BL3T SOT-23-3, Vref 2.495V typ (2.453-2.537V full temp), Iref max 6.5uA, Imin max 0.6mA; pin1=K pin2=REF pin3=A per ST DocID4467 Rev17 Fig.3; 5V_CORE OVP 5.36V typ (5.276-5.468V full temp), latched; BAT mode only","Vref 2.495V typ, 2.453-2.537V full temp; Iref max 6.5uA; Imin max 0.6mA; 36V; SOT-23-3",TL431AIDBZR (full temp/Iref threshold must be recalculated); pinout must match,C5267728,N
+U11,TL431B,MP2672AGD-0000-Z,Monolithic Power Systems,Package_TO_SOT_SMD:SOT-23-3,1,"ST TL431BL3T SOT-23-3, Vref 2.495V typ (2.453-2.537V full temp), Iref max 6.5uA, Imin max 0.6mA; pin1=K pin2=REF pin3=A per ST DocID4467 Rev17 Fig.3; 5V_CORE OVP 5.36V typ (5.276-5.468V full temp), latched; BAT mode only","Vref 2.495V typ, 2.453-2.537V full temp; Iref max 6.5uA; Imin max 0.6mA; 36V; SOT-23-3",TL431AIDBZR (full temp/Iref threshold must be recalculated); pinout must match,C5267728,N

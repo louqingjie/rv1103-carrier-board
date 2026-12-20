@@ -2422,7 +2422,7 @@
 							)
 						)
 					)
-					(number "8"
+					(number "10"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2433,7 +2433,7 @@
 				(pin passive line
 					(at -15.24 -5.08 0)
 					(length 2.54)
-					(name "3A"
+					(name "3B"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2451,14 +2451,14 @@
 				(pin passive line
 					(at 15.24 0 180)
 					(length 2.54)
-					(name "3B"
+					(name "3A"
 						(effects
 							(font
 								(size 1.016 1.016)
 							)
 						)
 					)
-					(number "10"
+					(number "8"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3364,7 +3364,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U1"
+			(property "Reference" "U"
 				(at -9.652 5.334 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8529,7 +8529,7 @@
 		)
 		(uuid "3a3f0cc7-b1ad-443a-b25f-3e7c0897949b")
 	)
-	(text "CUTOFF_TIMER_RESET  (R51/R54/R55/Q16/Q5/R79 + R52/R53/R56/C48/C49/SW2 + TPs; 15 comp)"
+	(text "CUTOFF_TIMER_RESET  (R101/R102/R103/Q30/Q31/R99 + R100/R104/R105/C63/C64/SW3 + TPs; 15 comp)"
 		(exclude_from_sim no)
 		(at 150.876 225.044 0)
 		(effects
@@ -10501,12 +10501,6 @@
 		(uuid "e701fbad-77b0-4ce9-8196-b11a9b34ce7f")
 	)
 	(junction
-		(at 189.23 201.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e8ce76f6-f8b4-49c1-9da1-077327560a7a")
-	)
-	(junction
 		(at 85.09 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11244,16 +11238,6 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 256.54) (xy 226.06 264.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1051488d-96d5-410a-9a4b-21b8a01caefe")
-	)
-	(wire
-		(pts
 			(xy 200.66 54.61) (xy 205.74 54.61)
 		)
 		(stroke
@@ -11504,7 +11488,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 327.66) (xy 210.82 327.66)
+			(xy 195.58 327.66) (xy 200.66 327.66)
 		)
 		(stroke
 			(width 0)
@@ -14184,16 +14168,6 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 257.81) (xy 243.84 264.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6bf532de-e48e-46c0-8076-149099395767")
-	)
-	(wire
-		(pts
 			(xy 510.54 210.82) (xy 510.54 217.17)
 		)
 		(stroke
@@ -14794,7 +14768,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 320.04) (xy 248.92 320.04)
+			(xy 200.66 320.04) (xy 248.92 320.04)
 		)
 		(stroke
 			(width 0)
@@ -15814,16 +15788,6 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 264.16) (xy 243.84 264.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e66e856-0a86-4ad4-a366-d8ec45dcde16")
-	)
-	(wire
-		(pts
 			(xy 464.82 116.84) (xy 464.82 120.65)
 		)
 		(stroke
@@ -16091,16 +16055,6 @@
 			(type default)
 		)
 		(uuid "a76f1bb8-b8e6-451a-8d41-39cf89476647")
-	)
-	(wire
-		(pts
-			(xy 189.23 201.93) (xy 204.47 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7ce6356-53d5-437d-b4f9-10845d8180d0")
 	)
 	(wire
 		(pts
@@ -57579,7 +57533,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 210.82 323.85 0)
+		(at 200.66 323.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -57589,7 +57543,7 @@
 		(dnp no)
 		(uuid "f446b853-dca2-4103-9bec-cd785b37db35")
 		(property "Reference" "R17"
-			(at 208.904 323.85 90)
+			(at 198.744 323.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -57599,7 +57553,7 @@
 			)
 		)
 		(property "Value" "110k"
-			(at 212.736 323.85 90)
+			(at 202.576 323.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -59286,6 +59240,328 @@
 			(project "飞镖视觉载板"
 				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
 					(reference "TP56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 240.03 327.66) (xy 248.92 327.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11a62b25-def0-4121-a01e-69e1fb5cb648")
+	)
+	(wire
+		(pts
+			(xy 248.92 327.66) (xy 248.92 320.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4f6cff5-8565-44c8-86bd-6d8fdf2dae48")
+	)
+	(junction
+		(at 248.92 320.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be68a5a1-eddc-4e12-aa88-07fc782dc256")
+	)
+	(wire
+		(pts
+			(xy 199.39 185.42) (xy 200.66 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dd56b56-7fd6-4089-a2f7-6d3d674f7150")
+	)
+	(wire
+		(pts
+			(xy 200.66 185.42) (xy 200.66 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef6c443d-e93f-47ba-8bf3-25ecd089e36a")
+	)
+	(wire
+		(pts
+			(xy 200.66 201.93) (xy 204.47 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af7a049a-6a14-4f30-af26-50e4f25321b6")
+	)
+	(wire
+		(pts
+			(xy 196.85 187.96) (xy 196.85 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd7085bf-33ca-4221-ac50-0b0590c5e18e")
+	)
+	(wire
+		(pts
+			(xy 196.85 190.5) (xy 190.5 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "236f57e3-0885-48b7-af8b-226057d38947")
+	)
+	(wire
+		(pts
+			(xy 190.5 190.5) (xy 190.5 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1a2e566-85e0-4396-9ff0-196b49de0fa4")
+	)
+	(junction
+		(at 196.85 187.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1584d0a0-6a5a-4070-b877-cd4f9fbfc2c2")
+	)
+	(junction
+		(at 190.5 208.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da0d21dd-0bdc-419f-a577-e7370cfe1c35")
+	)
+	(wire
+		(pts
+			(xy 185.42 238.76) (xy 207.01 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b552ebf-c81b-4607-8f41-28c261e468cc")
+	)
+	(wire
+		(pts
+			(xy 226.06 264.16) (xy 229.87 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3296c636-5e2c-4bbe-86d5-0f6627a4949f")
+	)
+	(wire
+		(pts
+			(xy 229.87 264.16) (xy 229.87 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3af4b7fe-0775-4b6e-8c60-634b3c2dec88")
+	)
+	(wire
+		(pts
+			(xy 226.06 256.54) (xy 226.06 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bb6ceb4-1eef-4dd3-b4fb-40cf82e3a1b6")
+	)
+	(wire
+		(pts
+			(xy 243.84 257.81) (xy 243.84 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c766932f-0291-44f0-a10f-599c18c57d1f")
+	)
+	(junction
+		(at 185.42 238.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df21d2aa-315e-4026-9e2f-9109d300b142")
+	)
+	(junction
+		(at 207.01 238.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d11da9cd-d629-4ea3-8dac-27f7a8f6c424")
+	)
+	(junction
+		(at 229.87 248.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d6e1dde9-f252-4649-b6d9-df91056b8d69")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 226.06 259.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7bca1a45-9aba-4e26-bb8a-ec1a04941b1a")
+		(property "Reference" "#PWR0107"
+			(at 226.06 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 226.06 257.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -35.56 -167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -35.56 -167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -35.56 -167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e9e14ffc-e874-49bd-90a4-337590e34ee7")
+		)
+		(instances
+			(project "飞镖视觉载板"
+				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
+					(reference "#PWR0107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 243.84 260.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "880572c4-808c-4109-8ead-221fda89a5cf")
+		(property "Reference" "#PWR0108"
+			(at 243.84 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 243.84 258.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -35.56 -167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -35.56 -167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Description" ""
+			(at -35.56 -167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "341d68f4-9b0c-4164-a9ea-29577ac71757")
+		)
+		(instances
+			(project "飞镖视觉载板"
+				(path "/c9b2828d-2e7d-4217-865d-4b0f8acf4506"
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
