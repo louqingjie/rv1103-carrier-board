@@ -1,8 +1,10 @@
 # 06 34×54 / 6 层 floorplan 与自动布线现状（最终状态：转人工版图）
 
-- **最终状态（2026-12-21）**：lead 已选择 **B：接受人工版图布局**，停止自动迭代/
-  放大/加层/放宽机械约束。**当前没有任何 0 unconnected / 0 DRC error 的可投板
-  板，任何版本均不得标为可投板。** 交接见 `E_pcb/LAYOUT_HANDOFF.md` 与
+- **最终状态（2026-12-21）**：Lead 在 34×54 之后又批准了**最后一次 40×60/6L
+  自动尝试**；结果仍 >100 未连接（461），按 Lead 指令立即停止自动路径。
+  不再放大、不再自动重排；Lead 将以人工版图/放宽授权收口。
+  **当前没有任何 0 unconnected / 0 DRC error 的可投板板，任何版本均不得标为
+  可投板。** 交接见 `E_pcb/LAYOUT_HANDOFF.md` 与
   `/home/lou/文档/RV1103载板_工作区/layout_handoff/`。
 - 日期：2026-12-21
 - 最终 E 网表：`/home/lou/文档/RV1103载板_工作区/sch/飞镖视觉载板_E/飞镖视觉载板.net`
@@ -116,3 +118,19 @@
 - 6L v1 未加 F/B GND 铺铜、电源铜皮/宽线；加铺铜只能改善 GND/部分电源，
   不能把 495 未连接降到 0。
 - 自动布线结果不是可投板版图；独立版图复审前不得入库。
+
+## 7. 40×60/6L 最后自动尝试（已停止）
+
+- Lead 最后批准 40×60/6L 再做一次；真 floorplan（28 固定锚点、gap 0.4mm、
+  fanout 环）：294+J1 全部放入（front 179/back 116），基线 DRC **0 error**、
+  479 warning，连接性 597（加 In1 GND 后初始 588；DRC 499 上限）。
+- 6L Freerouting 1 pass（In1 GND）：533 tracks / 81 vias / 1537.55mm；
+  **12/139 网**；**未连接 461**；回导 DRC **261 error**（clearance 169、
+  hole_clearance 81、annular_width 8、copper_edge 3）+479 warning。GND 163 未连，
+  BAT_SW 7、AO_GATE 6、LED1-K 5、ADXL_CS 5、CUT_RC 5、Q24-D 5、USB_N 5、
+  CUT_R_N 5、UART_5V 5、OFF_N 5 等。
+- **>100 未连接，按指令立即停止**；不再放大、不再自动迭代；证据归档于
+  `E_pcb/experiments/40x60_6L_floorplan/`（clean 基线/placement/DSN/DRC、
+  routed board/SES/routed DRC/route 日志）。
+- 40×60 结果证明自动工具（Freerouting 2.6）在该设计上无法收敛；后续交人工版图
+  （34×54/6L 或 Lead/用户授权的更大面积/HDI）。

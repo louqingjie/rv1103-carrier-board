@@ -1,44 +1,61 @@
 {
-  "generated_at": "2026-12-21T06:10:00+08:00",
-  "status": "NO_FAB_READY_BOARD — lead selected B: human layout",
+  "generated_at": "2026-12-21T06:20:00+08:00",
+  "status": "NO_FAB_READY_BOARD — final automatic 40x60/6L attempt failed; automatic path stopped; handoff to human layout",
   "final_netlist": {
     "path": "/home/lou/文档/RV1103载板_工作区/sch/飞镖视觉载板_E/飞镖视觉载板.net",
     "sha256": "f1c95ff45d2aef45bc828381986f4127761003b2be2c5ccea54941976757c729",
     "components": 295,
     "nets": 139,
     "testpoints": 45,
-    "note": "C81=1uF/25V 0603; R93=4.7k 0402; ERC 0/0; do not use 16110b8b or 628893fb"
+    "note": "C81=1uF/25V 0603; R93=4.7k 0402; ERC 0/0; not 16110b8b/628893fb"
   },
-  "final_geometry": "34x54mm, 6 layers (F/In1 GND/In2 power+GND+signal/In3 signal/In4 signal/B), 1.6mm, outer 1oz/inner 0.5oz",
-  "best_baseline_board": {
-    "file": "experiments/34x54_6L_v1/dartvision_34x54_6L_v1_baseline.kicad_pcb",
-    "sha256": "c73dba01fc0545ed891d657664bfdb9a3d84c55454c536fd76f9addc5d65f731",
-    "baseline_drc": {
-      "errors": 0,
-      "warnings": 498,
-      "unconnected_connectivity": 588,
-      "drc_unconnected_capped": 499
+  "auto_attempts": {
+    "40x60_6L": {
+      "board_size_mm": [
+        40,
+        60
+      ],
+      "layers": 6,
+      "floorplan_anchors": 28,
+      "all_placed": 295,
+      "baseline_drc_errors": 0,
+      "baseline_warnings": 479,
+      "baseline_unconnected_connectivity": 588,
+      "route_passes": 1,
+      "tracks": 533,
+      "vias": 81,
+      "track_length_mm": 1537.55,
+      "nets_routed": 12,
+      "unconnected": 461,
+      "drc_errors": 261,
+      "drc_error_types": {
+        "clearance": 169,
+        "hole_clearance": 81,
+        "annular_width": 8,
+        "copper_edge_clearance": 3
+      }
     },
-    "placement": "experiments/34x54_6L_v1/placement.csv"
-  },
-  "best_routed_6L": {
-    "file": "experiments/34x54_6L_v1/dartvision_34x54_6L_v1.kicad_pcb",
-    "sha256": "c73dba01fc0545ed891d657664bfdb9a3d84c55454c536fd76f9addc5d65f731",
-    "unconnected": 495,
-    "drc_errors": 179,
-    "drc_error_types": {
-      "clearance": 120,
-      "hole_clearance": 52,
-      "annular_width": 4,
-      "copper_edge_clearance": 3
+    "34x54_6L_v1": {
+      "all_placed": 295,
+      "baseline_drc_errors": 0,
+      "unconnected": 495,
+      "drc_errors": 179
     },
-    "nets_routed": 12,
-    "tracks": 420,
-    "vias": 52
+    "34x52_4L": {
+      "unconnected": 399,
+      "drc_errors": 4
+    }
   },
-  "historical_34x52_4L": {
-    "file": "dartvision_34x52_E.kicad_pcb",
-    "note": "not final; 399 unconnected, 4 edge errors; keep for comparison only"
+  "best_baseline_40x60": {
+    "file": "experiments/40x60_6L_floorplan/dartvision_40x60_6L.kicad_pcb",
+    "sha256": "eef2632ec8768f415418c5f6f092c77e1cfe0210b28ac73d201871c60896333b",
+    "placement": "experiments/40x60_6L_floorplan/placement_floorplan.csv",
+    "drc_baseline": "experiments/40x60_6L_floorplan/drc_baseline.json"
+  },
+  "best_routed_40x60": {
+    "file": "experiments/40x60_6L_floorplan/dartvision_40x60_6L_routed.kicad_pcb",
+    "sha256": "67f0dd87ce6fa57cf81be79898d2b43c7f7e58660a61cb977f25119b1699b9bb",
+    "drc_routed": "experiments/40x60_6L_floorplan/drc_routed.json"
   },
   "handoff": {
     "doc": "LAYOUT_HANDOFF.md",
@@ -49,9 +66,9 @@
     ]
   },
   "constraints": {
-    "size": "34x54mm only",
-    "layers": "6 only",
-    "netlist": "f1c95ff4; no netlist/ref/footprint/value changes",
+    "auto_path_ended": true,
+    "no_further_auto_scaleup": true,
+    "human_layout": "34x54/6L or Lead/user-authorized larger/HDI",
     "no_fab": true
   }
 }

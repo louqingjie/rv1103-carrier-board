@@ -1,0 +1,29 @@
+$ java -Xmx1500m -jar /home/lou/文档/RV1103载板_工具/freerouting/freerouting-2.6.0.jar -de dartvision_40x60_6L.dsn -do dartvision_40x60_6L.ses --router.autorouter.max_passes=1 --router.max_threads=4 --router.optimizer.enabled=false
+
+2026-12-21 06:15:57.215 INFO   Freerouting v2.6.0 (build-date: 2026-11-25)
+2026-12-21 06:15:57.469 INFO   Hardware: 20 CPU cores, 617 CPU score, 1500 MB RAM
+2026-12-21 06:15:57.634 INFO   Configured network proxy: 127.0.0.1:7890
+2026-12-21 06:15:58.145 WARN   Analytics tracking: first delivery failure in this window - /v1/analytics/identify - IOException: Server returned HTTP response code: 403 for URL: https://api.freerouting.app/v1/analytics/identify | Server response: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="…. Further failures will be aggregated and reported every 60 minutes.
+2026-12-21 06:15:58.660 INFO   Opening 'dartvision_40x60_6L.dsn'...
+2026-12-21 06:15:58.920 INFO   [A1DAE5\766BD9] Loading board file 'dartvision_40x60_6L.dsn'...
+2026-12-21 06:15:59.007 INFO   Layer 'In1.Cu' contains a power plane / large copper pour covering >=30% of the board; associated net(s) configured for plane routing.
+2026-12-21 06:16:04.207 INFO   [A1DAE5\766BD9] Starting routing of 'dartvision_40x60_6L' on 4 threads...
+2026-12-21 06:16:04.272 INFO   [A1DAE5\766BD9] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=2.
+2026-12-21 06:16:04.290 INFO   [A1DAE5\766BD9] Fanout stage started on board '4f9f68c1246f6139a09a317bfc0d26ae' with 156 of 693 SMD pins needing fanout (0 already connected, 2 netless, 535 ignored).
+2026-12-21 06:16:04.293 INFO   BGA detector: evaluated 285 SMD component(s); none met the BGA area-array threshold (minPins=9).
+2026-12-21 06:16:04.293 INFO   [A1DAE5\766BD9] BGA detector: evaluated 285 SMD component(s); none met the BGA area-array threshold (minPins=9).
+2026-12-21 06:16:05.242 INFO   [A1DAE5\766BD9] Fanout pass #1 on board 'a14230fb46ac2c04c28c440c3dcb0c13' completed in 0.93 seconds with 131 SMD pins fanouted, 25 not routed, 0 insert errors, +73 extra vias (0 SMD pins still to check in pass, ripup costs=100).
+2026-12-21 06:16:05.416 INFO   [A1DAE5\766BD9] Fanout pass #2 on board '322c726bb0413b48325c5c0106e6eab6' completed in 0.17 seconds with 15 SMD pins fanouted, 1 not routed, 0 insert errors, +6 extra vias (0 SMD pins still to check in pass, ripup costs=200).
+2026-12-21 06:16:05.506 INFO   [A1DAE5\766BD9] Fanout pass #3 on board '58b7ce28aceb8a13d4605893e48be089' completed in 0.08 seconds with 7 SMD pins fanouted, 1 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=300).
+2026-12-21 06:16:05.591 INFO   [A1DAE5\766BD9] Fanout pass #4 on board 'eb44c3a4d01216cbbc1604096da6e58a' completed in 0.08 seconds with 7 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=400).
+2026-12-21 06:16:05.671 INFO   [A1DAE5\766BD9] Fanout pass #5 on board '7d459fe1aca751d0417df0088bac2e32' completed in 0.07 seconds with 7 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=500).
+2026-12-21 06:16:05.745 INFO   [A1DAE5\766BD9] Fanout pass #6 on board '98a156a47d0a1c8524cdce507921efe1' completed in 0.07 seconds with 7 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=600).
+2026-12-21 06:16:05.745 INFO   Fanout stopped after 6 passes: no progress for 3 consecutive passes.
+2026-12-21 06:16:05.750 INFO   [A1DAE5\766BD9] Fanout stage completed: started with 691 total SMD pins, completed in 1.45 seconds, escaped pins: 131/691 (19.0%), using 1.42 total CPU seconds, 1.31 GB total allocated, and 134.1 MB peak heap usage.
+2026-12-21 06:16:05.779 INFO   [A1DAE5\766BD9] Auto-routing stage started on board '98a156a47d0a1c8524cdce507921efe1' with baseline score 65.77 for 539 unrouted items.
+2026-12-21 06:16:31.194 INFO   [A1DAE5\766BD9] Auto-routing pass #1 on board '98a156a47d0a1c8524cdce507921efe1' was completed in 25.40 seconds with score 152.73 (461 unrouted and 0 violations), using 25.38 CPU seconds and the job allocated 24.65 GB of memory so far.
+2026-12-21 06:16:31.254 INFO   [A1DAE5\766BD9] Routing fallback skipped: the pass loop stopped at its pass limit with 461 unrouted, 0 new violations (0 total), score 152.73.
+2026-12-21 06:16:31.266 INFO   [A1DAE5\766BD9] Auto-routing stage completed: started with 588 unrouted nets, completed in 27.06 seconds, final score: 152.73 (461 unrouted and 0 violations), using 26.35 total CPU seconds, 25.65 GB total allocated, and 260.8 MB peak heap usage.
+2026-12-21 06:16:31.274 INFO   [A1DAE5\766BD9] Dangling copper after the last stage: removed 1 via(s) and 0 trace piece(s) behind 1 tail(s) in 1 pass(es); 1 connection(s) of their nets open, as before.
+2026-12-21 06:16:31.436 INFO   Saving 'dartvision_40x60_6L.ses'...
+2026-12-21 06:16:31.457 INFO   Saved 58149 bytes to 'dartvision_40x60_6L.ses'.

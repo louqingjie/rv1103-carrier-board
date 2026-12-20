@@ -1,17 +1,36 @@
-# LAYOUT_HANDOFF — 34×54 / 6L E 方案人工版图交接
+# LAYOUT_HANDOFF — 34×54 / 40×60 6L E 方案人工版图交接
 
 - 日期：2026-12-21
 - 结论：**当前没有 0 unconnected / 0 DRC error 的可投板板；任何版本均不得标为
-  “可投板/可制造冻结”。** 自动布线器（Freerouting 2.6）在 34×54、E 网表、295 件、
-  6 层约束下无法完成；真 floorplan 的接口/THT 投影/fanout 环约束在 34×54 下
-  互相冲突。Lead 已选择 **B：接受人工版图布局**，停止自动迭代。本包供版图工程师
-  接手；**不改 E 网表/封装/位号/值，不 commit，不覆盖真实项目**。
+  “可投板/可制造冻结”。** 自动布线器（Freerouting 2.6）在 34×54 与最后批准的
+  40×60/6L 尝试中均无法收敛（40×60 仍 461 未连接、仅 12/139 网）。Lead 已确认
+  **停止自动路径**；本包供人工版图工程师接手。**不改 E 网表/封装/位号/值，
+  不 commit，不覆盖真实项目**。
 - 最终基准：**E 网表 SHA-256
   `f1c95ff45d2aef45bc828381986f4127761003b2be2c5ccea54941976757c729`**
   （295 件 / 139 网 / 45 TP / ERC 0/0；C81=1µF/25V 0603；R93=4.7k 0402）。
   位置：`sch/飞镖视觉载板_E/飞镖视觉载板.net`。
 - 历史网表 `16110b8b`（B-1 前）和 `628893fb`（描述同步前）**不是**交接基准。
-- 最终尺寸：**34×54mm**；层数：**6 层**；不得再放大/加层/改回 4 层。
+- 自动尝试尺寸：34×54（原边界）与 40×60（Lead 最后批准的一次尝试）；
+  层数：**6 层**。人工版图可在 **34×54/6L** 或 Lead/用户授权的更大面积/HDI 下完成；
+  本包不再授权自动放大，自动路径已结束。
+
+## 0. 40×60/6L 最后自动尝试（已结束）
+
+- 40×60、6 层正式叠层、真 floorplan（28 个固定锚点 + fanout 环、gap 0.4mm、
+  非固定 IC 环 0.2mm）：294+J1 **全部放入**（front 179/back 116）；基线
+  DRC **0 error**、479 warning，连接性 597 未连接（加 In1 GND 后初始 588；
+  DRC 报 499 上限）。
+- **6L Freerouting 1 pass**（In1 完整 GND）：**533 tracks / 81 vias /
+  1537.55mm；仅 12/139 网有走线；未连接 461**；回导 DRC **261 error**
+  （clearance 169、hole_clearance 81、annular_width 8、copper_edge 3）+
+  479 warning。未连接以 GND 163 为主，BAT_SW 7、AO_GATE 6、LED1-K 5、
+  ADXL_CS 5、CUT_RC 5、Q24-D 5、USB_N 5、CUT_R_N 5、UART_5V 5、OFF_N 5 等。
+- 40×60 证据：`experiments/40x60_6L_floorplan/`（clean 基线板/placement/DSN/
+  DRC、routed board/SES/routed DRC/route 日志）。
+- **>100 未连接，按 Lead 指令立即停止；不再放大、不再自动重排。** 人工版图可
+  优先采用 40×60（空间更足，40×60/6L），或按原边界 34×54/6L；两套证据均在
+  交接包。
 
 ## 1. 叠层与制板约定（已固化在 board 的 setup/stackup）
 
@@ -38,7 +57,15 @@
 
 ## 2. 当前最佳板/placement/DRC
 
-**最佳 6L 基线（尚未人工布线）**：
+**40×60 最佳基线（最后自动尝试；尚未人工布线）**：
+- `experiments/40x60_6L_floorplan/dartvision_40x60_6L.kicad_pcb`（clean 基线，
+  6L 正式叠层 + In1 GND 平面；基线 DRC 0 error、479 warning、连接性 588）。
+- placement：`experiments/40x60_6L_floorplan/placement_floorplan.csv`；
+  同 placement 的 1 pass 回导版 `..._routed.kicad_pcb`：461 未连接、261 error。
+- 40×60 真 floorplan 的锚点/环/装箱：`.../floorplan.json`、`.../build.log`、
+  `.../route.out`、`.../drc_baseline.json`、`.../drc_routed.json`。
+
+**34×54 6L 基线（前一阶段；若选择原边界可使用）**：
 - `experiments/34x54_6L_v1/dartvision_34x54_6L_v1_baseline.kicad_pcb`
 - 它由最终 E 网表 + 34×54 + 6 层正式叠层 + v1 placement 建板，并加 In1 完整
   GND 平面；**基线 DRC 0 error，498 warning，连接性未连接 588**（DRC 报 499 上限）。
@@ -132,6 +159,8 @@
 ## 6. 文件清单与证据（本目录 `E_pcb/`）
 
 - `LAYOUT_HANDOFF.md`（本文件）
+- `experiments/40x60_6L_floorplan/`：**40×60 最后自动尝试** clean 基线/
+  placement/DSN/基线 DRC、routed board/SES/routed DRC/route 日志/floorplan.json。
 - `experiments/34x54_6L_v1/`：**最佳 6L 基线**board/DSN/placement/DRC、v1 布线
   board/SES/route/Drc/日志、基线 build_report。
 - `experiments/34x54_6L_floorplan21/`：floorplan 尝试 placement/board/DRC；
@@ -148,11 +177,13 @@
 ## 7. 交接包
 
 `/home/lou/文档/RV1103载板_工作区/layout_handoff/` 包含 E 网表/E BOM/叠层/约束/
-最佳板上文件/支持文件/报告/实验证据；见其 `README.md` 与 `MANIFEST.sha256`。
+最佳板文件（40×60 与 34×54）/支持文件/报告/实验证据；见其 `README.md` 与
+`MANIFEST.sha256`。
 
 ## 8. 最终状态
 
 - **无 0 unconnected / 0 DRC error 的可投板板；不得将任何版本标为可投板。**
 - 未改 E 网表/真实项目/已提交 9f88a7d；未 commit。
-- 后续由人工版图工程师在 34×54/6L 边界内完成 floorplan+布线；独立版图复审
-  通过后才可由 Lead 复制入库。
+- **最后自动路径（40×60/6L）已结束，不再放大/自动重排。** 后续由人工版图工程师
+  在 34×54/6L 或 Lead/用户授权的更大面积/HDI 下完成 floorplan+布线；独立版图
+  复审通过后才可由 Lead 复制入库。
