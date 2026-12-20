@@ -1,0 +1,71 @@
+﻿Reference(s),Value,MPN,Manufacturer,Footprint,Qty,Description,DNP
+C1 C2 C46 C47,1nF,CL10B102KB8NNNC,Murata,Capacitor_SMD:C_0603_1608Metric,4,1nF capacitor,N
+C3,10nF,CL10B103KB8NNNC,Murata,Capacitor_SMD:C_0603_1608Metric,1,10nF capacitor,N
+C4 C7 C8 C11 C14 C15 C18 C20 C23 C25 C28 C31 C32 C34 C35 C37 C39 C41 C42 C43 C45 C49 C51 C53 C55 C57 C58,100nF,CL10B104KB8NNNC,Murata,Capacitor_SMD:C_0603_1608Metric,27,100nF capacitor,N
+C5 C6 C12 C13 C30 C40 C50 C52 C54 C59,10uF,CL21B106KOQNNNE,Murata,Capacitor_SMD:C_0805_2012Metric,10,10uF capacitor,N
+C9 C10 C16 C17 C19 C21 C22 C26 C27 C36,22uF,CL31B226KAHNNNE,Murata,Capacitor_SMD:C_1206_3216Metric,10,22uF capacitor,N
+C24,47uF,GRM31CR60J476ME19,Murata,Capacitor_SMD:C_1210_3225Metric,1,47uF capacitor,N
+C29,470uF,EEE-FK1A471P,Panasonic,Capacitor_SMD:CP_Elec_6.3x7.7,1,470uF capacitor,N
+C33 C44 C48 C56,1uF,CL10B105KA8NNNC,Murata,Capacitor_SMD:C_0603_1608Metric,4,1uF capacitor,N
+C38,4.7uF,CL21B475KOQNNNE,Murata,Capacitor_SMD:C_0805_2012Metric,1,4.7uF capacitor,N
+D1,BAT54C,BAT54C,Diodes Inc,Package_TO_SOT_SMD:SOT-23,1,"Dual Schottky common cathode, OR (GOOD/5V_BUCK)",N
+D2,BAT54C,BAT54C,Diodes Inc,Package_TO_SOT_SMD:SOT-23,1,"Dual Schottky common cathode, AND (CUT_Q_N/START_OK)",N
+D3,SMBJ6.0CA,SMBJ6.0CA,Littelfuse,Diode_SMD:D_SMB,1,6V bidirectional TVS on V_SERVO,N
+D4,BZT52C1V8,BZT52C1V8-7-F,Diodes Inc,Diode_SMD:D_SOD-123,1,1.8V Zener clamp on ADC (optional),N
+FB1,600R@100MHz,BLM18PG600SN1D,Murata,Inductor_SMD:L_0603_1608Metric,1,600 ohm @100MHz 1A ferrite bead,N
+J1,Pico Mini 22P,PPTC102LFBN-RC,Sullins,Connector_PinSocket_2.54mm:PinSocket_2x11_P2.54mm_Vertical,1,Luckfox Pico Mini A/B 22-pin 2x11 2.54mm header socket,N
+J2,XT30PW-M,XT30PW-M,Amass,DartVision:XT30PW-M,1,"2-pin high-current battery connector, B+/B- (main discharge)",N
+J3,BAL 3P,61300311121,Wurth Elektronik,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,1,3-pin balance/BM header: B+/BM/B-; NOT for main 2A discharge,N
+J4,SERVO1,Generic 1x3 2.54mm,Generic,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,1,3-pin 2.54mm servo connector (PWM/V+/GND),N
+J5,SERVO2,Generic 1x3 2.54mm,Generic,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,1,3-pin 2.54mm servo connector (PWM/V+/GND),N
+J6,SERVO3,Generic 1x3 2.54mm,Generic,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,1,3-pin 2.54mm servo connector (PWM/V+/GND),N
+J7,SERVO4,Generic 1x3 2.54mm,Generic,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,1,3-pin 2.54mm servo connector (PWM/V+/GND),N
+L1,1.5uH,XAL5030-152ME,Coilcraft,Inductor_SMD:L_Coilcraft_XAL5030-XXX,1,1.5uH >8A sat low-DCR boost inductor,N
+L2 L3,3.3uH,XAL4020-332ME,Coilcraft,Inductor_SMD:L_Coilcraft_XAL4020-XXX,2,3.3uH 5.4A sat low-DCR inductor,N
+LED1 LED2 LED3 LED4,Green,LTST-C190KGKT,Lite-On,LED_SMD:LED_0603_1608Metric,4,LED,N
+Q1 Q2,AO4407A,AO4407A,Alpha & Omega,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,2,"P-MOS -30V -12A SO-8 (1-3 S, 4 G, 5-8 D)",N
+Q3,AO3401A,AO3401A,Alpha & Omega,Package_TO_SOT_SMD:SOT-23,1,P-MOS -30V -4A SOT-23,N
+Q4,AO3401A,AO3401A,Alpha & Omega,Package_TO_SOT_SMD:SOT-23,1,"P-MOS -30V -4A SOT-23, charger VIN gate",N
+Q5,AO3401A,AO3401A,Alpha & Omega,Package_TO_SOT_SMD:SOT-23,1,"P-MOS -30V -4A SOT-23, cutoff logic supply switch",N
+Q6,AO3401A,AO3401A,Alpha & Omega,Package_TO_SOT_SMD:SOT-23,1,"P-MOS -30V -4A SOT-23, 5V_IND switch",N
+Q7,AO3401A,AO3401A,Alpha & Omega,Package_TO_SOT_SMD:SOT-23,1,"P-MOS -30V -4A SOT-23, Test divider top switch",N
+Q8,2N7002,2N7002,onsemi,Package_TO_SOT_SMD:SOT-23,1,"N-MOS 60V 0.3A SOT-23, AO4407A gate pull-down",N
+Q9,2N7002,2N7002,onsemi,Package_TO_SOT_SMD:SOT-23,1,"N-MOS 60V 0.3A SOT-23, 5V_IND enable",N
+Q10,2N7002,2N7002,onsemi,Package_TO_SOT_SMD:SOT-23,1,"N-MOS 60V 0.3A SOT-23, Test divider enable",N
+Q11,2N7002,2N7002,onsemi,Package_TO_SOT_SMD:SOT-23,1,"N-MOS 60V 0.3A SOT-23, charger VIN enable",N
+Q12 Q13 Q14,2N7002,2N7002,onsemi,Package_TO_SOT_SMD:SOT-23,3,N-MOS 60V 0.3A SOT-23,N
+Q15,MMBT3906,MMBT3906LT1G,onsemi,Package_TO_SOT_SMD:SOT-23,1,PNP 40V 200mA SOT-23,N
+Q16,MMBT3904,MMBT3904LT1G,onsemi,Package_TO_SOT_SMD:SOT-23,1,"NPN 40V 200mA SOT-23, RC discharge",N
+Q17,MMBT3906,MMBT3906LT1G,onsemi,Package_TO_SOT_SMD:SOT-23,1,"PNP 40V 200mA SOT-23, charge_en from ACOK",N
+R1 R2 R3,2.2M,RC0603FR-072M2L,Yageo,Resistor_SMD:R_0603_1608Metric,3,2.2M 1% resistor,N
+R4 R5 R6 R7 R8 R9 R10 R11 R15 R16 R21 R22 R24 R30 R31 R33 R34 R35 R39 R44 R51 R52 R54 R55 R56 R57 R58 R59 R60 R61 R62 R64 R65 R67 R68 R70 R71 R73,100k,RC0603FR-07100KL,Yageo,Resistor_SMD:R_0603_1608Metric,38,100k 1% resistor,N
+R12,54.9k,RC0603FR-0754K9L,Yageo,Resistor_SMD:R_0603_1608Metric,1,54.9k 1% resistor,N
+R13 R14 R26 R27 R32 R38,10k,RC0603FR-0710KL,Yageo,Resistor_SMD:R_0603_1608Metric,6,10k 1% resistor,N
+R17,124k,RC0603FR-07124KL,Yageo,Resistor_SMD:R_0603_1608Metric,1,124k 1% resistor,N
+R18 R45,20k,RC0603FR-0720KL,Yageo,Resistor_SMD:R_0603_1608Metric,2,20k 1% resistor,N
+R19,1M,RC0603FR-071ML,Yageo,Resistor_SMD:R_0603_1608Metric,1,1M 1% resistor,N
+R20,4.7k,RC0603FR-074K7L,Yageo,Resistor_SMD:R_0603_1608Metric,1,4.7k 1% resistor,N
+R23,12k,RC0603FR-0712KL,Yageo,Resistor_SMD:R_0603_1608Metric,1,12k 1% resistor,N
+R25,36k,RC0603FR-0736KL,Yageo,Resistor_SMD:R_0603_1608Metric,1,36k 1% resistor,N
+R28 R63 R66 R69 R72,100R,RC1206FR-07100RL,Yageo,Resistor_SMD:R_1206_3216Metric,5,100R_1206 1% resistor,N
+R29,33k,RC0603FR-0733KL,Yageo,Resistor_SMD:R_0603_1608Metric,1,33k 1% resistor,N
+R36 R37,200k,RC0603FR-07,Yageo,Resistor_SMD:R_0603_1608Metric,2,200k 1% resistor,N
+R40 R41 R42 R43,680R,RC0603FR-07680RL,Yageo,Resistor_SMD:R_0603_1608Metric,4,680R 1% resistor,N
+R46,1k,RC0603FR-071KL,Yageo,Resistor_SMD:R_0603_1608Metric,1,1k 1% resistor,N
+R47 R49,1.02M,RC0603FR-071M02L,Yageo,Resistor_SMD:R_0603_1608Metric,2,1.02M 1% resistor,N
+R48,68.1k,RC0603FR-0768K1L,Yageo,Resistor_SMD:R_0603_1608Metric,1,68.1k 1% resistor,N
+R50,64.9k,RC0603FR-0764K9L,Yageo,Resistor_SMD:R_0603_1608Metric,1,64.9k 1% resistor,N
+R53,1.5M,RC0603FR-071M5L,Yageo,Resistor_SMD:R_0603_1608Metric,1,1.5M 1% resistor,N
+RV1,10k,T93YA103KT20,Vishay,Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical,1,10k sealed multi-turn trimmer for V_SERVO 4.0-6.0V,N
+SW1,BAT/USB/OFF,SK-23D02,Generic,Switch_Slide:SW_2P3T_SK-23D02,1,"DPDT 3-position slide switch, BAT/USB/OFF",N
+SW2,RESET,TL3342F160QG,E-Switch,Button_Switch_SMD:SW_SPST_TL3342,1,Manual cutoff latch reset pushbutton,N
+TP1 TP2 TP3 TP4 TP5 TP6 TP7 TP8 TP9 TP10 TP11 TP12 TP13 TP14 TP15 TP16 TP17 TP18 TP19 TP20 TP21 TP22 TP23 TP24 TP25 TP26 TP27 TP31 TP32 TP33 TP34 TP36 TP37 TP38 TP39 TP41 TP42 TP43 TP44 TP46 TP47 TP50 TP51 TP52 TP53 TP54 TP55 TP56 TP57 TP58 TP59 TP60 TP61 TP62 TP63 TP68 TP69 TP70 TP71 TP72 TP73 TP74 TP75 TP76 TP77 TP78 TP79 TP80 TP84 TP85 TP86 TP87 TP88 TP89 TP90 TP91,TP,TestPoint_Pad_D1.0mm,generic,TestPoint:TestPoint_Pad_D1.0mm,76,Test point,N
+U1,MP2672A,MP2672AGD-0000-Z,Monolithic Power Systems,Package_DFN_QFN:MPS_QFN-18_2x3mm_P0.4mm,1,"2S boost charger with cell balance, standalone, QFN-18 2x3mm",N
+U2,TPS563201,TPS563201DDCR,Texas Instruments,Package_TO_SOT_SMD:SOT-23-6,1,"4.5-17V input 3A synchronous step-down, 5V rail",N
+U3,TPS563201,TPS563201DDCR,Texas Instruments,Package_TO_SOT_SMD:SOT-23-6,1,"4.5-17V input 3A synchronous step-down, V_SERVO rail",N
+U4,TPS3700,TPS3700DDCR,Texas Instruments,Package_TO_SOT_SMD:SOT-23-6,1,"18V window voltage detector, 400mV ref, open-drain, SOT-23-6",N
+U5,CD4093,CD4093BDR,Texas Instruments,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,1,"Quad 2-input NAND Schmitt trigger, SOIC-14",N
+U6,SN74AHCT125,SN74AHCT125DR,Texas Instruments,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,1,"Quad bus buffer, 3-state, 3.3V TTL input, 5V VCC, SOIC-14",N
+U7,HM1162,HM1162,H&M Semi,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,1,"2S 4-LED battery indicator, 5V VDD, key low continuous display, SOP-8",N
+U8,BMI088,BMI088,Bosch Sensortec,Package_LGA:Bosch_LGA-16_4.5x3mm_P0.5mm_LayoutBorder7x1y_ClockwisePinNumbering,1,"6-axis IMU, SPI, LGA-16",N
+U9,ADXL375,ADXL375BCCZ,Analog Devices,Package_LGA:LGA-14_3x5mm_P0.8mm_LayoutBorder1x6y,1,"3-axis +/-200g high-g accelerometer, SPI, LGA-14",N

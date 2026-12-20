@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "filename": "飞镖视觉载板.kicad_pro",
+  "version": 3
+ },
+ "schematic": {
+  "connection_grid_size": 25.0
+ },
+ "sheets": [
+  [
+   "51ab2cb7-fe5c-41e8-8e93-aca6303a6a63",
+   "飞镖视觉载板"
+  ]
+ ],
+ "libraries": {
+  "pinned_footprint_libs": [],
+  "pinned_symbol_libs": []
+ }
+}
