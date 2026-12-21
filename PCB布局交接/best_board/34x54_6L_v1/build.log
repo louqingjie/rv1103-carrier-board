@@ -1,9 +1,0 @@
-board        : /tmp/E_6L_handoff/dartvision_34x54_6L_v1.kicad_pcb
-layers       : 6  stackup=True
-footprints   : 295 (front 112, back 183)
-pads on nets : 736  pads w/o net: 2
-placement    : none strategy, out-of-bounds 2, auto 0
-unconnected  : 597
-DSN          : /tmp/E_6L_handoff/dartvision_34x54_6L_v1.dsn
-               layers=['F.Cu', 'In1.Cu', 'In2.Cu', 'In3.Cu', 'In4.Cu', 'B.Cu'] nets=139 pins=736 classes=['kicad_default:126', 'GND:1', 'HighCurrent:4', 'Power5V:6', 'Power3V3:2']
-elapsed      : 4.73 s

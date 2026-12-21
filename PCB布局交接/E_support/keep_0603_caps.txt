@@ -1,8 +1,0 @@
-# 1 uF 0603 capacitors + safety-critical C81 (B-1; keep 0603)
-C33
-C39
-C44
-C56
-C70
-C76
-C81
