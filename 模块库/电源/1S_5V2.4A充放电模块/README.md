@@ -28,6 +28,23 @@
   - 需自行处理 boost 开关节点布局、电感/输出电容、热设计、Type-C 角色/ESD、1S 电池保护和高电流路径；
   - 如果自己板载只为复刻 2.4A 模块，开发风险和验证工作量大于直接买模块，**不建议**；如果板载是为了集成或提高电流，应改用 5V/≥3A 的 1S 电源 SOC/方案，而不是照搬 IP5306。
 
+## 官方参考原理图（LCEDA 可直接参照）
+
+![IP5306 官方典型应用原理图（4 LED）](references/IP5306_official_typical_application_4LED.png)
+
+- **来源**：Injoinic《IP5306 2.1A 充电 2.4A 放电高集成度移动电源 SOC》数据手册 V1.01，图 1“简化应用原理图（4 LED 指示电量）”；本目录已保存 [数据手册 PDF](references/IP5306_datasheet_V1.01.pdf) 和 [引脚页](references/IP5306_pinout_page.png)。官方产品页/手册入口：[Injoinic](http://www.injoinic.com/)；本 PDF 为代理商仓库镜像，页眉有代理商水印，电路图与版权页为 Injoinic 原版。
+- 芯片：U3 **IP5306 / IP5306-CK**，eSOP-8；Pin 9 为底部散热焊盘，接 GND。
+- **VIN（pin 1）**：5V 充电输入；C1 10µF 到 GND；R3 2Ω + C6 10µF 到 GND（输入阻尼/滤波）。
+- **VOUT（pin 8）**：5V 输出总线；C3、C4、C5 各 22µF 到 GND；Pico、GH UART 5V、5V 3Pin 等负载均接 VOUT，**不能接 VIN**。
+- **BAT（pin 6）**：接 1S 电池正极（经电池保护板/受保护 P+）；C2 10µF 到 GND；R4 2Ω + C7 10µF 到 GND；L1 1µH 从 SW（pin 7）到 BAT。
+- **LED1/LED2/LED3（pin 2/3/4）**：按官方图接 D1–D4 四颗电量 LED；不要自行改成“四颗 LED 各串电阻到 GND”，IP5306 的 4LED 是复用驱动。
+- **KEY（pin 5）**：经 R1 10kΩ 串联按键 S1 到 GND；R2 20Ω + D5 是可选照明灯，若不需要照明可以省略（官方图明确标注）。
+- 官方图里的 USB1/USB2 仅为输出示意，D+/D− 与 IP5306 无关；本板不需要 USB 数据，只取 V+ 与 GND，5V 负载直接接 VOUT 总线即可。
+- 本图是 USB 5V 通用输入，**没有画 Type-C CC 电阻和 ESD**；改用 Type-C 时需加 CC1/CC2 各 5.1kΩ 到 GND，VBUS 接 VIN，并按需要加 ESD/保护。
+- **注意器件版本**：官方图 L1 为 1µH；实物模块用 2R2（2.2µH），说明模块版本/配置可能不同。IP5306-CK 请以 CK 供货规格/原厂确认为准；若按标准 IP5306 参考图设计，先用 1µH 并实测，不要混用不确定的值。
+- **常开配置**：IP5306-CK 是常开版；若改用 IP5306H，需要按数据手册将 LED2 下拉 `RKEY=100kΩ` 选择“输出常开”模式。两者不要混淆。
+- **单 5V 总线**：VIN（充电输入）与 VOUT（负载总线）分开，由 IP5306 内部电源路径管理；可在充电时带载，但不能把 VIN 与 VOUT 在外部短接。
+
 ## 标注参数（按图片）
 
 | 项目 | 内容 |
