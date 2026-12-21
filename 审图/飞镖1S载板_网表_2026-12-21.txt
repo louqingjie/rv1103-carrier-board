@@ -1,0 +1,2769 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+U1
+FOOTPRINT
+ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP
+PARTTYPE
+IP5306
+DESCRIPTION
+工作电压:4.65V~5.5V;最大充电电流:2.1A;电池类型:锂电池;电池节数:1;
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+IP5306
+PCB Layer
+Default
+Symbol
+IP5306
+Designator
+U1
+LCSC Part Name
+集成2.1A充电器和2.1A放电器的移动电源系统级芯片
+Supplier Part
+C181692
+Manufacturer
+INJOINIC(英集芯)
+Manufacturer Part
+IP5306
+Supplier Footprint
+ESOP-8
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/IP5306/193089.html
+Supplier
+LCSC
+3D Model Title
+ESOP-8_L4.9-W3.9-H1.6-LS6.0-P1.27
+The Chip Type
+充电芯片；保护芯片
+Voltage - Supply
+4.65V~5.5V
+Charge Current - Max
+2.1A
+Charging Saturation Voltage
+4.2V
+End-Off Voltage
+3V
+Type of Battery
+锂电池
+Number of Cells
+1
+Operating Temperature
+0℃~+70℃
+Battery Temperature Detection
+不支持
+0V Battery Charge
+不支持
+Supply Current (Iq)
+100uA
+Balance Current
+-
+Interface
+I2C
+Features
+过放保护；恒流充电；自动再充电；充电终止；短路保护；过压保护；过充保护；涓流充电；过流保护；欠压锁定
+Name
+IP5306
+Description
+工作电压:4.65V~5.5V;最大充电电流:2.1A;电池类型:锂电池;电池节数:1;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+USB1
+FOOTPRINT
+TYPE-C-SMD_TYPE-C-6P_1
+PARTTYPE
+TYPE-C 6P
+DESCRIPTION
+连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:6P;端口数量:1;额定电流 - 电源:3A;工作温度:-30℃~+85℃;
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+TYPE-C 6P
+PCB Layer
+Default
+Symbol
+TYPE-C 6P
+Designator
+USB1
+LCSC Part Name
+Type-C 母 卧贴
+Supplier Part
+C456012
+Manufacturer
+SHOU HAN(首韩)
+Manufacturer Part
+TYPE-C 6P
+Supplier Footprint
+SMD
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/TYPE-C%25206P/458819.html
+Supplier
+LCSC
+3D Model Title
+TYPE-C-SMD_6P-L8.9-W6.8-H3.2-P1.00
+Connector Type
+Type-C
+Protocol Standard
+-
+Gender
+母
+Mounting Type
+卧贴
+Number of Contacts
+6P
+Number of Ports
+1
+Current Rating-Power
+3A
+Voltage Rating
+5V
+Connect-Disconnect Life
+3千次
+Supplementary Features
+-
+Center Height
+-
+Length
+6.8mm
+Detection color
+黑色
+Operating Temperature
+-30℃~+85℃
+Name
+TYPE-C 6P
+Description
+连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:6P;端口数量:1;额定电流 - 电源:3A;工作温度:-30℃~+85℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R1
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R1
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+5.1K
+Name
+5.1K
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R2
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R2
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+5.1K
+Name
+5.1K
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R3
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R3
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+2R
+Name
+2R
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C1
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C1
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+10uF
+Name
+10uF
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C2
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C2
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+10uF
+Name
+10uF
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Unique ID
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+LED1
+FOOTPRINT
+LED0603-R-RD_WHITE
+PARTTYPE
+KT-0603W
+DESCRIPTION
+灯头类型:1.6mmx0.8mm方形灯头;发光颜色:白色;正向压降(Vf):2.6V~3.1V;功率:100mW;正向电流:5mA;波长:-;二极管配置:独立二极管;透镜颜色:黄色透镜;色温:40000K~100000K;发光强度:360mcd;发光角度:120°;载带方式:正贴;工作温度:-40℃~+85℃;
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+KT-0603W
+PCB Layer
+Default
+Symbol
+0603White light_C2290
+Designator
+LED1
+LCSC Part Name
+0603 白灯 高亮
+Supplier Part
+C2290
+Manufacturer
+KENTO
+Manufacturer Part
+KT-0603W
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/KT-0603W/2663.html
+Supplier
+LCSC
+3D Model Title
+LED0603-R-RD_WHITE
+Lamp Holder Type
+1.6mmx0.8mm方形灯头
+Illumination Color
+白色
+Voltage - Forward(Vf)
+2.6V~3.1V
+Power(Watts)
+100mW
+Forward Current
+5mA
+Wavelength - Dominant
+-
+Peak Wavelength
+-
+Diode Configuration
+独立二极管
+Lens Color
+黄色透镜
+Color Temperature
+40000K~100000K
+Luminous Intensity
+360mcd
+Viewing Angle
+120°
+Mounting Style
+正贴
+Operating Temperature
+-40℃~+85℃
+Name
+KT-0603W
+Description
+灯头类型:1.6mmx0.8mm方形灯头;发光颜色:白色;正向压降(Vf):2.6V~3.1V;功率:100mW;正向电流:5mA;波长:-;二极管配置:独立二极管;透镜颜色:黄色透镜;色温:40000K~100000K;发光强度:360mcd;发光角度:120°;载带方式:正贴;工作温度:-40℃~+85℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+LED2
+FOOTPRINT
+LED0603-R-RD_WHITE
+PARTTYPE
+KT-0603W
+DESCRIPTION
+灯头类型:1.6mmx0.8mm方形灯头;发光颜色:白色;正向压降(Vf):2.6V~3.1V;功率:100mW;正向电流:5mA;波长:-;二极管配置:独立二极管;透镜颜色:黄色透镜;色温:40000K~100000K;发光强度:360mcd;发光角度:120°;载带方式:正贴;工作温度:-40℃~+85℃;
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+KT-0603W
+PCB Layer
+Default
+Symbol
+0603White light_C2290
+Designator
+LED2
+LCSC Part Name
+0603 白灯 高亮
+Supplier Part
+C2290
+Manufacturer
+KENTO
+Manufacturer Part
+KT-0603W
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/KT-0603W/2663.html
+Supplier
+LCSC
+3D Model Title
+LED0603-R-RD_WHITE
+Lamp Holder Type
+1.6mmx0.8mm方形灯头
+Illumination Color
+白色
+Voltage - Forward(Vf)
+2.6V~3.1V
+Power(Watts)
+100mW
+Forward Current
+5mA
+Wavelength - Dominant
+-
+Peak Wavelength
+-
+Diode Configuration
+独立二极管
+Lens Color
+黄色透镜
+Color Temperature
+40000K~100000K
+Luminous Intensity
+360mcd
+Viewing Angle
+120°
+Mounting Style
+正贴
+Operating Temperature
+-40℃~+85℃
+Name
+KT-0603W
+Description
+灯头类型:1.6mmx0.8mm方形灯头;发光颜色:白色;正向压降(Vf):2.6V~3.1V;功率:100mW;正向电流:5mA;波长:-;二极管配置:独立二极管;透镜颜色:黄色透镜;色温:40000K~100000K;发光强度:360mcd;发光角度:120°;载带方式:正贴;工作温度:-40℃~+85℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+LED3
+FOOTPRINT
+LED0603-R-RD_WHITE
+PARTTYPE
+KT-0603W
+DESCRIPTION
+灯头类型:1.6mmx0.8mm方形灯头;发光颜色:白色;正向压降(Vf):2.6V~3.1V;功率:100mW;正向电流:5mA;波长:-;二极管配置:独立二极管;透镜颜色:黄色透镜;色温:40000K~100000K;发光强度:360mcd;发光角度:120°;载带方式:正贴;工作温度:-40℃~+85℃;
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+KT-0603W
+PCB Layer
+Default
+Symbol
+0603White light_C2290
+Designator
+LED3
+LCSC Part Name
+0603 白灯 高亮
+Supplier Part
+C2290
+Manufacturer
+KENTO
+Manufacturer Part
+KT-0603W
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/KT-0603W/2663.html
+Supplier
+LCSC
+3D Model Title
+LED0603-R-RD_WHITE
+Lamp Holder Type
+1.6mmx0.8mm方形灯头
+Illumination Color
+白色
+Voltage - Forward(Vf)
+2.6V~3.1V
+Power(Watts)
+100mW
+Forward Current
+5mA
+Wavelength - Dominant
+-
+Peak Wavelength
+-
+Diode Configuration
+独立二极管
+Lens Color
+黄色透镜
+Color Temperature
+40000K~100000K
+Luminous Intensity
+360mcd
+Viewing Angle
+120°
+Mounting Style
+正贴
+Operating Temperature
+-40℃~+85℃
+Name
+KT-0603W
+Description
+灯头类型:1.6mmx0.8mm方形灯头;发光颜色:白色;正向压降(Vf):2.6V~3.1V;功率:100mW;正向电流:5mA;波长:-;二极管配置:独立二极管;透镜颜色:黄色透镜;色温:40000K~100000K;发光强度:360mcd;发光角度:120°;载带方式:正贴;工作温度:-40℃~+85℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+LED4
+FOOTPRINT
+LED0603-R-RD_WHITE
+PARTTYPE
+KT-0603W
+DESCRIPTION
+灯头类型:1.6mmx0.8mm方形灯头;发光颜色:白色;正向压降(Vf):2.6V~3.1V;功率:100mW;正向电流:5mA;波长:-;二极管配置:独立二极管;透镜颜色:黄色透镜;色温:40000K~100000K;发光强度:360mcd;发光角度:120°;载带方式:正贴;工作温度:-40℃~+85℃;
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+KT-0603W
+PCB Layer
+Default
+Symbol
+0603White light_C2290
+Designator
+LED4
+LCSC Part Name
+0603 白灯 高亮
+Supplier Part
+C2290
+Manufacturer
+KENTO
+Manufacturer Part
+KT-0603W
+Supplier Footprint
+0603
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/KT-0603W/2663.html
+Supplier
+LCSC
+3D Model Title
+LED0603-R-RD_WHITE
+Lamp Holder Type
+1.6mmx0.8mm方形灯头
+Illumination Color
+白色
+Voltage - Forward(Vf)
+2.6V~3.1V
+Power(Watts)
+100mW
+Forward Current
+5mA
+Wavelength - Dominant
+-
+Peak Wavelength
+-
+Diode Configuration
+独立二极管
+Lens Color
+黄色透镜
+Color Temperature
+40000K~100000K
+Luminous Intensity
+360mcd
+Viewing Angle
+120°
+Mounting Style
+正贴
+Operating Temperature
+-40℃~+85℃
+Name
+KT-0603W
+Description
+灯头类型:1.6mmx0.8mm方形灯头;发光颜色:白色;正向压降(Vf):2.6V~3.1V;功率:100mW;正向电流:5mA;波长:-;二极管配置:独立二极管;透镜颜色:黄色透镜;色温:40000K~100000K;发光强度:360mcd;发光角度:120°;载带方式:正贴;工作温度:-40℃~+85℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+L1
+FOOTPRINT
+L0603
+PARTTYPE
+L_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+L_0603
+PCB Layer
+Default
+Symbol
+SDFL1608S100KTF
+Designator
+L1
+Supplier Footprint
+L0603
+3D Model Title
+L0603_L1.6-W0.8-H0.5_BEAD
+Value
+1uH
+Name
+1uH
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C3
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C3
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+10uF
+Name
+10uF
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R4
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R4
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+2R
+Name
+2R
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Unique ID
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C4
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C4
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+10uF
+Name
+10uF
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Unique ID
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C5
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C5
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+22uf
+Name
+22uf
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C6
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C6
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+22uf
+Name
+22uf
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C7
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C7
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+22uf
+Name
+22uf
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+U2
+FOOTPRINT
+HDR-TH_LAIL-PM2.54-11P-L
+PARTTYPE
+LAIL-PM2.54-11P-L
+DESCRIPTION
+插孔结构:1x11P;间距:2.54mm;圆孔/方孔:方孔;安装方式:直插;排数:单排;总孔位数:11P;额定电流:3A;额定电压:250V;插孔方向:顶部;塑高:8.5mm;触头材质:黄铜;触头镀层:金;工作温度:-25℃~+80℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+LAIL-PM2.54-11P-L
+PCB Layer
+Default
+Name
+LAIL-PM2.54-11P-L
+Designator
+U2
+Symbol
+LAIL-PM2.54-11P-L
+LCSC Part Name
+1x11P 间距:2.54mm 直插
+Supplier Part
+C54973846
+Manufacturer
+LAILAN(莱联)
+Manufacturer Part
+LAIL-PM2.54-11P-L
+Supplier Footprint
+插件,P=2.54mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/LAIL-PM2.54-11P-L/58554924.html
+Supplier
+LCSC
+3D Model Title
+HDR-TH_LAIL-PM2.54-11P-L
+Holes Structure
+1x11P
+Pitch
+2.54mm
+Circular Hole / Square Hole
+方孔
+Mounting Type
+直插
+Number of Rows
+单排
+Number of Positions
+11P
+Current Rating
+3A
+Voltage Rating (Max)
+250V
+Holes Direction
+顶部
+Insulation Height
+8.5mm
+Contact Material
+黄铜
+Contact Plating
+金
+Operating Temperature
+-25℃~+80℃
+PIN Length
+3mm
+Description
+插孔结构:1x11P;间距:2.54mm;圆孔/方孔:方孔;安装方式:直插;排数:单排;总孔位数:11P;额定电流:3A;额定电压:250V;插孔方向:顶部;塑高:8.5mm;触头材质:黄铜;触头镀层:金;工作温度:-25℃~+80℃;
+Unique ID
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+U3
+FOOTPRINT
+HDR-TH_LAIL-PM2.54-11P-L
+PARTTYPE
+LAIL-PM2.54-11P-L
+DESCRIPTION
+插孔结构:1x11P;间距:2.54mm;圆孔/方孔:方孔;安装方式:直插;排数:单排;总孔位数:11P;额定电流:3A;额定电压:250V;插孔方向:顶部;塑高:8.5mm;触头材质:黄铜;触头镀层:金;工作温度:-25℃~+80℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+LAIL-PM2.54-11P-L
+PCB Layer
+Default
+Name
+LAIL-PM2.54-11P-L
+Designator
+U3
+Symbol
+LAIL-PM2.54-11P-L
+LCSC Part Name
+1x11P 间距:2.54mm 直插
+Supplier Part
+C54973846
+Manufacturer
+LAILAN(莱联)
+Manufacturer Part
+LAIL-PM2.54-11P-L
+Supplier Footprint
+插件,P=2.54mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/LAIL-PM2.54-11P-L/58554924.html
+Supplier
+LCSC
+3D Model Title
+HDR-TH_LAIL-PM2.54-11P-L
+Holes Structure
+1x11P
+Pitch
+2.54mm
+Circular Hole / Square Hole
+方孔
+Mounting Type
+直插
+Number of Rows
+单排
+Number of Positions
+11P
+Current Rating
+3A
+Voltage Rating (Max)
+250V
+Holes Direction
+顶部
+Insulation Height
+8.5mm
+Contact Material
+黄铜
+Contact Plating
+金
+Operating Temperature
+-25℃~+80℃
+PIN Length
+3mm
+Description
+插孔结构:1x11P;间距:2.54mm;圆孔/方孔:方孔;安装方式:直插;排数:单排;总孔位数:11P;额定电流:3A;额定电压:250V;插孔方向:顶部;塑高:8.5mm;触头材质:黄铜;触头镀层:金;工作温度:-25℃~+80℃;
+Unique ID
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+U4
+FOOTPRINT
+CONN-SMD_4P-P1.25_XUNPU_WAFER-GH1.25-4PWB
+PARTTYPE
+WAFER-GH1.25-4PWB
+DESCRIPTION
+插针结构:1x4P;间距:1.25mm;安装方式:卧贴;参考系列:GH;总PIN数:4P;排数:1;每排PIN数:4;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+WAFER-GH1.25-4PWB
+PCB Layer
+Default
+Symbol
+WAFER-GH1.25-4PWB
+Designator
+U4
+LCSC Part Name
+1x4P 间距:1.25mm 卧贴 系列:GH
+Supplier Part
+C3029379
+Manufacturer
+XUNPU(讯普)
+Manufacturer Part
+WAFER-GH1.25-4PWB
+Supplier Footprint
+SMD,P=1.25mm,卧贴
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/WAFER-GH1.25-4PWB/3561391.html
+Supplier
+LCSC
+3D Model Title
+CONN-SMD_4P-P1.25_XUNPU_WAFER-GH1.25-4PWB
+Pins Structure
+1x4P
+Pitch
+1.25mm
+Mounting Type
+卧贴
+Reference Series
+GH
+Number of Pins
+4P
+Number of Rows
+1
+Number of PINs Per Row
+4
+Row Spacing
+-
+Current Rating
+1A
+Contact Material
+黄铜
+Contact Plating
+锡
+Operating Temperature
+-25℃~+85℃
+Voltage Rating
+125V
+Plastic Material
+LCP
+Flame Retardant Rating
+-
+Supplementary Features
+辅助焊脚
+Color
+米色
+Z-Height of the Board
+4.35mm
+X-Length of Bottom Edge on Board (Spacing Line)
+8.25mm
+Y-Width of Bottom Edge on Board
+5mm
+Name
+WAFER-GH1.25-4PWB
+Description
+插针结构:1x4P;间距:1.25mm;安装方式:卧贴;参考系列:GH;总PIN数:4P;排数:1;每排PIN数:4;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+U5
+FOOTPRINT
+LGA-16_L4.5-W3.0-P0.50-BL
+PARTTYPE
+BMI088
+DESCRIPTION
+传感器类型:IMU(加速度计+陀螺仪);接口类型:I2C；SPI;
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+BMI088
+PCB Layer
+Default
+Symbol
+BMI088
+Designator
+U5
+LCSC Part Name
+BMI088
+Supplier Part
+C194919
+Manufacturer
+Bosch(博世)
+Manufacturer Part
+BMI088
+Supplier Footprint
+LGA-16(3x4.5)
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/BMI088/239391.html
+Supplier
+LCSC
+3D Model Title
+LGA-16_L4.5-W3.0-H1.0-P0.50-BL
+Accelerometer Sensing Axis
+X,Y,Z
+Acceleration Measurement Range (MAX)
+±24g
+Gyroscope Sensing Axis
+X,Y,Z
+Gyroscope Measurement Range (MAX)
+±2000dps
+Sensor Type
+IMU(加速度计+陀螺仪)
+Output Bits
+16bit
+Interface
+I2C；SPI
+Voltage - Supply
+2.4V~3.6V
+Cache Size
+-
+Standby Current
+-
+Operating Temperature
+-40℃~+85℃
+Features
+运动事件检测；同步与时间戳
+Name
+BMI088
+Description
+传感器类型:IMU(加速度计+陀螺仪);接口类型:I2C；SPI;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C8
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C8
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Name
+100nF
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C9
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C9
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Name
+100nF
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R5
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R5
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+33.0R
+Name
+33.0R
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+U6
+FOOTPRINT
+CONN-SMD_3P-P1.25_MEGASTAR_ZX-MX1.25-3PWT
+PARTTYPE
+ZX-MX1.25-3PWT
+DESCRIPTION
+插针结构:1x3P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:3P;排数:1;每排PIN数:3;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;工作温度:-25℃~+85℃;
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+ZX-MX1.25-3PWT
+PCB Layer
+Default
+Symbol
+ZX-MX1.25-3PWT
+Designator
+U6
+LCSC Part Name
+1x3P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+Supplier Part
+C7430469
+Manufacturer
+Megastar(兆星)
+Manufacturer Part
+ZX-MX1.25-3PWT
+Supplier Footprint
+SMD,P=1.25mm,卧贴
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/ZX-MX1.25-3PWT/8430338.html
+Supplier
+LCSC
+3D Model Title
+CONN-SMD_3P-P1.25_MEGASTAR_ZX-MX1.25-3PWT
+Pins Structure
+1x3P
+Pitch
+1.25mm
+Mounting Type
+卧贴
+Reference Series
+PicoBlade(MX 1.25)
+Number of Pins
+3P
+Number of Rows
+1
+Number of PINs Per Row
+3
+Row Spacing
+-
+Current Rating
+1A
+Contact Material
+黄铜
+Contact Plating
+锡
+Operating Temperature
+-25℃~+85℃
+Voltage Rating
+125V
+Plastic Material
+LCP
+Flame Retardant Rating
+-
+Supplementary Features
+辅助焊脚
+Color
+米色
+Z-Height of the Board
+3.6mm
+X-Length of Bottom Edge on Board (Spacing Line)
+8.75mm
+Y-Width of Bottom Edge on Board
+5.25mm
+Name
+ZX-MX1.25-3PWT
+Description
+插针结构:1x3P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:3P;排数:1;每排PIN数:3;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;工作温度:-25℃~+85℃;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+U7
+FOOTPRINT
+CONN-SMD_3P-P1.25_MEGASTAR_ZX-MX1.25-3PWT
+PARTTYPE
+ZX-MX1.25-3PWT
+DESCRIPTION
+插针结构:1x3P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:3P;排数:1;每排PIN数:3;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;工作温度:-25℃~+85℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+ZX-MX1.25-3PWT
+PCB Layer
+Default
+Symbol
+ZX-MX1.25-3PWT
+Designator
+U7
+LCSC Part Name
+1x3P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+Supplier Part
+C7430469
+Manufacturer
+Megastar(兆星)
+Manufacturer Part
+ZX-MX1.25-3PWT
+Supplier Footprint
+SMD,P=1.25mm,卧贴
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/ZX-MX1.25-3PWT/8430338.html
+Supplier
+LCSC
+3D Model Title
+CONN-SMD_3P-P1.25_MEGASTAR_ZX-MX1.25-3PWT
+Pins Structure
+1x3P
+Pitch
+1.25mm
+Mounting Type
+卧贴
+Reference Series
+PicoBlade(MX 1.25)
+Number of Pins
+3P
+Number of Rows
+1
+Number of PINs Per Row
+3
+Row Spacing
+-
+Current Rating
+1A
+Contact Material
+黄铜
+Contact Plating
+锡
+Operating Temperature
+-25℃~+85℃
+Voltage Rating
+125V
+Plastic Material
+LCP
+Flame Retardant Rating
+-
+Supplementary Features
+辅助焊脚
+Color
+米色
+Z-Height of the Board
+3.6mm
+X-Length of Bottom Edge on Board (Spacing Line)
+8.75mm
+Y-Width of Bottom Edge on Board
+5.25mm
+Name
+ZX-MX1.25-3PWT
+Description
+插针结构:1x3P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:3P;排数:1;每排PIN数:3;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;工作温度:-25℃~+85℃;
+Unique ID
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+U8
+FOOTPRINT
+CONN-SMD_3P-P1.25_MEGASTAR_ZX-MX1.25-3PWT
+PARTTYPE
+ZX-MX1.25-3PWT
+DESCRIPTION
+插针结构:1x3P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:3P;排数:1;每排PIN数:3;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;工作温度:-25℃~+85℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+ZX-MX1.25-3PWT
+PCB Layer
+Default
+Symbol
+ZX-MX1.25-3PWT
+Designator
+U8
+LCSC Part Name
+1x3P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+Supplier Part
+C7430469
+Manufacturer
+Megastar(兆星)
+Manufacturer Part
+ZX-MX1.25-3PWT
+Supplier Footprint
+SMD,P=1.25mm,卧贴
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/ZX-MX1.25-3PWT/8430338.html
+Supplier
+LCSC
+3D Model Title
+CONN-SMD_3P-P1.25_MEGASTAR_ZX-MX1.25-3PWT
+Pins Structure
+1x3P
+Pitch
+1.25mm
+Mounting Type
+卧贴
+Reference Series
+PicoBlade(MX 1.25)
+Number of Pins
+3P
+Number of Rows
+1
+Number of PINs Per Row
+3
+Row Spacing
+-
+Current Rating
+1A
+Contact Material
+黄铜
+Contact Plating
+锡
+Operating Temperature
+-25℃~+85℃
+Voltage Rating
+125V
+Plastic Material
+LCP
+Flame Retardant Rating
+-
+Supplementary Features
+辅助焊脚
+Color
+米色
+Z-Height of the Board
+3.6mm
+X-Length of Bottom Edge on Board (Spacing Line)
+8.75mm
+Y-Width of Bottom Edge on Board
+5.25mm
+Name
+ZX-MX1.25-3PWT
+Description
+插针结构:1x3P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:3P;排数:1;每排PIN数:3;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;工作温度:-25℃~+85℃;
+Unique ID
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+U9
+FOOTPRINT
+CONN-SMD_3P-P1.25_MEGASTAR_ZX-MX1.25-3PWT
+PARTTYPE
+ZX-MX1.25-3PWT
+DESCRIPTION
+插针结构:1x3P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:3P;排数:1;每排PIN数:3;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;工作温度:-25℃~+85℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+ZX-MX1.25-3PWT
+PCB Layer
+Default
+Symbol
+ZX-MX1.25-3PWT
+Designator
+U9
+LCSC Part Name
+1x3P 间距:1.25mm 卧贴 系列:PicoBlade(MX 1.25)
+Supplier Part
+C7430469
+Manufacturer
+Megastar(兆星)
+Manufacturer Part
+ZX-MX1.25-3PWT
+Supplier Footprint
+SMD,P=1.25mm,卧贴
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/ZX-MX1.25-3PWT/8430338.html
+Supplier
+LCSC
+3D Model Title
+CONN-SMD_3P-P1.25_MEGASTAR_ZX-MX1.25-3PWT
+Pins Structure
+1x3P
+Pitch
+1.25mm
+Mounting Type
+卧贴
+Reference Series
+PicoBlade(MX 1.25)
+Number of Pins
+3P
+Number of Rows
+1
+Number of PINs Per Row
+3
+Row Spacing
+-
+Current Rating
+1A
+Contact Material
+黄铜
+Contact Plating
+锡
+Operating Temperature
+-25℃~+85℃
+Voltage Rating
+125V
+Plastic Material
+LCP
+Flame Retardant Rating
+-
+Supplementary Features
+辅助焊脚
+Color
+米色
+Z-Height of the Board
+3.6mm
+X-Length of Bottom Edge on Board (Spacing Line)
+8.75mm
+Y-Width of Bottom Edge on Board
+5.25mm
+Name
+ZX-MX1.25-3PWT
+Description
+插针结构:1x3P;间距:1.25mm;安装方式:卧贴;参考系列:PicoBlade(MX 1.25);总PIN数:3P;排数:1;每排PIN数:3;行距:-;额定电流:1A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;工作温度:-25℃~+85℃;
+Unique ID
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+H1
+FOOTPRINT
+HDR-TH_LAIL-PZ2.54-3P-W
+PARTTYPE
+LAIL-PZ2.54-3P-W
+DESCRIPTION
+插针结构:1x3P;间距:2.54mm;圆针/方针:方针;安装方式:弯插;排数:单排;总PIN位数:3P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;触头材质:黄铜;触头镀层:金;工作温度:-25℃~+80℃;工作温度:-25℃~+80℃;颜色:黑色;
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+LAIL-PZ2.54-3P-W
+PCB Layer
+Default
+Name
+LAIL-PZ2.54-3P-W
+Designator
+H1
+Symbol
+LAIL-PZ2.54-3P-W
+LCSC Part Name
+1x3P 间距:2.54mm 方针 弯插
+Supplier Part
+C54950591
+Manufacturer
+LAILAN(莱联)
+Manufacturer Part
+LAIL-PZ2.54-3P-W
+Supplier Footprint
+弯插,P=2.54mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/LAIL-PZ2.54-3P-W/58519944.html
+Supplier
+LCSC
+3D Model Title
+HDR-TH_LAIL-PZ2.54-3P-W
+Pin Structure
+1x3P
+Pitch
+2.54mm
+Circluar Pins/Square Pins
+方针
+Mounting Type
+弯插
+Number of Rows
+单排
+Number of Pins
+3P
+Current Rating
+3A
+Voltage Rating (Max)
+250V
+Length of Mating Pin
+6mm
+Insulation Height
+2.5mm
+Contact Material
+黄铜
+Contact Plating
+金
+Operating Temperature
+-25℃~+80℃
+Color
+黑色
+Description
+插针结构:1x3P;间距:2.54mm;圆针/方针:方针;安装方式:弯插;排数:单排;总PIN位数:3P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;触头材质:黄铜;触头镀层:金;工作温度:-25℃~+80℃;工作温度:-25℃~+80℃;颜色:黑色;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+SW1
+FOOTPRINT
+SW-TH_SS-12D10L5
+PARTTYPE
+SS-12D10L5
+DESCRIPTION
+电路结构:单刀双掷;安装方式:直插;开关颜色:黑色;额定电流:3A;额定电压:125V;工作寿命:1万次;
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+SS-12D10L5
+PCB Layer
+Default
+Symbol
+SS-12D10L5
+Designator
+SW1
+LCSC Part Name
+柄长5mm 直插双档 滑动开关
+Supplier Part
+C319012
+Manufacturer
+XKB Connection(中国星坤)
+Manufacturer Part
+SS-12D10L5
+Supplier Footprint
+插件,13x6.8mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/SS-12D10L5/300104.html
+Supplier
+LCSC
+3D Model Title
+SW-TH_L13.0-W6.8-H6.4-P4.7
+Circuit
+单刀双掷
+Actuator Style
+矩形柱状
+Termination Style
+PC引脚
+Length
+13mm
+Width
+6.8mm
+Switch Height
+6.4mm
+Mounting Type
+直插
+Actuator Color
+黑色
+Current Rating
+3A
+Voltage Rating
+125V
+Life
+1万次
+Operating Temperature
+-40℃~+85℃
+Name
+SS-12D10L5
+Description
+电路结构:单刀双掷;安装方式:直插;开关颜色:黑色;额定电流:3A;额定电压:125V;工作寿命:1万次;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+U10
+FOOTPRINT
+FL_002
+PARTTYPE
+102050-1000mAh-3.7V
+DESCRIPTION
+型号：102050/3.7V /1000mAh（加板出线）
+标称电压：3.7V
+标称容量：1000mAh
+充电电压：4.2V
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+102050-1000mAh-3.7V
+PCB Layer
+Default
+Name
+102050-1000mAh-3.7V
+Designator
+U10
+Symbol
+102050-1000MAH-3.7V
+LCSC Part Name
+KAMCY(康胜) 聚合物锂电池 3.7V 1000mAh 1个
+Supplier Part
+C3036739
+Manufacturer
+KAMCY(康胜)
+Manufacturer Part
+102050-1000mAh-3.7V
+Supplier Footprint
+-
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/102050-1000mAh-3.7V/3588024.html
+Supplier
+LCSC
+nominal voltage
+3.7V
+capacity
+1000mAh
+Chemical system
+聚合物锂
+size
+53mm×20.5mm×10.5mm
+Type
+电池
+Type of electrolyte
+-
+Battery Rechargeability
+可充电
+unit
+1个
+Description
+型号：102050/3.7V /1000mAh（加板出线）
+标称电压：3.7V
+标称容量：1000mAh
+充电电压：4.2V
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R6
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R6
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+100K
+Name
+100K
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R7
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R7
+Device
+Res_0603
+PCB Layer
+Default
+Symbol
+电阻
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+68K
+Name
+68K
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C10
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C10
+Device
+CAP_0603
+PCB Layer
+Default
+Symbol
+Capacitance
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Value
+100nF
+Name
+100nF
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+Q1
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+S8050(0.5A)
+DESCRIPTION
+晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):120;
+Component Kind
+Standard
+Unique ID
+
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+S8050(0.5A)
+PCB Layer
+Default
+Symbol
+S8050(0.5A)
+Designator
+Q1
+LCSC Part Name
+电流:0.5A 电压:25V
+Supplier Part
+C3014350
+Manufacturer
+EIC
+Manufacturer Part
+S8050(0.5A)
+Supplier Footprint
+SOT-23
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/S8050(0.5A)/3524496.html
+Supplier
+LCSC
+3D Model Title
+SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95
+type
+NPN
+Current - Collector(Ic)
+500mA
+Collector - Emitter Voltage VCEO
+25V
+Pd - Power Dissipation
+300mW
+DC Current Gain
+120
+Transition frequency(fT)
+150MHz
+Current - Collector Cutoff
+100nA
+Vce Saturation(VCE(sat))
+600mV
+Operating Temperature
+-
+Emitter-Base Voltage(Vebo)
+5V
+Number
+1个NPN
+Configuration
+独立式
+Name
+S8050(0.5A)
+Description
+晶体管类型:NPN;集电极电流(Ic):500mA;集射极击穿电压(Vceo):25V;耗散功率(Pd):300mW;直流电流增益(hFE):120;
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+(
+VIN 
+U1-1 IP5306-VIN Passive 
+USB1-A9 TYPE-C 6P-VBUS Passive 
+USB1-B9 TYPE-C 6P-VBUS Passive 
+R3-2 Res_0603-2 Input   
+C2-2 CAP_0603-2 Input   
+)
+(
+$1N17 
+U1-2 IP5306-LED1 Passive 
+LED1-1 KT-0603W-A Passive 
+LED2-2 KT-0603W-K Passive 
+)
+(
+$1N18 
+U1-3 IP5306-LED2 Passive 
+LED3-1 KT-0603W-A Passive 
+LED4-2 KT-0603W-K Passive 
+)
+(
+$1N19 
+U1-4 IP5306-LED3 Passive 
+LED1-2 KT-0603W-K Passive 
+LED2-1 KT-0603W-A Passive 
+LED3-2 KT-0603W-K Passive 
+LED4-1 KT-0603W-A Passive 
+)
+(
+BAT 
+U1-6 IP5306-BAT Passive 
+L1-2 L_0603-2 Passive 
+C3-1 CAP_0603-1 Input   
+R4-2 Res_0603-2 Input   
+U6-2 ZX-MX1.25-3PWT-2 Passive 
+U7-2 ZX-MX1.25-3PWT-2 Passive 
+U8-2 ZX-MX1.25-3PWT-2 Passive 
+U9-2 ZX-MX1.25-3PWT-2 Passive 
+SW1-2 SS-12D10L5-2 Passive 
+R6-2 Res_0603-2 Input   
+)
+(
+$1N21 
+U1-7 IP5306-SW Passive 
+L1-1 L_0603-1 Passive 
+)
+(
+GND 
+U1-8 IP5306-VOUT Passive 
+U1-9 IP5306-EP Passive 
+USB1-7 TYPE-C 6P-EH Passive 
+USB1-A12 TYPE-C 6P-GND Passive 
+USB1-B12 TYPE-C 6P-GND Passive 
+R1-1 Res_0603-1 Input   
+R2-1 Res_0603-1 Input   
+C1-1 CAP_0603-1 Input   
+C2-1 CAP_0603-1 Input   
+C3-2 CAP_0603-2 Input   
+C4-1 CAP_0603-1 Input   
+C5-1 CAP_0603-1 Input   
+C6-1 CAP_0603-1 Input   
+C7-1 CAP_0603-1 Input   
+U2-2 LAIL-PM2.54-11P-L-GND Passive 
+U3-21 LAIL-PM2.54-11P-L-GND Passive 
+U4-3 WAFER-GH1.25-4PWB-3 Passive 
+U4-5 WAFER-GH1.25-4PWB-5 Passive 
+U4-6 WAFER-GH1.25-4PWB-6 Passive 
+U5-4 BMI088-GNDA Passive 
+U5-6 BMI088-GNDIO Passive 
+U5-7 BMI088-PS Passive 
+C8-1 CAP_0603-1 Input   
+C9-1 CAP_0603-1 Input   
+U6-1 ZX-MX1.25-3PWT-1 Passive 
+U6-4 ZX-MX1.25-3PWT-4 Passive 
+U6-5 ZX-MX1.25-3PWT-5 Passive 
+U7-1 ZX-MX1.25-3PWT-1 Passive 
+U7-4 ZX-MX1.25-3PWT-4 Passive 
+U7-5 ZX-MX1.25-3PWT-5 Passive 
+U8-1 ZX-MX1.25-3PWT-1 Passive 
+U8-4 ZX-MX1.25-3PWT-4 Passive 
+U8-5 ZX-MX1.25-3PWT-5 Passive 
+U9-1 ZX-MX1.25-3PWT-1 Passive 
+U9-4 ZX-MX1.25-3PWT-4 Passive 
+U9-5 ZX-MX1.25-3PWT-5 Passive 
+H1-1 LAIL-PZ2.54-3P-W-1 Passive 
+R7-1 Res_0603-1 Input   
+C10-1 CAP_0603-1 Input   
+)
+(
+$1N7 
+USB1-A5 TYPE-C 6P-CC1 Passive 
+R1-2 Res_0603-2 Input   
+)
+(
+$1N8 
+USB1-B5 TYPE-C 6P-CC2 Passive 
+R2-2 Res_0603-2 Input   
+)
+(
+$1N14 
+R3-1 Res_0603-1 Input   
+C1-2 CAP_0603-2 Input   
+)
+(
+$1N23 
+R4-1 Res_0603-1 Input   
+C4-2 CAP_0603-2 Input   
+)
+(
+VCC 
+C5-2 CAP_0603-2 Input   
+C6-2 CAP_0603-2 Input   
+C7-2 CAP_0603-2 Input   
+U2-1 LAIL-PM2.54-11P-L-VBUS Passive 
+U4-4 WAFER-GH1.25-4PWB-4 Passive 
+H1-2 LAIL-PZ2.54-3P-W-2 Passive 
+)
+(
+3V3 
+U2-3 LAIL-PM2.54-11P-L-3V3 Passive 
+U5-3 BMI088-VDD Passive 
+U5-11 BMI088-VDDIO Passive 
+C8-2 CAP_0603-2 Input   
+C9-2 CAP_0603-2 Input   
+)
+(
+$1N39 
+U2-4 LAIL-PM2.54-11P-L-TX Passive 
+U4-2 WAFER-GH1.25-4PWB-2 Passive 
+)
+(
+$1N38 
+U2-5 LAIL-PM2.54-11P-L-RX Passive 
+U4-1 WAFER-GH1.25-4PWB-1 Passive 
+)
+(
+CS1 
+U2-6 LAIL-PM2.54-11P-L-CS1 Passive 
+U5-14 BMI088-CSB1 Passive 
+)
+(
+SCLK 
+U2-7 LAIL-PM2.54-11P-L-SCLK Passive 
+U5-8 BMI088-SCL/SCK Passive 
+)
+(
+MOSI 
+U2-8 LAIL-PM2.54-11P-L-MOSI Passive 
+U5-9 BMI088-SDA/SDI Passive 
+)
+(
+MISO 
+U2-9 LAIL-PM2.54-11P-L-MISO Passive 
+U5-10 BMI088-SDO2 Passive 
+R5-2 Res_0603-2 Input   
+)
+(
+CS2 
+U2-10 LAIL-PM2.54-11P-L-CS2 Passive 
+U5-5 BMI088-CSB2 Passive 
+)
+(
+INTA 
+U3-12 LAIL-PM2.54-11P-L-INTA Passive 
+U5-16 BMI088-INT1 Passive 
+)
+(
+INTB 
+U3-13 LAIL-PM2.54-11P-L-INTB Passive 
+U5-12 BMI088-INT3 Passive 
+)
+(
+PWM1 
+U3-14 LAIL-PM2.54-11P-L-PWM1 Passive 
+U6-3 ZX-MX1.25-3PWT-3 Passive 
+)
+(
+PWM2 
+U3-16 LAIL-PM2.54-11P-L-PWM2 Passive 
+U7-3 ZX-MX1.25-3PWT-3 Passive 
+)
+(
+PWM3 
+U3-17 LAIL-PM2.54-11P-L-PWM3 Passive 
+U8-3 ZX-MX1.25-3PWT-3 Passive 
+)
+(
+PWM4 
+U3-18 LAIL-PM2.54-11P-L-PWM4 Passive 
+U9-3 ZX-MX1.25-3PWT-3 Passive 
+)
+(
+$1N33 
+U3-19 LAIL-PM2.54-11P-L-ADC Passive 
+R6-1 Res_0603-1 Input   
+R7-2 Res_0603-2 Input   
+C10-2 CAP_0603-2 Input   
+)
+(
+$1N56 
+U5-15 BMI088-SDO1 Passive 
+R5-1 Res_0603-1 Input   
+)
+(
+$1N85 
+SW1-1 SS-12D10L5-1 Passive 
+U10-1 102050-1000mAh-3.7V-非焊接件 Passive 
+)
