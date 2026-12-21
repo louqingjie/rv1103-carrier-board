@@ -10,6 +10,7 @@
 
 | 类别 | 型号 | 功能 | 状态 | 资料 |
 |---|---|---|---|---|
+| 核心板 | Luckfox Pico Mini A/B（22P） | 2×1×11 2.54mm 排针核心板；当前项目引脚分配 | 资料已入库；待按新方案复核 | [README](核心板/Luckfox_Pico_Mini/README.md) |
 | 电源 | 1S 5V/2.4A Type-C 充放电模块（MK011200） | 1S 充电 + 5V/2.4A 升压输出 | 候选；5V 余量偏小，待验证/可能替换 | [README](电源/1S_5V2.4A充放电模块/README.md) |
 | 电源 | LX-LISC-V1（IP2326） | 2S 锂电池 USB-C 升压充电，仅充电 | **当前不采用（方案已改 1S）**；历史资料 | [README](电源/LX-LISC-V1_2S充电模块/README.md) |
 
